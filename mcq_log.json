@@ -1704,6 +1704,61 @@
      "stem": "Which drug class reduces mortality in HFrEF: ACEi/ARB, beta-blocker, MRA and?"
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "source": "bank",
+   "topic_index": 3,
+   "md_paper_index": 3,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "3d19f8fa185f",
+     "stem": "Levodopa is combined with carbidopa to?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "48948bec559b",
+     "stem": "Lithium is used in?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "beaa5f4c861e",
+     "stem": "Clozapine is reserved for resistant schizophrenia and requires monitoring for?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "7dcb7495d998",
+     "stem": "Which antiepileptic is most useful in both focal seizures and bipolar disorder and blocks Na+ channels?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "82270514eb51",
+     "stem": "Finerenone is a novel non-steroidal agent used to slow progression of?"
+    }
+   ]
   }
  ]
 }
