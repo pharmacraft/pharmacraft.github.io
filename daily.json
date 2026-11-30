@@ -1,77 +1,77 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "CNS",
-      "question": "Levodopa is combined with carbidopa to?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Paracetamol has good antipyretic and analgesic action but weak?",
       "options": [
-        "Increase metabolism",
-        "Block dopamine",
-        "Cause sedation",
-        "Increase CNS entry and reduce peripheral side effects"
+        "Antihypertensive",
+        "Antiemetic",
+        "Antihistaminic",
+        "Anti-inflammatory"
       ],
       "correct": 3,
-      "explanation": "Carbidopa inhibits peripheral dopa decarboxylase, so more levodopa reaches the brain with fewer peripheral effects."
+      "explanation": "Paracetamol has minimal peripheral anti-inflammatory action; mainly central antipyretic/analgesic."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "CNS",
-      "question": "Lithium is used in?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Misoprostol protects against NSAID-induced ulcers because it is a?",
       "options": [
-        "Schizophrenia",
-        "Bipolar disorder",
-        "Epilepsy",
-        "Depression"
+        "H2 blocker",
+        "Prostaglandin analogue",
+        "Antacid",
+        "Proton pump inhibitor"
       ],
       "correct": 1,
-      "explanation": "Lithium is a mood stabiliser for bipolar disorder; narrow therapeutic index needing monitoring."
+      "explanation": "Misoprostol is a PGE1 analogue replacing protective prostaglandins reduced by NSAIDs."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "CNS",
-      "question": "Clozapine is reserved for resistant schizophrenia and requires monitoring for?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Febuxostat differs from allopurinol in that it is a?",
       "options": [
-        "Agranulocytosis",
-        "Cardiotoxicity only",
-        "Hepatotoxicity",
-        "Nephrotoxicity"
+        "COX inhibitor",
+        "Non-purine xanthine oxidase inhibitor",
+        "Uricase",
+        "Uricosuric"
       ],
-      "correct": 0,
-      "explanation": "Clozapine can cause agranulocytosis, requiring regular white cell counts; it has low extrapyramidal risk."
+      "correct": 1,
+      "explanation": "Febuxostat is a selective non-purine xanthine oxidase inhibitor; useful in allopurinol intolerance."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "CNS",
-      "question": "Which antiepileptic is most useful in both focal seizures and bipolar disorder and blocks Na+ channels?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Which NSAID has the least cardiovascular risk at low dose?",
       "options": [
-        "Vigabatrin",
-        "Tiagabine",
-        "Carbamazepine/valproate",
-        "Ethosuximide"
+        "Diclofenac",
+        "Rofecoxib",
+        "Celecoxib",
+        "Naproxen"
       ],
-      "correct": 2,
-      "explanation": "Carbamazepine and valproate are used in seizures and as mood stabilisers in bipolar disorder."
+      "correct": 3,
+      "explanation": "Naproxen is generally considered to carry the lowest cardiovascular thrombotic risk among NSAIDs."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Finerenone is a novel non-steroidal agent used to slow progression of?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Bioassay differs from chemical assay because it measures?",
       "options": [
-        "Gout",
-        "Heart failure only",
-        "Diabetic kidney disease",
-        "Hypertension only"
+        "Biological activity on living tissue",
+        "Chemical concentration",
+        "Molecular weight",
+        "Purity only"
       ],
-      "correct": 2,
-      "explanation": "Finerenone, a non-steroidal mineralocorticoid receptor antagonist, reduces CKD progression and CV events in diabetes."
+      "correct": 0,
+      "explanation": "A bioassay estimates the concentration/potency of a substance by its effect on living tissue, by comparison with a standard."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 29 Nov 2026*\n\n🎓 *MBBS* (CNS)\nQ: Levodopa is combined with carbidopa to?\nAns: Increase CNS entry and reduce peripheral side effects\nWhy: Carbidopa inhibits peripheral dopa decarboxylase, so more levodopa reaches the brain with fewer peripheral effects.\n\n🌍 *FMGE* (CNS)\nQ: Lithium is used in?\nAns: Bipolar disorder\nWhy: Lithium is a mood stabiliser for bipolar disorder; narrow therapeutic index needing monitoring.\n\n🩺 *NEET PG* (CNS)\nQ: Clozapine is reserved for resistant schizophrenia and requires monitoring for?\nAns: Agranulocytosis\nWhy: Clozapine can cause agranulocytosis, requiring regular white cell counts; it has low extrapyramidal risk.\n\n🏥 *INI-CET* (CNS)\nQ: Which antiepileptic is most useful in both focal seizures and bipolar disorder and blocks Na+ channels?\nAns: Carbamazepine/valproate\nWhy: Carbamazepine and valproate are used in seizures and as mood stabilisers in bipolar disorder.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Finerenone is a novel non-steroidal agent used to slow progression of?\nAns: Diabetic kidney disease\nWhy: Finerenone, a non-steroidal mineralocorticoid receptor antagonist, reduces CKD progression and CV events in diabetes.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2029%20Nov%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CNS%29%0AQ%3A%20Levodopa%20is%20combined%20with%20carbidopa%20to%3F%0AAns%3A%20Increase%20CNS%20entry%20and%20reduce%20peripheral%20side%20effects%0AWhy%3A%20Carbidopa%20inhibits%20peripheral%20dopa%20decarboxylase%2C%20so%20more%20levodopa%20reaches%20the%20brain%20with%20fewer%20peripheral%20effects.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CNS%29%0AQ%3A%20Lithium%20is%20used%20in%3F%0AAns%3A%20Bipolar%20disorder%0AWhy%3A%20Lithium%20is%20a%20mood%20stabiliser%20for%20bipolar%20disorder%3B%20narrow%20therapeutic%20index%20needing%20monitoring.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CNS%29%0AQ%3A%20Clozapine%20is%20reserved%20for%20resistant%20schizophrenia%20and%20requires%20monitoring%20for%3F%0AAns%3A%20Agranulocytosis%0AWhy%3A%20Clozapine%20can%20cause%20agranulocytosis%2C%20requiring%20regular%20white%20cell%20counts%3B%20it%20has%20low%20extrapyramidal%20risk.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CNS%29%0AQ%3A%20Which%20antiepileptic%20is%20most%20useful%20in%20both%20focal%20seizures%20and%20bipolar%20disorder%20and%20blocks%20Na%2B%20channels%3F%0AAns%3A%20Carbamazepine/valproate%0AWhy%3A%20Carbamazepine%20and%20valproate%20are%20used%20in%20seizures%20and%20as%20mood%20stabilisers%20in%20bipolar%20disorder.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Finerenone%20is%20a%20novel%20non-steroidal%20agent%20used%20to%20slow%20progression%20of%3F%0AAns%3A%20Diabetic%20kidney%20disease%0AWhy%3A%20Finerenone%2C%20a%20non-steroidal%20mineralocorticoid%20receptor%20antagonist%2C%20reduces%20CKD%20progression%20and%20CV%20events%20in%20diabetes.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 30 Nov 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: Paracetamol has good antipyretic and analgesic action but weak?\nAns: Anti-inflammatory\nWhy: Paracetamol has minimal peripheral anti-inflammatory action; mainly central antipyretic/analgesic.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Misoprostol protects against NSAID-induced ulcers because it is a?\nAns: Prostaglandin analogue\nWhy: Misoprostol is a PGE1 analogue replacing protective prostaglandins reduced by NSAIDs.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Febuxostat differs from allopurinol in that it is a?\nAns: Non-purine xanthine oxidase inhibitor\nWhy: Febuxostat is a selective non-purine xanthine oxidase inhibitor; useful in allopurinol intolerance.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Which NSAID has the least cardiovascular risk at low dose?\nAns: Naproxen\nWhy: Naproxen is generally considered to carry the lowest cardiovascular thrombotic risk among NSAIDs.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Bioassay differs from chemical assay because it measures?\nAns: Biological activity on living tissue\nWhy: A bioassay estimates the concentration/potency of a substance by its effect on living tissue, by comparison with a standard.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2030%20Nov%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Paracetamol%20has%20good%20antipyretic%20and%20analgesic%20action%20but%20weak%3F%0AAns%3A%20Anti-inflammatory%0AWhy%3A%20Paracetamol%20has%20minimal%20peripheral%20anti-inflammatory%20action%3B%20mainly%20central%20antipyretic/analgesic.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Misoprostol%20protects%20against%20NSAID-induced%20ulcers%20because%20it%20is%20a%3F%0AAns%3A%20Prostaglandin%20analogue%0AWhy%3A%20Misoprostol%20is%20a%20PGE1%20analogue%20replacing%20protective%20prostaglandins%20reduced%20by%20NSAIDs.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Febuxostat%20differs%20from%20allopurinol%20in%20that%20it%20is%20a%3F%0AAns%3A%20Non-purine%20xanthine%20oxidase%20inhibitor%0AWhy%3A%20Febuxostat%20is%20a%20selective%20non-purine%20xanthine%20oxidase%20inhibitor%3B%20useful%20in%20allopurinol%20intolerance.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Which%20NSAID%20has%20the%20least%20cardiovascular%20risk%20at%20low%20dose%3F%0AAns%3A%20Naproxen%0AWhy%3A%20Naproxen%20is%20generally%20considered%20to%20carry%20the%20lowest%20cardiovascular%20thrombotic%20risk%20among%20NSAIDs.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Bioassay%20differs%20from%20chemical%20assay%20because%20it%20measures%3F%0AAns%3A%20Biological%20activity%20on%20living%20tissue%0AWhy%3A%20A%20bioassay%20estimates%20the%20concentration/potency%20of%20a%20substance%20by%20its%20effect%20on%20living%20tissue%2C%20by%20comparison%20with%20a%20standard.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

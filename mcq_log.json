@@ -1759,6 +1759,61 @@
      "stem": "Finerenone is a novel non-steroidal agent used to slow progression of?"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "source": "bank",
+   "topic_index": 4,
+   "md_paper_index": 0,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "5091772fc436",
+     "stem": "Paracetamol has good antipyretic and analgesic action but weak?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "331076f1d77b",
+     "stem": "Misoprostol protects against NSAID-induced ulcers because it is a?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "34d2ded21ba9",
+     "stem": "Febuxostat differs from allopurinol in that it is a?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "d530c688afda",
+     "stem": "Which NSAID has the least cardiovascular risk at low dose?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "f93126e8819f",
+     "stem": "Bioassay differs from chemical assay because it measures?"
+    }
+   ]
   }
  ]
 }
