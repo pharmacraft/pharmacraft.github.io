@@ -1,77 +1,77 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Paracetamol has good antipyretic and analgesic action but weak?",
+      "topic": "Respiratory",
+      "question": "Montelukast acts by blocking?",
       "options": [
-        "Antihypertensive",
-        "Antiemetic",
-        "Antihistaminic",
-        "Anti-inflammatory"
+        "Histamine",
+        "Beta receptors",
+        "Leukotriene receptors",
+        "Muscarinic receptors"
       ],
-      "correct": 3,
-      "explanation": "Paracetamol has minimal peripheral anti-inflammatory action; mainly central antipyretic/analgesic."
+      "correct": 2,
+      "explanation": "Montelukast is a leukotriene (CysLT1) receptor antagonist used in asthma and allergic rhinitis."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Misoprostol protects against NSAID-induced ulcers because it is a?",
+      "topic": "Respiratory",
+      "question": "Theophylline toxicity can cause?",
       "options": [
-        "H2 blocker",
-        "Prostaglandin analogue",
-        "Antacid",
-        "Proton pump inhibitor"
+        "Constipation",
+        "Seizures and arrhythmias",
+        "Bradycardia",
+        "Hypoglycaemia"
       ],
       "correct": 1,
-      "explanation": "Misoprostol is a PGE1 analogue replacing protective prostaglandins reduced by NSAIDs."
+      "explanation": "Theophylline has a narrow therapeutic index; toxicity causes seizures, tachyarrhythmias and vomiting."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Febuxostat differs from allopurinol in that it is a?",
+      "topic": "Respiratory",
+      "question": "Formoterol can be used as a reliever (unlike salmeterol) because it has?",
       "options": [
-        "COX inhibitor",
-        "Non-purine xanthine oxidase inhibitor",
-        "Uricase",
-        "Uricosuric"
+        "No tachyphylaxis",
+        "Rapid onset despite long action",
+        "Higher potency",
+        "Longer duration"
       ],
       "correct": 1,
-      "explanation": "Febuxostat is a selective non-purine xanthine oxidase inhibitor; useful in allopurinol intolerance."
+      "explanation": "Formoterol is a LABA with a rapid onset, allowing use as a reliever in ICS-formoterol regimens."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Which NSAID has the least cardiovascular risk at low dose?",
+      "topic": "Respiratory",
+      "question": "Tezepelumab acts upstream in asthma by blocking?",
       "options": [
-        "Diclofenac",
-        "Rofecoxib",
-        "Celecoxib",
-        "Naproxen"
+        "IL-5",
+        "Histamine",
+        "IgE",
+        "Thymic stromal lymphopoietin (TSLP)"
       ],
       "correct": 3,
-      "explanation": "Naproxen is generally considered to carry the lowest cardiovascular thrombotic risk among NSAIDs."
+      "explanation": "Tezepelumab blocks TSLP, an upstream epithelial alarmin, reducing both type 2 and non-type 2 inflammation."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "Bioassay differs from chemical assay because it measures?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "Essential medicines are selected based primarily on?",
       "options": [
-        "Biological activity on living tissue",
-        "Chemical concentration",
-        "Molecular weight",
-        "Purity only"
+        "Brand popularity",
+        "Efficacy, safety, and comparative cost-effectiveness for priority health needs",
+        "Novelty",
+        "Lowest cost only"
       ],
-      "correct": 0,
-      "explanation": "A bioassay estimates the concentration/potency of a substance by its effect on living tissue, by comparison with a standard."
+      "correct": 1,
+      "explanation": "The WHO/NLEM essential medicines concept prioritises efficacy, safety and cost-effectiveness for public health."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 30 Nov 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: Paracetamol has good antipyretic and analgesic action but weak?\nAns: Anti-inflammatory\nWhy: Paracetamol has minimal peripheral anti-inflammatory action; mainly central antipyretic/analgesic.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Misoprostol protects against NSAID-induced ulcers because it is a?\nAns: Prostaglandin analogue\nWhy: Misoprostol is a PGE1 analogue replacing protective prostaglandins reduced by NSAIDs.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Febuxostat differs from allopurinol in that it is a?\nAns: Non-purine xanthine oxidase inhibitor\nWhy: Febuxostat is a selective non-purine xanthine oxidase inhibitor; useful in allopurinol intolerance.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Which NSAID has the least cardiovascular risk at low dose?\nAns: Naproxen\nWhy: Naproxen is generally considered to carry the lowest cardiovascular thrombotic risk among NSAIDs.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Bioassay differs from chemical assay because it measures?\nAns: Biological activity on living tissue\nWhy: A bioassay estimates the concentration/potency of a substance by its effect on living tissue, by comparison with a standard.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2030%20Nov%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Paracetamol%20has%20good%20antipyretic%20and%20analgesic%20action%20but%20weak%3F%0AAns%3A%20Anti-inflammatory%0AWhy%3A%20Paracetamol%20has%20minimal%20peripheral%20anti-inflammatory%20action%3B%20mainly%20central%20antipyretic/analgesic.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Misoprostol%20protects%20against%20NSAID-induced%20ulcers%20because%20it%20is%20a%3F%0AAns%3A%20Prostaglandin%20analogue%0AWhy%3A%20Misoprostol%20is%20a%20PGE1%20analogue%20replacing%20protective%20prostaglandins%20reduced%20by%20NSAIDs.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Febuxostat%20differs%20from%20allopurinol%20in%20that%20it%20is%20a%3F%0AAns%3A%20Non-purine%20xanthine%20oxidase%20inhibitor%0AWhy%3A%20Febuxostat%20is%20a%20selective%20non-purine%20xanthine%20oxidase%20inhibitor%3B%20useful%20in%20allopurinol%20intolerance.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Which%20NSAID%20has%20the%20least%20cardiovascular%20risk%20at%20low%20dose%3F%0AAns%3A%20Naproxen%0AWhy%3A%20Naproxen%20is%20generally%20considered%20to%20carry%20the%20lowest%20cardiovascular%20thrombotic%20risk%20among%20NSAIDs.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Bioassay%20differs%20from%20chemical%20assay%20because%20it%20measures%3F%0AAns%3A%20Biological%20activity%20on%20living%20tissue%0AWhy%3A%20A%20bioassay%20estimates%20the%20concentration/potency%20of%20a%20substance%20by%20its%20effect%20on%20living%20tissue%2C%20by%20comparison%20with%20a%20standard.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 01 Dec 2026*\n\n🎓 *MBBS* (Respiratory)\nQ: Montelukast acts by blocking?\nAns: Leukotriene receptors\nWhy: Montelukast is a leukotriene (CysLT1) receptor antagonist used in asthma and allergic rhinitis.\n\n🌍 *FMGE* (Respiratory)\nQ: Theophylline toxicity can cause?\nAns: Seizures and arrhythmias\nWhy: Theophylline has a narrow therapeutic index; toxicity causes seizures, tachyarrhythmias and vomiting.\n\n🩺 *NEET PG* (Respiratory)\nQ: Formoterol can be used as a reliever (unlike salmeterol) because it has?\nAns: Rapid onset despite long action\nWhy: Formoterol is a LABA with a rapid onset, allowing use as a reliever in ICS-formoterol regimens.\n\n🏥 *INI-CET* (Respiratory)\nQ: Tezepelumab acts upstream in asthma by blocking?\nAns: Thymic stromal lymphopoietin (TSLP)\nWhy: Tezepelumab blocks TSLP, an upstream epithelial alarmin, reducing both type 2 and non-type 2 inflammation.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Essential medicines are selected based primarily on?\nAns: Efficacy, safety, and comparative cost-effectiveness for priority health needs\nWhy: The WHO/NLEM essential medicines concept prioritises efficacy, safety and cost-effectiveness for public health.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2001%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Respiratory%29%0AQ%3A%20Montelukast%20acts%20by%20blocking%3F%0AAns%3A%20Leukotriene%20receptors%0AWhy%3A%20Montelukast%20is%20a%20leukotriene%20%28CysLT1%29%20receptor%20antagonist%20used%20in%20asthma%20and%20allergic%20rhinitis.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Respiratory%29%0AQ%3A%20Theophylline%20toxicity%20can%20cause%3F%0AAns%3A%20Seizures%20and%20arrhythmias%0AWhy%3A%20Theophylline%20has%20a%20narrow%20therapeutic%20index%3B%20toxicity%20causes%20seizures%2C%20tachyarrhythmias%20and%20vomiting.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Respiratory%29%0AQ%3A%20Formoterol%20can%20be%20used%20as%20a%20reliever%20%28unlike%20salmeterol%29%20because%20it%20has%3F%0AAns%3A%20Rapid%20onset%20despite%20long%20action%0AWhy%3A%20Formoterol%20is%20a%20LABA%20with%20a%20rapid%20onset%2C%20allowing%20use%20as%20a%20reliever%20in%20ICS-formoterol%20regimens.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Respiratory%29%0AQ%3A%20Tezepelumab%20acts%20upstream%20in%20asthma%20by%20blocking%3F%0AAns%3A%20Thymic%20stromal%20lymphopoietin%20%28TSLP%29%0AWhy%3A%20Tezepelumab%20blocks%20TSLP%2C%20an%20upstream%20epithelial%20alarmin%2C%20reducing%20both%20type%202%20and%20non-type%202%20inflammation.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Essential%20medicines%20are%20selected%20based%20primarily%20on%3F%0AAns%3A%20Efficacy%2C%20safety%2C%20and%20comparative%20cost-effectiveness%20for%20priority%20health%20needs%0AWhy%3A%20The%20WHO/NLEM%20essential%20medicines%20concept%20prioritises%20efficacy%2C%20safety%20and%20cost-effectiveness%20for%20public%20health.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

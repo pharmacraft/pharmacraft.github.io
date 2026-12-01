@@ -1814,6 +1814,61 @@
      "stem": "Bioassay differs from chemical assay because it measures?"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "source": "bank",
+   "topic_index": 5,
+   "md_paper_index": 1,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "cd85ddc08ee8",
+     "stem": "Montelukast acts by blocking?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "c811e21cb585",
+     "stem": "Theophylline toxicity can cause?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "1379afdbc668",
+     "stem": "Formoterol can be used as a reliever (unlike salmeterol) because it has?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "26663c16822e",
+     "stem": "Tezepelumab acts upstream in asthma by blocking?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "9b57e3f3d71b",
+     "stem": "Essential medicines are selected based primarily on?"
+    }
+   ]
   }
  ]
 }
