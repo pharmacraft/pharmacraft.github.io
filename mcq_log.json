@@ -1869,6 +1869,61 @@
      "stem": "Essential medicines are selected based primarily on?"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "bank",
+   "topic_index": 6,
+   "md_paper_index": 2,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "feb0146c8696",
+     "stem": "Ondansetron is an antiemetic that blocks which receptor?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "b60d33af47c7",
+     "stem": "Which drug is used for chemotherapy-induced vomiting as a 5-HT3 blocker?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "931a4dca48ae",
+     "stem": "Rifaximin is used in hepatic encephalopathy because it is a?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "ea521166bde0",
+     "stem": "Tofacitinib used in ulcerative colitis acts by inhibiting?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "18298e3fa9a9",
+     "stem": "First-line for generalised anxiety disorder (long-term) is?"
+    }
+   ]
   }
  ]
 }

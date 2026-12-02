@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Respiratory",
-      "question": "Montelukast acts by blocking?",
+      "topic": "GIT",
+      "question": "Ondansetron is an antiemetic that blocks which receptor?",
       "options": [
-        "Histamine",
-        "Beta receptors",
-        "Leukotriene receptors",
-        "Muscarinic receptors"
+        "M1",
+        "5-HT3",
+        "D2",
+        "H1"
       ],
-      "correct": 2,
-      "explanation": "Montelukast is a leukotriene (CysLT1) receptor antagonist used in asthma and allergic rhinitis."
+      "correct": 1,
+      "explanation": "Ondansetron blocks 5-HT3 receptors; effective against chemotherapy-induced and postoperative nausea."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Respiratory",
-      "question": "Theophylline toxicity can cause?",
+      "topic": "GIT",
+      "question": "Which drug is used for chemotherapy-induced vomiting as a 5-HT3 blocker?",
       "options": [
-        "Constipation",
-        "Seizures and arrhythmias",
-        "Bradycardia",
-        "Hypoglycaemia"
+        "Domperidone",
+        "Hyoscine",
+        "Ondansetron",
+        "Metoclopramide"
       ],
-      "correct": 1,
-      "explanation": "Theophylline has a narrow therapeutic index; toxicity causes seizures, tachyarrhythmias and vomiting."
+      "correct": 2,
+      "explanation": "Ondansetron (5-HT3 antagonist) is highly effective for chemotherapy-induced nausea and vomiting."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Respiratory",
-      "question": "Formoterol can be used as a reliever (unlike salmeterol) because it has?",
+      "topic": "GIT",
+      "question": "Rifaximin is used in hepatic encephalopathy because it is a?",
       "options": [
-        "No tachyphylaxis",
-        "Rapid onset despite long action",
-        "Higher potency",
-        "Longer duration"
+        "Systemic antibiotic",
+        "Laxative",
+        "Prokinetic",
+        "Non-absorbable gut antibiotic"
       ],
-      "correct": 1,
-      "explanation": "Formoterol is a LABA with a rapid onset, allowing use as a reliever in ICS-formoterol regimens."
+      "correct": 3,
+      "explanation": "Rifaximin is a poorly absorbed antibiotic reducing ammonia-producing gut bacteria."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Respiratory",
-      "question": "Tezepelumab acts upstream in asthma by blocking?",
+      "topic": "GIT",
+      "question": "Tofacitinib used in ulcerative colitis acts by inhibiting?",
       "options": [
+        "Integrin",
         "IL-5",
-        "Histamine",
-        "IgE",
-        "Thymic stromal lymphopoietin (TSLP)"
+        "TNF",
+        "Janus kinase (JAK)"
       ],
       "correct": 3,
-      "explanation": "Tezepelumab blocks TSLP, an upstream epithelial alarmin, reducing both type 2 and non-type 2 inflammation."
+      "explanation": "Tofacitinib is an oral JAK inhibitor; carries risks of infection and thromboembolism."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper II: Clinical Pharmacology",
-      "question": "Essential medicines are selected based primarily on?",
+      "topic": "Paper III: Systemic",
+      "question": "First-line for generalised anxiety disorder (long-term) is?",
       "options": [
-        "Brand popularity",
-        "Efficacy, safety, and comparative cost-effectiveness for priority health needs",
-        "Novelty",
-        "Lowest cost only"
+        "Barbiturates",
+        "Antipsychotics",
+        "Benzodiazepines",
+        "SSRIs/SNRIs"
       ],
-      "correct": 1,
-      "explanation": "The WHO/NLEM essential medicines concept prioritises efficacy, safety and cost-effectiveness for public health."
+      "correct": 3,
+      "explanation": "SSRIs/SNRIs are first-line for long-term anxiety; benzodiazepines are limited to short-term use due to dependence."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 01 Dec 2026*\n\n🎓 *MBBS* (Respiratory)\nQ: Montelukast acts by blocking?\nAns: Leukotriene receptors\nWhy: Montelukast is a leukotriene (CysLT1) receptor antagonist used in asthma and allergic rhinitis.\n\n🌍 *FMGE* (Respiratory)\nQ: Theophylline toxicity can cause?\nAns: Seizures and arrhythmias\nWhy: Theophylline has a narrow therapeutic index; toxicity causes seizures, tachyarrhythmias and vomiting.\n\n🩺 *NEET PG* (Respiratory)\nQ: Formoterol can be used as a reliever (unlike salmeterol) because it has?\nAns: Rapid onset despite long action\nWhy: Formoterol is a LABA with a rapid onset, allowing use as a reliever in ICS-formoterol regimens.\n\n🏥 *INI-CET* (Respiratory)\nQ: Tezepelumab acts upstream in asthma by blocking?\nAns: Thymic stromal lymphopoietin (TSLP)\nWhy: Tezepelumab blocks TSLP, an upstream epithelial alarmin, reducing both type 2 and non-type 2 inflammation.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Essential medicines are selected based primarily on?\nAns: Efficacy, safety, and comparative cost-effectiveness for priority health needs\nWhy: The WHO/NLEM essential medicines concept prioritises efficacy, safety and cost-effectiveness for public health.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2001%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Respiratory%29%0AQ%3A%20Montelukast%20acts%20by%20blocking%3F%0AAns%3A%20Leukotriene%20receptors%0AWhy%3A%20Montelukast%20is%20a%20leukotriene%20%28CysLT1%29%20receptor%20antagonist%20used%20in%20asthma%20and%20allergic%20rhinitis.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Respiratory%29%0AQ%3A%20Theophylline%20toxicity%20can%20cause%3F%0AAns%3A%20Seizures%20and%20arrhythmias%0AWhy%3A%20Theophylline%20has%20a%20narrow%20therapeutic%20index%3B%20toxicity%20causes%20seizures%2C%20tachyarrhythmias%20and%20vomiting.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Respiratory%29%0AQ%3A%20Formoterol%20can%20be%20used%20as%20a%20reliever%20%28unlike%20salmeterol%29%20because%20it%20has%3F%0AAns%3A%20Rapid%20onset%20despite%20long%20action%0AWhy%3A%20Formoterol%20is%20a%20LABA%20with%20a%20rapid%20onset%2C%20allowing%20use%20as%20a%20reliever%20in%20ICS-formoterol%20regimens.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Respiratory%29%0AQ%3A%20Tezepelumab%20acts%20upstream%20in%20asthma%20by%20blocking%3F%0AAns%3A%20Thymic%20stromal%20lymphopoietin%20%28TSLP%29%0AWhy%3A%20Tezepelumab%20blocks%20TSLP%2C%20an%20upstream%20epithelial%20alarmin%2C%20reducing%20both%20type%202%20and%20non-type%202%20inflammation.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Essential%20medicines%20are%20selected%20based%20primarily%20on%3F%0AAns%3A%20Efficacy%2C%20safety%2C%20and%20comparative%20cost-effectiveness%20for%20priority%20health%20needs%0AWhy%3A%20The%20WHO/NLEM%20essential%20medicines%20concept%20prioritises%20efficacy%2C%20safety%20and%20cost-effectiveness%20for%20public%20health.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 02 Dec 2026*\n\n🎓 *MBBS* (GIT)\nQ: Ondansetron is an antiemetic that blocks which receptor?\nAns: 5-HT3\nWhy: Ondansetron blocks 5-HT3 receptors; effective against chemotherapy-induced and postoperative nausea.\n\n🌍 *FMGE* (GIT)\nQ: Which drug is used for chemotherapy-induced vomiting as a 5-HT3 blocker?\nAns: Ondansetron\nWhy: Ondansetron (5-HT3 antagonist) is highly effective for chemotherapy-induced nausea and vomiting.\n\n🩺 *NEET PG* (GIT)\nQ: Rifaximin is used in hepatic encephalopathy because it is a?\nAns: Non-absorbable gut antibiotic\nWhy: Rifaximin is a poorly absorbed antibiotic reducing ammonia-producing gut bacteria.\n\n🏥 *INI-CET* (GIT)\nQ: Tofacitinib used in ulcerative colitis acts by inhibiting?\nAns: Janus kinase (JAK)\nWhy: Tofacitinib is an oral JAK inhibitor; carries risks of infection and thromboembolism.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: First-line for generalised anxiety disorder (long-term) is?\nAns: SSRIs/SNRIs\nWhy: SSRIs/SNRIs are first-line for long-term anxiety; benzodiazepines are limited to short-term use due to dependence.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2002%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28GIT%29%0AQ%3A%20Ondansetron%20is%20an%20antiemetic%20that%20blocks%20which%20receptor%3F%0AAns%3A%205-HT3%0AWhy%3A%20Ondansetron%20blocks%205-HT3%20receptors%3B%20effective%20against%20chemotherapy-induced%20and%20postoperative%20nausea.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28GIT%29%0AQ%3A%20Which%20drug%20is%20used%20for%20chemotherapy-induced%20vomiting%20as%20a%205-HT3%20blocker%3F%0AAns%3A%20Ondansetron%0AWhy%3A%20Ondansetron%20%285-HT3%20antagonist%29%20is%20highly%20effective%20for%20chemotherapy-induced%20nausea%20and%20vomiting.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28GIT%29%0AQ%3A%20Rifaximin%20is%20used%20in%20hepatic%20encephalopathy%20because%20it%20is%20a%3F%0AAns%3A%20Non-absorbable%20gut%20antibiotic%0AWhy%3A%20Rifaximin%20is%20a%20poorly%20absorbed%20antibiotic%20reducing%20ammonia-producing%20gut%20bacteria.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28GIT%29%0AQ%3A%20Tofacitinib%20used%20in%20ulcerative%20colitis%20acts%20by%20inhibiting%3F%0AAns%3A%20Janus%20kinase%20%28JAK%29%0AWhy%3A%20Tofacitinib%20is%20an%20oral%20JAK%20inhibitor%3B%20carries%20risks%20of%20infection%20and%20thromboembolism.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20First-line%20for%20generalised%20anxiety%20disorder%20%28long-term%29%20is%3F%0AAns%3A%20SSRIs/SNRIs%0AWhy%3A%20SSRIs/SNRIs%20are%20first-line%20for%20long-term%20anxiety%3B%20benzodiazepines%20are%20limited%20to%20short-term%20use%20due%20to%20dependence.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
