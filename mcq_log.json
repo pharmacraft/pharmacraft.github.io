@@ -1979,6 +1979,61 @@
      "stem": "Which class of antidiabetic drugs showed cardiorenal protection, changing guidelines?"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "source": "bank",
+   "topic_index": 8,
+   "md_paper_index": 0,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "69b1c3ab6bcb",
+     "stem": "Ciprofloxacin inhibits which bacterial enzyme?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "af4adc7535be",
+     "stem": "Ceftriaxone belongs to which generation of cephalosporins?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "83d83a7fe77f",
+     "stem": "Daptomycin should not be used for pneumonia because it is inactivated by?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "10267c9e485e",
+     "stem": "Beta-lactams are most effective when dosing optimises?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "c6d691ea0ae5",
+     "stem": "The 'matching' method in bioassay improves accuracy by?"
+    }
+   ]
   }
  ]
 }

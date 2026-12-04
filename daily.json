@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Endocrine",
-      "question": "Levothyroxine is used to treat?",
+      "topic": "Antibacterials",
+      "question": "Ciprofloxacin inhibits which bacterial enzyme?",
       "options": [
-        "Cushing syndrome",
-        "Diabetes",
-        "Hyperthyroidism",
-        "Hypothyroidism"
+        "Transpeptidase",
+        "DNA gyrase",
+        "Dihydrofolate reductase",
+        "RNA polymerase"
       ],
-      "correct": 3,
-      "explanation": "Levothyroxine (T4) replaces deficient thyroid hormone in hypothyroidism."
+      "correct": 1,
+      "explanation": "Fluoroquinolones inhibit DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Endocrine",
-      "question": "Acarbose lowers post-meal glucose by inhibiting?",
+      "topic": "Antibacterials",
+      "question": "Ceftriaxone belongs to which generation of cephalosporins?",
       "options": [
-        "Alpha-glucosidase",
-        "DPP-4",
-        "Insulin release",
-        "Hepatic gluconeogenesis"
+        "Fifth",
+        "Third",
+        "Second",
+        "First"
       ],
-      "correct": 0,
-      "explanation": "Acarbose inhibits intestinal alpha-glucosidase, slowing carbohydrate absorption; causes flatulence."
+      "correct": 1,
+      "explanation": "Ceftriaxone is a third-generation cephalosporin with good Gram-negative and CNS penetration."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Endocrine",
-      "question": "GLP-1 agonists (semaglutide) are contraindicated with a personal/family history of?",
+      "topic": "Antibacterials",
+      "question": "Daptomycin should not be used for pneumonia because it is inactivated by?",
       "options": [
-        "Medullary thyroid carcinoma/MEN2",
-        "Gout",
-        "Asthma",
-        "Hypertension"
+        "Serum",
+        "Bile",
+        "Pulmonary surfactant",
+        "Gastric acid"
       ],
-      "correct": 0,
-      "explanation": "GLP-1 agonists carry a warning for medullary thyroid carcinoma and are contraindicated in MEN2."
+      "correct": 2,
+      "explanation": "Daptomycin is inactivated by lung surfactant, so it is ineffective for pneumonia."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Endocrine",
-      "question": "Pioglitazone is avoided in heart failure because it causes?",
+      "topic": "Antibacterials",
+      "question": "Beta-lactams are most effective when dosing optimises?",
       "options": [
-        "Fluid retention/oedema",
-        "Bradycardia",
-        "Arrhythmia",
-        "Hypotension"
+        "Peak concentration",
+        "Time above MIC",
+        "AUC/MIC only",
+        "Single large dose"
       ],
-      "correct": 0,
-      "explanation": "Thiazolidinediones promote renal sodium/fluid retention, worsening heart failure."
+      "correct": 1,
+      "explanation": "Beta-lactams show time-dependent killing; efficacy correlates with the time concentration stays above the MIC."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Which class of antidiabetic drugs showed cardiorenal protection, changing guidelines?",
+      "topic": "Paper I: General/Experimental",
+      "question": "The 'matching' method in bioassay improves accuracy by?",
       "options": [
-        "Sulfonylureas",
-        "Meglitinides",
-        "Alpha-glucosidase inhibitors",
-        "SGLT2 inhibitors"
+        "Using one dose",
+        "Comparing test and standard responses of equal magnitude",
+        "Using a single animal",
+        "Random dosing"
       ],
-      "correct": 3,
-      "explanation": "SGLT2 inhibitors demonstrated cardiovascular and renal protection, now recommended early in high-risk T2DM."
+      "correct": 1,
+      "explanation": "In the matching bioassay, a test response is bracketed/matched against standard responses for estimation."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 03 Dec 2026*\n\n🎓 *MBBS* (Endocrine)\nQ: Levothyroxine is used to treat?\nAns: Hypothyroidism\nWhy: Levothyroxine (T4) replaces deficient thyroid hormone in hypothyroidism.\n\n🌍 *FMGE* (Endocrine)\nQ: Acarbose lowers post-meal glucose by inhibiting?\nAns: Alpha-glucosidase\nWhy: Acarbose inhibits intestinal alpha-glucosidase, slowing carbohydrate absorption; causes flatulence.\n\n🩺 *NEET PG* (Endocrine)\nQ: GLP-1 agonists (semaglutide) are contraindicated with a personal/family history of?\nAns: Medullary thyroid carcinoma/MEN2\nWhy: GLP-1 agonists carry a warning for medullary thyroid carcinoma and are contraindicated in MEN2.\n\n🏥 *INI-CET* (Endocrine)\nQ: Pioglitazone is avoided in heart failure because it causes?\nAns: Fluid retention/oedema\nWhy: Thiazolidinediones promote renal sodium/fluid retention, worsening heart failure.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Which class of antidiabetic drugs showed cardiorenal protection, changing guidelines?\nAns: SGLT2 inhibitors\nWhy: SGLT2 inhibitors demonstrated cardiovascular and renal protection, now recommended early in high-risk T2DM.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2003%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Endocrine%29%0AQ%3A%20Levothyroxine%20is%20used%20to%20treat%3F%0AAns%3A%20Hypothyroidism%0AWhy%3A%20Levothyroxine%20%28T4%29%20replaces%20deficient%20thyroid%20hormone%20in%20hypothyroidism.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Endocrine%29%0AQ%3A%20Acarbose%20lowers%20post-meal%20glucose%20by%20inhibiting%3F%0AAns%3A%20Alpha-glucosidase%0AWhy%3A%20Acarbose%20inhibits%20intestinal%20alpha-glucosidase%2C%20slowing%20carbohydrate%20absorption%3B%20causes%20flatulence.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Endocrine%29%0AQ%3A%20GLP-1%20agonists%20%28semaglutide%29%20are%20contraindicated%20with%20a%20personal/family%20history%20of%3F%0AAns%3A%20Medullary%20thyroid%20carcinoma/MEN2%0AWhy%3A%20GLP-1%20agonists%20carry%20a%20warning%20for%20medullary%20thyroid%20carcinoma%20and%20are%20contraindicated%20in%20MEN2.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Endocrine%29%0AQ%3A%20Pioglitazone%20is%20avoided%20in%20heart%20failure%20because%20it%20causes%3F%0AAns%3A%20Fluid%20retention/oedema%0AWhy%3A%20Thiazolidinediones%20promote%20renal%20sodium/fluid%20retention%2C%20worsening%20heart%20failure.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Which%20class%20of%20antidiabetic%20drugs%20showed%20cardiorenal%20protection%2C%20changing%20guidelines%3F%0AAns%3A%20SGLT2%20inhibitors%0AWhy%3A%20SGLT2%20inhibitors%20demonstrated%20cardiovascular%20and%20renal%20protection%2C%20now%20recommended%20early%20in%20high-risk%20T2DM.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 04 Dec 2026*\n\n🎓 *MBBS* (Antibacterials)\nQ: Ciprofloxacin inhibits which bacterial enzyme?\nAns: DNA gyrase\nWhy: Fluoroquinolones inhibit DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication.\n\n🌍 *FMGE* (Antibacterials)\nQ: Ceftriaxone belongs to which generation of cephalosporins?\nAns: Third\nWhy: Ceftriaxone is a third-generation cephalosporin with good Gram-negative and CNS penetration.\n\n🩺 *NEET PG* (Antibacterials)\nQ: Daptomycin should not be used for pneumonia because it is inactivated by?\nAns: Pulmonary surfactant\nWhy: Daptomycin is inactivated by lung surfactant, so it is ineffective for pneumonia.\n\n🏥 *INI-CET* (Antibacterials)\nQ: Beta-lactams are most effective when dosing optimises?\nAns: Time above MIC\nWhy: Beta-lactams show time-dependent killing; efficacy correlates with the time concentration stays above the MIC.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: The 'matching' method in bioassay improves accuracy by?\nAns: Comparing test and standard responses of equal magnitude\nWhy: In the matching bioassay, a test response is bracketed/matched against standard responses for estimation.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2004%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Antibacterials%29%0AQ%3A%20Ciprofloxacin%20inhibits%20which%20bacterial%20enzyme%3F%0AAns%3A%20DNA%20gyrase%0AWhy%3A%20Fluoroquinolones%20inhibit%20DNA%20gyrase%20%28topoisomerase%20II%29%20and%20topoisomerase%20IV%2C%20blocking%20DNA%20replication.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Antibacterials%29%0AQ%3A%20Ceftriaxone%20belongs%20to%20which%20generation%20of%20cephalosporins%3F%0AAns%3A%20Third%0AWhy%3A%20Ceftriaxone%20is%20a%20third-generation%20cephalosporin%20with%20good%20Gram-negative%20and%20CNS%20penetration.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Antibacterials%29%0AQ%3A%20Daptomycin%20should%20not%20be%20used%20for%20pneumonia%20because%20it%20is%20inactivated%20by%3F%0AAns%3A%20Pulmonary%20surfactant%0AWhy%3A%20Daptomycin%20is%20inactivated%20by%20lung%20surfactant%2C%20so%20it%20is%20ineffective%20for%20pneumonia.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Antibacterials%29%0AQ%3A%20Beta-lactams%20are%20most%20effective%20when%20dosing%20optimises%3F%0AAns%3A%20Time%20above%20MIC%0AWhy%3A%20Beta-lactams%20show%20time-dependent%20killing%3B%20efficacy%20correlates%20with%20the%20time%20concentration%20stays%20above%20the%20MIC.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20The%20%27matching%27%20method%20in%20bioassay%20improves%20accuracy%20by%3F%0AAns%3A%20Comparing%20test%20and%20standard%20responses%20of%20equal%20magnitude%0AWhy%3A%20In%20the%20matching%20bioassay%2C%20a%20test%20response%20is%20bracketed/matched%20against%20standard%20responses%20for%20estimation.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
