@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Antibacterials",
-      "question": "Ciprofloxacin inhibits which bacterial enzyme?",
+      "topic": "Antiviral/Fungal/Protozoal/Helminth",
+      "question": "Chloroquine is used to treat?",
       "options": [
-        "Transpeptidase",
-        "DNA gyrase",
-        "Dihydrofolate reductase",
-        "RNA polymerase"
+        "Filariasis",
+        "Malaria",
+        "Amoebiasis only",
+        "Tuberculosis"
       ],
       "correct": 1,
-      "explanation": "Fluoroquinolones inhibit DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication."
+      "explanation": "Chloroquine is used for sensitive Plasmodium malaria; resistance is now widespread in P. falciparum."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Antibacterials",
-      "question": "Ceftriaxone belongs to which generation of cephalosporins?",
+      "topic": "Antiviral/Fungal/Protozoal/Helminth",
+      "question": "Nystatin is used mainly for?",
       "options": [
-        "Fifth",
-        "Third",
-        "Second",
-        "First"
+        "Oral/vaginal candidiasis (topical)",
+        "Systemic candidiasis",
+        "Dermatophytes",
+        "Aspergillosis"
       ],
-      "correct": 1,
-      "explanation": "Ceftriaxone is a third-generation cephalosporin with good Gram-negative and CNS penetration."
+      "correct": 0,
+      "explanation": "Nystatin is too toxic for systemic use; it is applied topically for oral and vaginal candidiasis."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Antibacterials",
-      "question": "Daptomycin should not be used for pneumonia because it is inactivated by?",
+      "topic": "Antiviral/Fungal/Protozoal/Helminth",
+      "question": "Voriconazole is the drug of choice for?",
       "options": [
-        "Serum",
-        "Bile",
-        "Pulmonary surfactant",
-        "Gastric acid"
+        "Candida UTI",
+        "Dermatophytes",
+        "Invasive aspergillosis",
+        "Malaria"
       ],
       "correct": 2,
-      "explanation": "Daptomycin is inactivated by lung surfactant, so it is ineffective for pneumonia."
+      "explanation": "Voriconazole is first-line for invasive aspergillosis; it inhibits fungal CYP ergosterol synthesis."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Antibacterials",
-      "question": "Beta-lactams are most effective when dosing optimises?",
+      "topic": "Antiviral/Fungal/Protozoal/Helminth",
+      "question": "Amphotericin B nephrotoxicity is reduced by using?",
       "options": [
-        "Peak concentration",
-        "Time above MIC",
-        "AUC/MIC only",
-        "Single large dose"
+        "Liposomal formulations",
+        "Combination with azoles",
+        "Higher doses",
+        "Oral route"
       ],
-      "correct": 1,
-      "explanation": "Beta-lactams show time-dependent killing; efficacy correlates with the time concentration stays above the MIC."
+      "correct": 0,
+      "explanation": "Liposomal amphotericin B reduces nephrotoxicity and infusion reactions compared with the conventional form."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "The 'matching' method in bioassay improves accuracy by?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "A randomised controlled trial minimises which bias by random allocation?",
       "options": [
-        "Using one dose",
-        "Comparing test and standard responses of equal magnitude",
-        "Using a single animal",
-        "Random dosing"
+        "Observer bias only",
+        "Recall bias",
+        "Publication bias",
+        "Selection/confounding bias"
       ],
-      "correct": 1,
-      "explanation": "In the matching bioassay, a test response is bracketed/matched against standard responses for estimation."
+      "correct": 3,
+      "explanation": "Randomisation balances known and unknown confounders, minimising selection and confounding bias."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 04 Dec 2026*\n\n🎓 *MBBS* (Antibacterials)\nQ: Ciprofloxacin inhibits which bacterial enzyme?\nAns: DNA gyrase\nWhy: Fluoroquinolones inhibit DNA gyrase (topoisomerase II) and topoisomerase IV, blocking DNA replication.\n\n🌍 *FMGE* (Antibacterials)\nQ: Ceftriaxone belongs to which generation of cephalosporins?\nAns: Third\nWhy: Ceftriaxone is a third-generation cephalosporin with good Gram-negative and CNS penetration.\n\n🩺 *NEET PG* (Antibacterials)\nQ: Daptomycin should not be used for pneumonia because it is inactivated by?\nAns: Pulmonary surfactant\nWhy: Daptomycin is inactivated by lung surfactant, so it is ineffective for pneumonia.\n\n🏥 *INI-CET* (Antibacterials)\nQ: Beta-lactams are most effective when dosing optimises?\nAns: Time above MIC\nWhy: Beta-lactams show time-dependent killing; efficacy correlates with the time concentration stays above the MIC.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: The 'matching' method in bioassay improves accuracy by?\nAns: Comparing test and standard responses of equal magnitude\nWhy: In the matching bioassay, a test response is bracketed/matched against standard responses for estimation.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2004%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Antibacterials%29%0AQ%3A%20Ciprofloxacin%20inhibits%20which%20bacterial%20enzyme%3F%0AAns%3A%20DNA%20gyrase%0AWhy%3A%20Fluoroquinolones%20inhibit%20DNA%20gyrase%20%28topoisomerase%20II%29%20and%20topoisomerase%20IV%2C%20blocking%20DNA%20replication.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Antibacterials%29%0AQ%3A%20Ceftriaxone%20belongs%20to%20which%20generation%20of%20cephalosporins%3F%0AAns%3A%20Third%0AWhy%3A%20Ceftriaxone%20is%20a%20third-generation%20cephalosporin%20with%20good%20Gram-negative%20and%20CNS%20penetration.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Antibacterials%29%0AQ%3A%20Daptomycin%20should%20not%20be%20used%20for%20pneumonia%20because%20it%20is%20inactivated%20by%3F%0AAns%3A%20Pulmonary%20surfactant%0AWhy%3A%20Daptomycin%20is%20inactivated%20by%20lung%20surfactant%2C%20so%20it%20is%20ineffective%20for%20pneumonia.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Antibacterials%29%0AQ%3A%20Beta-lactams%20are%20most%20effective%20when%20dosing%20optimises%3F%0AAns%3A%20Time%20above%20MIC%0AWhy%3A%20Beta-lactams%20show%20time-dependent%20killing%3B%20efficacy%20correlates%20with%20the%20time%20concentration%20stays%20above%20the%20MIC.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20The%20%27matching%27%20method%20in%20bioassay%20improves%20accuracy%20by%3F%0AAns%3A%20Comparing%20test%20and%20standard%20responses%20of%20equal%20magnitude%0AWhy%3A%20In%20the%20matching%20bioassay%2C%20a%20test%20response%20is%20bracketed/matched%20against%20standard%20responses%20for%20estimation.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 05 Dec 2026*\n\n🎓 *MBBS* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Chloroquine is used to treat?\nAns: Malaria\nWhy: Chloroquine is used for sensitive Plasmodium malaria; resistance is now widespread in P. falciparum.\n\n🌍 *FMGE* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Nystatin is used mainly for?\nAns: Oral/vaginal candidiasis (topical)\nWhy: Nystatin is too toxic for systemic use; it is applied topically for oral and vaginal candidiasis.\n\n🩺 *NEET PG* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Voriconazole is the drug of choice for?\nAns: Invasive aspergillosis\nWhy: Voriconazole is first-line for invasive aspergillosis; it inhibits fungal CYP ergosterol synthesis.\n\n🏥 *INI-CET* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Amphotericin B nephrotoxicity is reduced by using?\nAns: Liposomal formulations\nWhy: Liposomal amphotericin B reduces nephrotoxicity and infusion reactions compared with the conventional form.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: A randomised controlled trial minimises which bias by random allocation?\nAns: Selection/confounding bias\nWhy: Randomisation balances known and unknown confounders, minimising selection and confounding bias.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2005%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Chloroquine%20is%20used%20to%20treat%3F%0AAns%3A%20Malaria%0AWhy%3A%20Chloroquine%20is%20used%20for%20sensitive%20Plasmodium%20malaria%3B%20resistance%20is%20now%20widespread%20in%20P.%20falciparum.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Nystatin%20is%20used%20mainly%20for%3F%0AAns%3A%20Oral/vaginal%20candidiasis%20%28topical%29%0AWhy%3A%20Nystatin%20is%20too%20toxic%20for%20systemic%20use%3B%20it%20is%20applied%20topically%20for%20oral%20and%20vaginal%20candidiasis.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Voriconazole%20is%20the%20drug%20of%20choice%20for%3F%0AAns%3A%20Invasive%20aspergillosis%0AWhy%3A%20Voriconazole%20is%20first-line%20for%20invasive%20aspergillosis%3B%20it%20inhibits%20fungal%20CYP%20ergosterol%20synthesis.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Amphotericin%20B%20nephrotoxicity%20is%20reduced%20by%20using%3F%0AAns%3A%20Liposomal%20formulations%0AWhy%3A%20Liposomal%20amphotericin%20B%20reduces%20nephrotoxicity%20and%20infusion%20reactions%20compared%20with%20the%20conventional%20form.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20A%20randomised%20controlled%20trial%20minimises%20which%20bias%20by%20random%20allocation%3F%0AAns%3A%20Selection/confounding%20bias%0AWhy%3A%20Randomisation%20balances%20known%20and%20unknown%20confounders%2C%20minimising%20selection%20and%20confounding%20bias.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

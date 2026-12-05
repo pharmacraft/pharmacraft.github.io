@@ -2034,6 +2034,61 @@
      "stem": "The 'matching' method in bioassay improves accuracy by?"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "source": "bank",
+   "topic_index": 9,
+   "md_paper_index": 1,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "998d12a70fd4",
+     "stem": "Chloroquine is used to treat?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "093c98503829",
+     "stem": "Nystatin is used mainly for?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "847f64be110d",
+     "stem": "Voriconazole is the drug of choice for?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "51351fb1e5ca",
+     "stem": "Amphotericin B nephrotoxicity is reduced by using?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "1a04e40fab34",
+     "stem": "A randomised controlled trial minimises which bias by random allocation?"
+    }
+   ]
   }
  ]
 }
