@@ -2089,6 +2089,61 @@
      "stem": "A randomised controlled trial minimises which bias by random allocation?"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "source": "bank",
+   "topic_index": 10,
+   "md_paper_index": 2,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "ab9502e686e9",
+     "stem": "Cyclosporine is used mainly as a(n)?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "955049181802",
+     "stem": "Allopurinol is given with chemotherapy to prevent?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "96f19f63a69c",
+     "stem": "Imatinib resistance in CML may be overcome by?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "d12679ebe147",
+     "stem": "Trastuzumab-induced cardiotoxicity differs from anthracycline toxicity in being?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "bf751b90c802",
+     "stem": "Which antiplatelet strategy is standard after drug-eluting stent placement?"
+    }
+   ]
   }
  ]
 }

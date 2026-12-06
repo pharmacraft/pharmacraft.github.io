@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Antiviral/Fungal/Protozoal/Helminth",
-      "question": "Chloroquine is used to treat?",
+      "topic": "Anticancer & Immuno",
+      "question": "Cyclosporine is used mainly as a(n)?",
       "options": [
-        "Filariasis",
-        "Malaria",
-        "Amoebiasis only",
-        "Tuberculosis"
+        "Antibiotic",
+        "Antiviral",
+        "Immunosuppressant",
+        "Anticancer drug"
       ],
-      "correct": 1,
-      "explanation": "Chloroquine is used for sensitive Plasmodium malaria; resistance is now widespread in P. falciparum."
+      "correct": 2,
+      "explanation": "Cyclosporine inhibits calcineurin, reducing IL-2 and T-cell activation; used to prevent transplant rejection."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Antiviral/Fungal/Protozoal/Helminth",
-      "question": "Nystatin is used mainly for?",
+      "topic": "Anticancer & Immuno",
+      "question": "Allopurinol is given with chemotherapy to prevent?",
       "options": [
-        "Oral/vaginal candidiasis (topical)",
-        "Systemic candidiasis",
-        "Dermatophytes",
-        "Aspergillosis"
+        "Alopecia",
+        "Nausea",
+        "Neuropathy",
+        "Tumour lysis syndrome (hyperuricaemia)"
       ],
-      "correct": 0,
-      "explanation": "Nystatin is too toxic for systemic use; it is applied topically for oral and vaginal candidiasis."
+      "correct": 3,
+      "explanation": "Allopurinol reduces uric acid from rapid tumour cell lysis, preventing urate nephropathy."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Antiviral/Fungal/Protozoal/Helminth",
-      "question": "Voriconazole is the drug of choice for?",
+      "topic": "Anticancer & Immuno",
+      "question": "Imatinib resistance in CML may be overcome by?",
       "options": [
-        "Candida UTI",
-        "Dermatophytes",
-        "Invasive aspergillosis",
-        "Malaria"
+        "Rituximab",
+        "Second-generation TKIs (dasatinib/nilotinib)",
+        "Methotrexate",
+        "Vincristine"
       ],
-      "correct": 2,
-      "explanation": "Voriconazole is first-line for invasive aspergillosis; it inhibits fungal CYP ergosterol synthesis."
+      "correct": 1,
+      "explanation": "Dasatinib and nilotinib are used when imatinib fails due to BCR-ABL mutations."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Antiviral/Fungal/Protozoal/Helminth",
-      "question": "Amphotericin B nephrotoxicity is reduced by using?",
+      "topic": "Anticancer & Immuno",
+      "question": "Trastuzumab-induced cardiotoxicity differs from anthracycline toxicity in being?",
       "options": [
-        "Liposomal formulations",
-        "Combination with azoles",
-        "Higher doses",
-        "Oral route"
+        "Immediate",
+        "Usually reversible and not dose-cumulative",
+        "Dose-dependent and irreversible",
+        "Fatal always"
       ],
-      "correct": 0,
-      "explanation": "Liposomal amphotericin B reduces nephrotoxicity and infusion reactions compared with the conventional form."
+      "correct": 1,
+      "explanation": "Trastuzumab cardiotoxicity is typically reversible and not cumulative, unlike anthracycline damage."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper II: Clinical Pharmacology",
-      "question": "A randomised controlled trial minimises which bias by random allocation?",
+      "topic": "Paper III: Systemic",
+      "question": "Which antiplatelet strategy is standard after drug-eluting stent placement?",
       "options": [
-        "Observer bias only",
-        "Recall bias",
-        "Publication bias",
-        "Selection/confounding bias"
+        "Dual antiplatelet therapy (aspirin + P2Y12 inhibitor)",
+        "Aspirin alone",
+        "No therapy",
+        "Warfarin alone"
       ],
-      "correct": 3,
-      "explanation": "Randomisation balances known and unknown confounders, minimising selection and confounding bias."
+      "correct": 0,
+      "explanation": "DAPT prevents stent thrombosis; duration depends on bleeding and ischaemic risk."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 05 Dec 2026*\n\n🎓 *MBBS* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Chloroquine is used to treat?\nAns: Malaria\nWhy: Chloroquine is used for sensitive Plasmodium malaria; resistance is now widespread in P. falciparum.\n\n🌍 *FMGE* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Nystatin is used mainly for?\nAns: Oral/vaginal candidiasis (topical)\nWhy: Nystatin is too toxic for systemic use; it is applied topically for oral and vaginal candidiasis.\n\n🩺 *NEET PG* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Voriconazole is the drug of choice for?\nAns: Invasive aspergillosis\nWhy: Voriconazole is first-line for invasive aspergillosis; it inhibits fungal CYP ergosterol synthesis.\n\n🏥 *INI-CET* (Antiviral/Fungal/Protozoal/Helminth)\nQ: Amphotericin B nephrotoxicity is reduced by using?\nAns: Liposomal formulations\nWhy: Liposomal amphotericin B reduces nephrotoxicity and infusion reactions compared with the conventional form.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: A randomised controlled trial minimises which bias by random allocation?\nAns: Selection/confounding bias\nWhy: Randomisation balances known and unknown confounders, minimising selection and confounding bias.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2005%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Chloroquine%20is%20used%20to%20treat%3F%0AAns%3A%20Malaria%0AWhy%3A%20Chloroquine%20is%20used%20for%20sensitive%20Plasmodium%20malaria%3B%20resistance%20is%20now%20widespread%20in%20P.%20falciparum.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Nystatin%20is%20used%20mainly%20for%3F%0AAns%3A%20Oral/vaginal%20candidiasis%20%28topical%29%0AWhy%3A%20Nystatin%20is%20too%20toxic%20for%20systemic%20use%3B%20it%20is%20applied%20topically%20for%20oral%20and%20vaginal%20candidiasis.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Voriconazole%20is%20the%20drug%20of%20choice%20for%3F%0AAns%3A%20Invasive%20aspergillosis%0AWhy%3A%20Voriconazole%20is%20first-line%20for%20invasive%20aspergillosis%3B%20it%20inhibits%20fungal%20CYP%20ergosterol%20synthesis.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Antiviral/Fungal/Protozoal/Helminth%29%0AQ%3A%20Amphotericin%20B%20nephrotoxicity%20is%20reduced%20by%20using%3F%0AAns%3A%20Liposomal%20formulations%0AWhy%3A%20Liposomal%20amphotericin%20B%20reduces%20nephrotoxicity%20and%20infusion%20reactions%20compared%20with%20the%20conventional%20form.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20A%20randomised%20controlled%20trial%20minimises%20which%20bias%20by%20random%20allocation%3F%0AAns%3A%20Selection/confounding%20bias%0AWhy%3A%20Randomisation%20balances%20known%20and%20unknown%20confounders%2C%20minimising%20selection%20and%20confounding%20bias.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 06 Dec 2026*\n\n🎓 *MBBS* (Anticancer & Immuno)\nQ: Cyclosporine is used mainly as a(n)?\nAns: Immunosuppressant\nWhy: Cyclosporine inhibits calcineurin, reducing IL-2 and T-cell activation; used to prevent transplant rejection.\n\n🌍 *FMGE* (Anticancer & Immuno)\nQ: Allopurinol is given with chemotherapy to prevent?\nAns: Tumour lysis syndrome (hyperuricaemia)\nWhy: Allopurinol reduces uric acid from rapid tumour cell lysis, preventing urate nephropathy.\n\n🩺 *NEET PG* (Anticancer & Immuno)\nQ: Imatinib resistance in CML may be overcome by?\nAns: Second-generation TKIs (dasatinib/nilotinib)\nWhy: Dasatinib and nilotinib are used when imatinib fails due to BCR-ABL mutations.\n\n🏥 *INI-CET* (Anticancer & Immuno)\nQ: Trastuzumab-induced cardiotoxicity differs from anthracycline toxicity in being?\nAns: Usually reversible and not dose-cumulative\nWhy: Trastuzumab cardiotoxicity is typically reversible and not cumulative, unlike anthracycline damage.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which antiplatelet strategy is standard after drug-eluting stent placement?\nAns: Dual antiplatelet therapy (aspirin + P2Y12 inhibitor)\nWhy: DAPT prevents stent thrombosis; duration depends on bleeding and ischaemic risk.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2006%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Cyclosporine%20is%20used%20mainly%20as%20a%28n%29%3F%0AAns%3A%20Immunosuppressant%0AWhy%3A%20Cyclosporine%20inhibits%20calcineurin%2C%20reducing%20IL-2%20and%20T-cell%20activation%3B%20used%20to%20prevent%20transplant%20rejection.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Allopurinol%20is%20given%20with%20chemotherapy%20to%20prevent%3F%0AAns%3A%20Tumour%20lysis%20syndrome%20%28hyperuricaemia%29%0AWhy%3A%20Allopurinol%20reduces%20uric%20acid%20from%20rapid%20tumour%20cell%20lysis%2C%20preventing%20urate%20nephropathy.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Imatinib%20resistance%20in%20CML%20may%20be%20overcome%20by%3F%0AAns%3A%20Second-generation%20TKIs%20%28dasatinib/nilotinib%29%0AWhy%3A%20Dasatinib%20and%20nilotinib%20are%20used%20when%20imatinib%20fails%20due%20to%20BCR-ABL%20mutations.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Trastuzumab-induced%20cardiotoxicity%20differs%20from%20anthracycline%20toxicity%20in%20being%3F%0AAns%3A%20Usually%20reversible%20and%20not%20dose-cumulative%0AWhy%3A%20Trastuzumab%20cardiotoxicity%20is%20typically%20reversible%20and%20not%20cumulative%2C%20unlike%20anthracycline%20damage.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20antiplatelet%20strategy%20is%20standard%20after%20drug-eluting%20stent%20placement%3F%0AAns%3A%20Dual%20antiplatelet%20therapy%20%28aspirin%20%2B%20P2Y12%20inhibitor%29%0AWhy%3A%20DAPT%20prevents%20stent%20thrombosis%3B%20duration%20depends%20on%20bleeding%20and%20ischaemic%20risk.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
