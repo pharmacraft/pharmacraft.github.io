@@ -2144,6 +2144,61 @@
      "stem": "Which antiplatelet strategy is standard after drug-eluting stent placement?"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "source": "bank",
+   "topic_index": 11,
+   "md_paper_index": 3,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "6525b47e55c0",
+     "stem": "Warfarin overdose with bleeding is reversed by?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "b970658f8124",
+     "stem": "Dabigatran is a direct inhibitor of?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "2c3508085f8f",
+     "stem": "Heparin-induced thrombocytopenia (HIT) is managed by stopping heparin and using?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "22ec7073f9dc",
+     "stem": "Why is warfarin contraindicated but LMWH preferred in pregnancy?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "106b7cba695b",
+     "stem": "Bempedoic acid lowers LDL by inhibiting?"
+    }
+   ]
   }
  ]
 }

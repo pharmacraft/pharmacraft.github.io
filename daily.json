@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Anticancer & Immuno",
-      "question": "Cyclosporine is used mainly as a(n)?",
+      "topic": "Hematology",
+      "question": "Warfarin overdose with bleeding is reversed by?",
       "options": [
-        "Antibiotic",
-        "Antiviral",
-        "Immunosuppressant",
-        "Anticancer drug"
+        "Desmopressin",
+        "Aspirin",
+        "Protamine",
+        "Vitamin K"
       ],
-      "correct": 2,
-      "explanation": "Cyclosporine inhibits calcineurin, reducing IL-2 and T-cell activation; used to prevent transplant rejection."
+      "correct": 3,
+      "explanation": "Vitamin K restores clotting factor synthesis; severe bleeding also needs prothrombin complex/FFP."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Anticancer & Immuno",
-      "question": "Allopurinol is given with chemotherapy to prevent?",
+      "topic": "Hematology",
+      "question": "Dabigatran is a direct inhibitor of?",
       "options": [
-        "Alopecia",
-        "Nausea",
-        "Neuropathy",
-        "Tumour lysis syndrome (hyperuricaemia)"
+        "Vitamin K",
+        "Factor Xa",
+        "Thrombin",
+        "Plasminogen"
       ],
-      "correct": 3,
-      "explanation": "Allopurinol reduces uric acid from rapid tumour cell lysis, preventing urate nephropathy."
+      "correct": 2,
+      "explanation": "Dabigatran directly inhibits thrombin (factor IIa); idarucizumab is its reversal agent."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Anticancer & Immuno",
-      "question": "Imatinib resistance in CML may be overcome by?",
+      "topic": "Hematology",
+      "question": "Heparin-induced thrombocytopenia (HIT) is managed by stopping heparin and using?",
       "options": [
-        "Rituximab",
-        "Second-generation TKIs (dasatinib/nilotinib)",
-        "Methotrexate",
-        "Vincristine"
+        "Aspirin",
+        "A direct thrombin inhibitor (argatroban)",
+        "LMWH",
+        "Warfarin immediately"
       ],
       "correct": 1,
-      "explanation": "Dasatinib and nilotinib are used when imatinib fails due to BCR-ABL mutations."
+      "explanation": "In HIT, all heparin is stopped and a non-heparin anticoagulant (argatroban/fondaparinux) is started."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Anticancer & Immuno",
-      "question": "Trastuzumab-induced cardiotoxicity differs from anthracycline toxicity in being?",
+      "topic": "Hematology",
+      "question": "Why is warfarin contraindicated but LMWH preferred in pregnancy?",
       "options": [
-        "Immediate",
-        "Usually reversible and not dose-cumulative",
-        "Dose-dependent and irreversible",
-        "Fatal always"
+        "Warfarin crosses the placenta and is teratogenic; LMWH does not cross",
+        "LMWH is cheaper",
+        "LMWH is oral",
+        "Warfarin is weak"
       ],
-      "correct": 1,
-      "explanation": "Trastuzumab cardiotoxicity is typically reversible and not cumulative, unlike anthracycline damage."
+      "correct": 0,
+      "explanation": "Warfarin is teratogenic (crosses placenta); heparins do not cross the placenta and are used in pregnancy."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "Which antiplatelet strategy is standard after drug-eluting stent placement?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Bempedoic acid lowers LDL by inhibiting?",
       "options": [
-        "Dual antiplatelet therapy (aspirin + P2Y12 inhibitor)",
-        "Aspirin alone",
-        "No therapy",
-        "Warfarin alone"
+        "ATP-citrate lyase (upstream of HMG-CoA reductase)",
+        "HMG-CoA reductase in muscle",
+        "PCSK9",
+        "Cholesterol absorption"
       ],
       "correct": 0,
-      "explanation": "DAPT prevents stent thrombosis; duration depends on bleeding and ischaemic risk."
+      "explanation": "Bempedoic acid inhibits ATP-citrate lyase; being a liver-activated prodrug, it causes less muscle toxicity than statins."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 06 Dec 2026*\n\n🎓 *MBBS* (Anticancer & Immuno)\nQ: Cyclosporine is used mainly as a(n)?\nAns: Immunosuppressant\nWhy: Cyclosporine inhibits calcineurin, reducing IL-2 and T-cell activation; used to prevent transplant rejection.\n\n🌍 *FMGE* (Anticancer & Immuno)\nQ: Allopurinol is given with chemotherapy to prevent?\nAns: Tumour lysis syndrome (hyperuricaemia)\nWhy: Allopurinol reduces uric acid from rapid tumour cell lysis, preventing urate nephropathy.\n\n🩺 *NEET PG* (Anticancer & Immuno)\nQ: Imatinib resistance in CML may be overcome by?\nAns: Second-generation TKIs (dasatinib/nilotinib)\nWhy: Dasatinib and nilotinib are used when imatinib fails due to BCR-ABL mutations.\n\n🏥 *INI-CET* (Anticancer & Immuno)\nQ: Trastuzumab-induced cardiotoxicity differs from anthracycline toxicity in being?\nAns: Usually reversible and not dose-cumulative\nWhy: Trastuzumab cardiotoxicity is typically reversible and not cumulative, unlike anthracycline damage.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which antiplatelet strategy is standard after drug-eluting stent placement?\nAns: Dual antiplatelet therapy (aspirin + P2Y12 inhibitor)\nWhy: DAPT prevents stent thrombosis; duration depends on bleeding and ischaemic risk.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2006%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Cyclosporine%20is%20used%20mainly%20as%20a%28n%29%3F%0AAns%3A%20Immunosuppressant%0AWhy%3A%20Cyclosporine%20inhibits%20calcineurin%2C%20reducing%20IL-2%20and%20T-cell%20activation%3B%20used%20to%20prevent%20transplant%20rejection.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Allopurinol%20is%20given%20with%20chemotherapy%20to%20prevent%3F%0AAns%3A%20Tumour%20lysis%20syndrome%20%28hyperuricaemia%29%0AWhy%3A%20Allopurinol%20reduces%20uric%20acid%20from%20rapid%20tumour%20cell%20lysis%2C%20preventing%20urate%20nephropathy.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Imatinib%20resistance%20in%20CML%20may%20be%20overcome%20by%3F%0AAns%3A%20Second-generation%20TKIs%20%28dasatinib/nilotinib%29%0AWhy%3A%20Dasatinib%20and%20nilotinib%20are%20used%20when%20imatinib%20fails%20due%20to%20BCR-ABL%20mutations.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Trastuzumab-induced%20cardiotoxicity%20differs%20from%20anthracycline%20toxicity%20in%20being%3F%0AAns%3A%20Usually%20reversible%20and%20not%20dose-cumulative%0AWhy%3A%20Trastuzumab%20cardiotoxicity%20is%20typically%20reversible%20and%20not%20cumulative%2C%20unlike%20anthracycline%20damage.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20antiplatelet%20strategy%20is%20standard%20after%20drug-eluting%20stent%20placement%3F%0AAns%3A%20Dual%20antiplatelet%20therapy%20%28aspirin%20%2B%20P2Y12%20inhibitor%29%0AWhy%3A%20DAPT%20prevents%20stent%20thrombosis%3B%20duration%20depends%20on%20bleeding%20and%20ischaemic%20risk.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 07 Dec 2026*\n\n🎓 *MBBS* (Hematology)\nQ: Warfarin overdose with bleeding is reversed by?\nAns: Vitamin K\nWhy: Vitamin K restores clotting factor synthesis; severe bleeding also needs prothrombin complex/FFP.\n\n🌍 *FMGE* (Hematology)\nQ: Dabigatran is a direct inhibitor of?\nAns: Thrombin\nWhy: Dabigatran directly inhibits thrombin (factor IIa); idarucizumab is its reversal agent.\n\n🩺 *NEET PG* (Hematology)\nQ: Heparin-induced thrombocytopenia (HIT) is managed by stopping heparin and using?\nAns: A direct thrombin inhibitor (argatroban)\nWhy: In HIT, all heparin is stopped and a non-heparin anticoagulant (argatroban/fondaparinux) is started.\n\n🏥 *INI-CET* (Hematology)\nQ: Why is warfarin contraindicated but LMWH preferred in pregnancy?\nAns: Warfarin crosses the placenta and is teratogenic; LMWH does not cross\nWhy: Warfarin is teratogenic (crosses placenta); heparins do not cross the placenta and are used in pregnancy.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Bempedoic acid lowers LDL by inhibiting?\nAns: ATP-citrate lyase (upstream of HMG-CoA reductase)\nWhy: Bempedoic acid inhibits ATP-citrate lyase; being a liver-activated prodrug, it causes less muscle toxicity than statins.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2007%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Hematology%29%0AQ%3A%20Warfarin%20overdose%20with%20bleeding%20is%20reversed%20by%3F%0AAns%3A%20Vitamin%20K%0AWhy%3A%20Vitamin%20K%20restores%20clotting%20factor%20synthesis%3B%20severe%20bleeding%20also%20needs%20prothrombin%20complex/FFP.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Hematology%29%0AQ%3A%20Dabigatran%20is%20a%20direct%20inhibitor%20of%3F%0AAns%3A%20Thrombin%0AWhy%3A%20Dabigatran%20directly%20inhibits%20thrombin%20%28factor%20IIa%29%3B%20idarucizumab%20is%20its%20reversal%20agent.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Hematology%29%0AQ%3A%20Heparin-induced%20thrombocytopenia%20%28HIT%29%20is%20managed%20by%20stopping%20heparin%20and%20using%3F%0AAns%3A%20A%20direct%20thrombin%20inhibitor%20%28argatroban%29%0AWhy%3A%20In%20HIT%2C%20all%20heparin%20is%20stopped%20and%20a%20non-heparin%20anticoagulant%20%28argatroban/fondaparinux%29%20is%20started.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Hematology%29%0AQ%3A%20Why%20is%20warfarin%20contraindicated%20but%20LMWH%20preferred%20in%20pregnancy%3F%0AAns%3A%20Warfarin%20crosses%20the%20placenta%20and%20is%20teratogenic%3B%20LMWH%20does%20not%20cross%0AWhy%3A%20Warfarin%20is%20teratogenic%20%28crosses%20placenta%29%3B%20heparins%20do%20not%20cross%20the%20placenta%20and%20are%20used%20in%20pregnancy.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Bempedoic%20acid%20lowers%20LDL%20by%20inhibiting%3F%0AAns%3A%20ATP-citrate%20lyase%20%28upstream%20of%20HMG-CoA%20reductase%29%0AWhy%3A%20Bempedoic%20acid%20inhibits%20ATP-citrate%20lyase%3B%20being%20a%20liver-activated%20prodrug%2C%20it%20causes%20less%20muscle%20toxicity%20than%20statins.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
