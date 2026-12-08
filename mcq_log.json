@@ -2199,6 +2199,61 @@
      "stem": "Bempedoic acid lowers LDL by inhibiting?"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "source": "bank",
+   "topic_index": 12,
+   "md_paper_index": 0,
+   "case_slot": 0,
+   "ra_slot": 2,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "22e445eb9275",
+     "stem": "Spironolactone is a potassium-sparing diuretic that antagonises?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "597619ec1733",
+     "stem": "Loop diuretics can cause which hearing-related toxicity?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "18f86a6931f6",
+     "stem": "Which drug protects the kidney in diabetic nephropathy by reducing intraglomerular pressure?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "ded2e64c106f",
+     "stem": "Why is spironolactone effective in cirrhosis-related ascites?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "826f92916395",
+     "stem": "Which parameter from a graded dose-response curve indicates potency?"
+    }
+   ]
   }
  ]
 }

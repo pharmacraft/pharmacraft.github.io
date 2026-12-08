@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Hematology",
-      "question": "Warfarin overdose with bleeding is reversed by?",
+      "topic": "Renal & Diuretics",
+      "question": "Spironolactone is a potassium-sparing diuretic that antagonises?",
       "options": [
-        "Desmopressin",
-        "Aspirin",
-        "Protamine",
-        "Vitamin K"
+        "Aldosterone",
+        "ADH",
+        "Angiotensin",
+        "Renin"
       ],
-      "correct": 3,
-      "explanation": "Vitamin K restores clotting factor synthesis; severe bleeding also needs prothrombin complex/FFP."
+      "correct": 0,
+      "explanation": "Spironolactone blocks aldosterone receptors in the collecting duct, sparing potassium."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Hematology",
-      "question": "Dabigatran is a direct inhibitor of?",
+      "topic": "Renal & Diuretics",
+      "question": "Loop diuretics can cause which hearing-related toxicity?",
       "options": [
-        "Vitamin K",
-        "Factor Xa",
-        "Thrombin",
-        "Plasminogen"
+        "Tinnitus/ototoxicity",
+        "Anosmia",
+        "Vertigo only",
+        "Blindness"
       ],
-      "correct": 2,
-      "explanation": "Dabigatran directly inhibits thrombin (factor IIa); idarucizumab is its reversal agent."
+      "correct": 0,
+      "explanation": "High-dose or rapid IV loop diuretics can cause reversible ototoxicity, worse with aminoglycosides."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Hematology",
-      "question": "Heparin-induced thrombocytopenia (HIT) is managed by stopping heparin and using?",
+      "topic": "Renal & Diuretics",
+      "question": "Which drug protects the kidney in diabetic nephropathy by reducing intraglomerular pressure?",
       "options": [
-        "Aspirin",
-        "A direct thrombin inhibitor (argatroban)",
-        "LMWH",
-        "Warfarin immediately"
+        "ACE inhibitor/ARB",
+        "Hydralazine",
+        "Amlodipine",
+        "Furosemide"
       ],
-      "correct": 1,
-      "explanation": "In HIT, all heparin is stopped and a non-heparin anticoagulant (argatroban/fondaparinux) is started."
+      "correct": 0,
+      "explanation": "ACE inhibitors/ARBs dilate the efferent arteriole, lowering intraglomerular pressure and proteinuria."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Hematology",
-      "question": "Why is warfarin contraindicated but LMWH preferred in pregnancy?",
+      "topic": "Renal & Diuretics",
+      "question": "Why is spironolactone effective in cirrhosis-related ascites?",
       "options": [
-        "Warfarin crosses the placenta and is teratogenic; LMWH does not cross",
-        "LMWH is cheaper",
-        "LMWH is oral",
-        "Warfarin is weak"
+        "Osmotic effect",
+        "Blocks ADH",
+        "Counteracts secondary hyperaldosteronism",
+        "Potent diuresis"
       ],
-      "correct": 0,
-      "explanation": "Warfarin is teratogenic (crosses placenta); heparins do not cross the placenta and are used in pregnancy."
+      "correct": 2,
+      "explanation": "Cirrhotic ascites features secondary hyperaldosteronism, so spironolactone is the preferred first diuretic."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Bempedoic acid lowers LDL by inhibiting?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Which parameter from a graded dose-response curve indicates potency?",
       "options": [
-        "ATP-citrate lyase (upstream of HMG-CoA reductase)",
-        "HMG-CoA reductase in muscle",
-        "PCSK9",
-        "Cholesterol absorption"
+        "Position along the dose axis (EC50)",
+        "Maximal effect",
+        "Slope",
+        "Variance"
       ],
       "correct": 0,
-      "explanation": "Bempedoic acid inhibits ATP-citrate lyase; being a liver-activated prodrug, it causes less muscle toxicity than statins."
+      "explanation": "Potency relates to the position on the dose axis (EC50); efficacy relates to the maximal effect."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 07 Dec 2026*\n\n🎓 *MBBS* (Hematology)\nQ: Warfarin overdose with bleeding is reversed by?\nAns: Vitamin K\nWhy: Vitamin K restores clotting factor synthesis; severe bleeding also needs prothrombin complex/FFP.\n\n🌍 *FMGE* (Hematology)\nQ: Dabigatran is a direct inhibitor of?\nAns: Thrombin\nWhy: Dabigatran directly inhibits thrombin (factor IIa); idarucizumab is its reversal agent.\n\n🩺 *NEET PG* (Hematology)\nQ: Heparin-induced thrombocytopenia (HIT) is managed by stopping heparin and using?\nAns: A direct thrombin inhibitor (argatroban)\nWhy: In HIT, all heparin is stopped and a non-heparin anticoagulant (argatroban/fondaparinux) is started.\n\n🏥 *INI-CET* (Hematology)\nQ: Why is warfarin contraindicated but LMWH preferred in pregnancy?\nAns: Warfarin crosses the placenta and is teratogenic; LMWH does not cross\nWhy: Warfarin is teratogenic (crosses placenta); heparins do not cross the placenta and are used in pregnancy.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Bempedoic acid lowers LDL by inhibiting?\nAns: ATP-citrate lyase (upstream of HMG-CoA reductase)\nWhy: Bempedoic acid inhibits ATP-citrate lyase; being a liver-activated prodrug, it causes less muscle toxicity than statins.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2007%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Hematology%29%0AQ%3A%20Warfarin%20overdose%20with%20bleeding%20is%20reversed%20by%3F%0AAns%3A%20Vitamin%20K%0AWhy%3A%20Vitamin%20K%20restores%20clotting%20factor%20synthesis%3B%20severe%20bleeding%20also%20needs%20prothrombin%20complex/FFP.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Hematology%29%0AQ%3A%20Dabigatran%20is%20a%20direct%20inhibitor%20of%3F%0AAns%3A%20Thrombin%0AWhy%3A%20Dabigatran%20directly%20inhibits%20thrombin%20%28factor%20IIa%29%3B%20idarucizumab%20is%20its%20reversal%20agent.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Hematology%29%0AQ%3A%20Heparin-induced%20thrombocytopenia%20%28HIT%29%20is%20managed%20by%20stopping%20heparin%20and%20using%3F%0AAns%3A%20A%20direct%20thrombin%20inhibitor%20%28argatroban%29%0AWhy%3A%20In%20HIT%2C%20all%20heparin%20is%20stopped%20and%20a%20non-heparin%20anticoagulant%20%28argatroban/fondaparinux%29%20is%20started.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Hematology%29%0AQ%3A%20Why%20is%20warfarin%20contraindicated%20but%20LMWH%20preferred%20in%20pregnancy%3F%0AAns%3A%20Warfarin%20crosses%20the%20placenta%20and%20is%20teratogenic%3B%20LMWH%20does%20not%20cross%0AWhy%3A%20Warfarin%20is%20teratogenic%20%28crosses%20placenta%29%3B%20heparins%20do%20not%20cross%20the%20placenta%20and%20are%20used%20in%20pregnancy.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Bempedoic%20acid%20lowers%20LDL%20by%20inhibiting%3F%0AAns%3A%20ATP-citrate%20lyase%20%28upstream%20of%20HMG-CoA%20reductase%29%0AWhy%3A%20Bempedoic%20acid%20inhibits%20ATP-citrate%20lyase%3B%20being%20a%20liver-activated%20prodrug%2C%20it%20causes%20less%20muscle%20toxicity%20than%20statins.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 08 Dec 2026*\n\n🎓 *MBBS* (Renal & Diuretics)\nQ: Spironolactone is a potassium-sparing diuretic that antagonises?\nAns: Aldosterone\nWhy: Spironolactone blocks aldosterone receptors in the collecting duct, sparing potassium.\n\n🌍 *FMGE* (Renal & Diuretics)\nQ: Loop diuretics can cause which hearing-related toxicity?\nAns: Tinnitus/ototoxicity\nWhy: High-dose or rapid IV loop diuretics can cause reversible ototoxicity, worse with aminoglycosides.\n\n🩺 *NEET PG* (Renal & Diuretics)\nQ: Which drug protects the kidney in diabetic nephropathy by reducing intraglomerular pressure?\nAns: ACE inhibitor/ARB\nWhy: ACE inhibitors/ARBs dilate the efferent arteriole, lowering intraglomerular pressure and proteinuria.\n\n🏥 *INI-CET* (Renal & Diuretics)\nQ: Why is spironolactone effective in cirrhosis-related ascites?\nAns: Counteracts secondary hyperaldosteronism\nWhy: Cirrhotic ascites features secondary hyperaldosteronism, so spironolactone is the preferred first diuretic.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Which parameter from a graded dose-response curve indicates potency?\nAns: Position along the dose axis (EC50)\nWhy: Potency relates to the position on the dose axis (EC50); efficacy relates to the maximal effect.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2008%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Spironolactone%20is%20a%20potassium-sparing%20diuretic%20that%20antagonises%3F%0AAns%3A%20Aldosterone%0AWhy%3A%20Spironolactone%20blocks%20aldosterone%20receptors%20in%20the%20collecting%20duct%2C%20sparing%20potassium.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Loop%20diuretics%20can%20cause%20which%20hearing-related%20toxicity%3F%0AAns%3A%20Tinnitus/ototoxicity%0AWhy%3A%20High-dose%20or%20rapid%20IV%20loop%20diuretics%20can%20cause%20reversible%20ototoxicity%2C%20worse%20with%20aminoglycosides.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Which%20drug%20protects%20the%20kidney%20in%20diabetic%20nephropathy%20by%20reducing%20intraglomerular%20pressure%3F%0AAns%3A%20ACE%20inhibitor/ARB%0AWhy%3A%20ACE%20inhibitors/ARBs%20dilate%20the%20efferent%20arteriole%2C%20lowering%20intraglomerular%20pressure%20and%20proteinuria.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Why%20is%20spironolactone%20effective%20in%20cirrhosis-related%20ascites%3F%0AAns%3A%20Counteracts%20secondary%20hyperaldosteronism%0AWhy%3A%20Cirrhotic%20ascites%20features%20secondary%20hyperaldosteronism%2C%20so%20spironolactone%20is%20the%20preferred%20first%20diuretic.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Which%20parameter%20from%20a%20graded%20dose-response%20curve%20indicates%20potency%3F%0AAns%3A%20Position%20along%20the%20dose%20axis%20%28EC50%29%0AWhy%3A%20Potency%20relates%20to%20the%20position%20on%20the%20dose%20axis%20%28EC50%29%3B%20efficacy%20relates%20to%20the%20maximal%20effect.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
