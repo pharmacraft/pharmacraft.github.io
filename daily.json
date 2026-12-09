@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Renal & Diuretics",
-      "question": "Spironolactone is a potassium-sparing diuretic that antagonises?",
+      "topic": "Toxicology",
+      "question": "The antidote for iron poisoning is?",
       "options": [
-        "Aldosterone",
-        "ADH",
-        "Angiotensin",
-        "Renin"
+        "Dimercaprol",
+        "EDTA",
+        "Penicillamine",
+        "Deferoxamine"
       ],
-      "correct": 0,
-      "explanation": "Spironolactone blocks aldosterone receptors in the collecting duct, sparing potassium."
+      "correct": 3,
+      "explanation": "Deferoxamine chelates free iron and is excreted in urine; used in acute iron overdose."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Renal & Diuretics",
-      "question": "Loop diuretics can cause which hearing-related toxicity?",
+      "topic": "Toxicology",
+      "question": "Wilson's disease (copper overload) is treated with?",
       "options": [
-        "Tinnitus/ototoxicity",
-        "Anosmia",
-        "Vertigo only",
-        "Blindness"
+        "Naloxone",
+        "Deferoxamine",
+        "Penicillamine",
+        "Atropine"
       ],
-      "correct": 0,
-      "explanation": "High-dose or rapid IV loop diuretics can cause reversible ototoxicity, worse with aminoglycosides."
+      "correct": 2,
+      "explanation": "D-penicillamine chelates copper; used in Wilson's disease."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Renal & Diuretics",
-      "question": "Which drug protects the kidney in diabetic nephropathy by reducing intraglomerular pressure?",
+      "topic": "Toxicology",
+      "question": "Which antidote is used for methotrexate toxicity?",
       "options": [
-        "ACE inhibitor/ARB",
-        "Hydralazine",
-        "Amlodipine",
-        "Furosemide"
+        "Atropine",
+        "Protamine",
+        "Naloxone",
+        "Glucarpidase/folinic acid"
       ],
-      "correct": 0,
-      "explanation": "ACE inhibitors/ARBs dilate the efferent arteriole, lowering intraglomerular pressure and proteinuria."
+      "correct": 3,
+      "explanation": "Folinic acid rescues cells; glucarpidase rapidly cleaves plasma methotrexate in severe toxicity."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Renal & Diuretics",
-      "question": "Why is spironolactone effective in cirrhosis-related ascites?",
+      "topic": "Toxicology",
+      "question": "Urinary alkalinisation enhances elimination of which overdose?",
       "options": [
-        "Osmotic effect",
-        "Blocks ADH",
-        "Counteracts secondary hyperaldosteronism",
-        "Potent diuresis"
+        "Amphetamine",
+        "Salicylate (aspirin)",
+        "Opioid",
+        "Lithium"
       ],
-      "correct": 2,
-      "explanation": "Cirrhotic ascites features secondary hyperaldosteronism, so spironolactone is the preferred first diuretic."
+      "correct": 1,
+      "explanation": "Alkalinising urine ionises salicylate, trapping it in the tubule and enhancing excretion."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "Which parameter from a graded dose-response curve indicates potency?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "Double-blinding in a trial controls mainly for?",
       "options": [
-        "Position along the dose axis (EC50)",
-        "Maximal effect",
-        "Slope",
-        "Variance"
+        "Attrition",
+        "Confounding",
+        "Observer and patient (performance/detection) bias",
+        "Selection bias"
       ],
-      "correct": 0,
-      "explanation": "Potency relates to the position on the dose axis (EC50); efficacy relates to the maximal effect."
+      "correct": 2,
+      "explanation": "Blinding reduces performance and detection bias from patient and assessor expectations."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 08 Dec 2026*\n\n🎓 *MBBS* (Renal & Diuretics)\nQ: Spironolactone is a potassium-sparing diuretic that antagonises?\nAns: Aldosterone\nWhy: Spironolactone blocks aldosterone receptors in the collecting duct, sparing potassium.\n\n🌍 *FMGE* (Renal & Diuretics)\nQ: Loop diuretics can cause which hearing-related toxicity?\nAns: Tinnitus/ototoxicity\nWhy: High-dose or rapid IV loop diuretics can cause reversible ototoxicity, worse with aminoglycosides.\n\n🩺 *NEET PG* (Renal & Diuretics)\nQ: Which drug protects the kidney in diabetic nephropathy by reducing intraglomerular pressure?\nAns: ACE inhibitor/ARB\nWhy: ACE inhibitors/ARBs dilate the efferent arteriole, lowering intraglomerular pressure and proteinuria.\n\n🏥 *INI-CET* (Renal & Diuretics)\nQ: Why is spironolactone effective in cirrhosis-related ascites?\nAns: Counteracts secondary hyperaldosteronism\nWhy: Cirrhotic ascites features secondary hyperaldosteronism, so spironolactone is the preferred first diuretic.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Which parameter from a graded dose-response curve indicates potency?\nAns: Position along the dose axis (EC50)\nWhy: Potency relates to the position on the dose axis (EC50); efficacy relates to the maximal effect.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2008%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Spironolactone%20is%20a%20potassium-sparing%20diuretic%20that%20antagonises%3F%0AAns%3A%20Aldosterone%0AWhy%3A%20Spironolactone%20blocks%20aldosterone%20receptors%20in%20the%20collecting%20duct%2C%20sparing%20potassium.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Loop%20diuretics%20can%20cause%20which%20hearing-related%20toxicity%3F%0AAns%3A%20Tinnitus/ototoxicity%0AWhy%3A%20High-dose%20or%20rapid%20IV%20loop%20diuretics%20can%20cause%20reversible%20ototoxicity%2C%20worse%20with%20aminoglycosides.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Which%20drug%20protects%20the%20kidney%20in%20diabetic%20nephropathy%20by%20reducing%20intraglomerular%20pressure%3F%0AAns%3A%20ACE%20inhibitor/ARB%0AWhy%3A%20ACE%20inhibitors/ARBs%20dilate%20the%20efferent%20arteriole%2C%20lowering%20intraglomerular%20pressure%20and%20proteinuria.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Why%20is%20spironolactone%20effective%20in%20cirrhosis-related%20ascites%3F%0AAns%3A%20Counteracts%20secondary%20hyperaldosteronism%0AWhy%3A%20Cirrhotic%20ascites%20features%20secondary%20hyperaldosteronism%2C%20so%20spironolactone%20is%20the%20preferred%20first%20diuretic.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Which%20parameter%20from%20a%20graded%20dose-response%20curve%20indicates%20potency%3F%0AAns%3A%20Position%20along%20the%20dose%20axis%20%28EC50%29%0AWhy%3A%20Potency%20relates%20to%20the%20position%20on%20the%20dose%20axis%20%28EC50%29%3B%20efficacy%20relates%20to%20the%20maximal%20effect.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 09 Dec 2026*\n\n🎓 *MBBS* (Toxicology)\nQ: The antidote for iron poisoning is?\nAns: Deferoxamine\nWhy: Deferoxamine chelates free iron and is excreted in urine; used in acute iron overdose.\n\n🌍 *FMGE* (Toxicology)\nQ: Wilson's disease (copper overload) is treated with?\nAns: Penicillamine\nWhy: D-penicillamine chelates copper; used in Wilson's disease.\n\n🩺 *NEET PG* (Toxicology)\nQ: Which antidote is used for methotrexate toxicity?\nAns: Glucarpidase/folinic acid\nWhy: Folinic acid rescues cells; glucarpidase rapidly cleaves plasma methotrexate in severe toxicity.\n\n🏥 *INI-CET* (Toxicology)\nQ: Urinary alkalinisation enhances elimination of which overdose?\nAns: Salicylate (aspirin)\nWhy: Alkalinising urine ionises salicylate, trapping it in the tubule and enhancing excretion.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Double-blinding in a trial controls mainly for?\nAns: Observer and patient (performance/detection) bias\nWhy: Blinding reduces performance and detection bias from patient and assessor expectations.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2009%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Toxicology%29%0AQ%3A%20The%20antidote%20for%20iron%20poisoning%20is%3F%0AAns%3A%20Deferoxamine%0AWhy%3A%20Deferoxamine%20chelates%20free%20iron%20and%20is%20excreted%20in%20urine%3B%20used%20in%20acute%20iron%20overdose.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Toxicology%29%0AQ%3A%20Wilson%27s%20disease%20%28copper%20overload%29%20is%20treated%20with%3F%0AAns%3A%20Penicillamine%0AWhy%3A%20D-penicillamine%20chelates%20copper%3B%20used%20in%20Wilson%27s%20disease.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Toxicology%29%0AQ%3A%20Which%20antidote%20is%20used%20for%20methotrexate%20toxicity%3F%0AAns%3A%20Glucarpidase/folinic%20acid%0AWhy%3A%20Folinic%20acid%20rescues%20cells%3B%20glucarpidase%20rapidly%20cleaves%20plasma%20methotrexate%20in%20severe%20toxicity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Toxicology%29%0AQ%3A%20Urinary%20alkalinisation%20enhances%20elimination%20of%20which%20overdose%3F%0AAns%3A%20Salicylate%20%28aspirin%29%0AWhy%3A%20Alkalinising%20urine%20ionises%20salicylate%2C%20trapping%20it%20in%20the%20tubule%20and%20enhancing%20excretion.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Double-blinding%20in%20a%20trial%20controls%20mainly%20for%3F%0AAns%3A%20Observer%20and%20patient%20%28performance/detection%29%20bias%0AWhy%3A%20Blinding%20reduces%20performance%20and%20detection%20bias%20from%20patient%20and%20assessor%20expectations.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

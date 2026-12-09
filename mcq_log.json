@@ -2254,6 +2254,61 @@
      "stem": "Which parameter from a graded dose-response curve indicates potency?"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "bank",
+   "topic_index": 13,
+   "md_paper_index": 1,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "4135523fbbef",
+     "stem": "The antidote for iron poisoning is?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "4435f86a5af4",
+     "stem": "Wilson's disease (copper overload) is treated with?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "ada206e40123",
+     "stem": "Which antidote is used for methotrexate toxicity?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "f45790244ffc",
+     "stem": "Urinary alkalinisation enhances elimination of which overdose?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "cdbbd5dbb868",
+     "stem": "Double-blinding in a trial controls mainly for?"
+    }
+   ]
   }
  ]
 }
