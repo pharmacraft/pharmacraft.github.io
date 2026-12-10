@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Toxicology",
-      "question": "The antidote for iron poisoning is?",
+      "topic": "General Pharmacology",
+      "question": "The volume of distribution (Vd) relates the amount of drug in the body to its concentration in?",
       "options": [
-        "Dimercaprol",
-        "EDTA",
-        "Penicillamine",
-        "Deferoxamine"
+        "Bile",
+        "Plasma",
+        "CSF",
+        "Urine"
       ],
-      "correct": 3,
-      "explanation": "Deferoxamine chelates free iron and is excreted in urine; used in acute iron overdose."
+      "correct": 1,
+      "explanation": "Vd = amount in body / plasma concentration. Large Vd implies extensive tissue distribution."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Toxicology",
-      "question": "Wilson's disease (copper overload) is treated with?",
+      "topic": "General Pharmacology",
+      "question": "Sublingual administration is useful because it avoids?",
       "options": [
-        "Naloxone",
-        "Deferoxamine",
-        "Penicillamine",
-        "Atropine"
+        "Distribution",
+        "Renal excretion",
+        "Protein binding",
+        "First-pass metabolism"
       ],
-      "correct": 2,
-      "explanation": "D-penicillamine chelates copper; used in Wilson's disease."
+      "correct": 3,
+      "explanation": "Sublingual drugs (e.g., GTN) enter systemic circulation directly, avoiding hepatic first-pass metabolism."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Toxicology",
-      "question": "Which antidote is used for methotrexate toxicity?",
+      "topic": "General Pharmacology",
+      "question": "Enterohepatic circulation prolongs the action of a drug by?",
       "options": [
-        "Atropine",
-        "Protamine",
-        "Naloxone",
-        "Glucarpidase/folinic acid"
+        "Increasing renal clearance",
+        "Increasing metabolism",
+        "Reabsorption of drug excreted in bile",
+        "Reducing absorption"
       ],
-      "correct": 3,
-      "explanation": "Folinic acid rescues cells; glucarpidase rapidly cleaves plasma methotrexate in severe toxicity."
+      "correct": 2,
+      "explanation": "Drugs excreted in bile can be reabsorbed from the gut, prolonging their effect (e.g., oral contraceptives)."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Toxicology",
-      "question": "Urinary alkalinisation enhances elimination of which overdose?",
+      "topic": "General Pharmacology",
+      "question": "The Hill coefficient (nH) greater than 1 indicates?",
       "options": [
-        "Amphetamine",
-        "Salicylate (aspirin)",
-        "Opioid",
-        "Lithium"
+        "Irreversible binding",
+        "No cooperativity",
+        "Positive cooperativity in binding",
+        "Negative cooperativity"
       ],
-      "correct": 1,
-      "explanation": "Alkalinising urine ionises salicylate, trapping it in the tubule and enhancing excretion."
+      "correct": 2,
+      "explanation": "nH > 1 suggests positive cooperativity (steeper concentration-response relationship)."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper II: Clinical Pharmacology",
-      "question": "Double-blinding in a trial controls mainly for?",
+      "topic": "Paper III: Systemic",
+      "question": "In acute severe asthma, systemic corticosteroids are given to?",
       "options": [
-        "Attrition",
-        "Confounding",
-        "Observer and patient (performance/detection) bias",
-        "Selection bias"
+        "Replace oxygen",
+        "Provide immediate bronchodilation",
+        "Reduce airway inflammation and prevent relapse",
+        "Act as a reliever"
       ],
       "correct": 2,
-      "explanation": "Blinding reduces performance and detection bias from patient and assessor expectations."
+      "explanation": "Systemic steroids reduce inflammation over hours and prevent relapse; they are not immediate bronchodilators."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 09 Dec 2026*\n\n🎓 *MBBS* (Toxicology)\nQ: The antidote for iron poisoning is?\nAns: Deferoxamine\nWhy: Deferoxamine chelates free iron and is excreted in urine; used in acute iron overdose.\n\n🌍 *FMGE* (Toxicology)\nQ: Wilson's disease (copper overload) is treated with?\nAns: Penicillamine\nWhy: D-penicillamine chelates copper; used in Wilson's disease.\n\n🩺 *NEET PG* (Toxicology)\nQ: Which antidote is used for methotrexate toxicity?\nAns: Glucarpidase/folinic acid\nWhy: Folinic acid rescues cells; glucarpidase rapidly cleaves plasma methotrexate in severe toxicity.\n\n🏥 *INI-CET* (Toxicology)\nQ: Urinary alkalinisation enhances elimination of which overdose?\nAns: Salicylate (aspirin)\nWhy: Alkalinising urine ionises salicylate, trapping it in the tubule and enhancing excretion.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Double-blinding in a trial controls mainly for?\nAns: Observer and patient (performance/detection) bias\nWhy: Blinding reduces performance and detection bias from patient and assessor expectations.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2009%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Toxicology%29%0AQ%3A%20The%20antidote%20for%20iron%20poisoning%20is%3F%0AAns%3A%20Deferoxamine%0AWhy%3A%20Deferoxamine%20chelates%20free%20iron%20and%20is%20excreted%20in%20urine%3B%20used%20in%20acute%20iron%20overdose.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Toxicology%29%0AQ%3A%20Wilson%27s%20disease%20%28copper%20overload%29%20is%20treated%20with%3F%0AAns%3A%20Penicillamine%0AWhy%3A%20D-penicillamine%20chelates%20copper%3B%20used%20in%20Wilson%27s%20disease.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Toxicology%29%0AQ%3A%20Which%20antidote%20is%20used%20for%20methotrexate%20toxicity%3F%0AAns%3A%20Glucarpidase/folinic%20acid%0AWhy%3A%20Folinic%20acid%20rescues%20cells%3B%20glucarpidase%20rapidly%20cleaves%20plasma%20methotrexate%20in%20severe%20toxicity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Toxicology%29%0AQ%3A%20Urinary%20alkalinisation%20enhances%20elimination%20of%20which%20overdose%3F%0AAns%3A%20Salicylate%20%28aspirin%29%0AWhy%3A%20Alkalinising%20urine%20ionises%20salicylate%2C%20trapping%20it%20in%20the%20tubule%20and%20enhancing%20excretion.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Double-blinding%20in%20a%20trial%20controls%20mainly%20for%3F%0AAns%3A%20Observer%20and%20patient%20%28performance/detection%29%20bias%0AWhy%3A%20Blinding%20reduces%20performance%20and%20detection%20bias%20from%20patient%20and%20assessor%20expectations.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 10 Dec 2026*\n\n🎓 *MBBS* (General Pharmacology)\nQ: The volume of distribution (Vd) relates the amount of drug in the body to its concentration in?\nAns: Plasma\nWhy: Vd = amount in body / plasma concentration. Large Vd implies extensive tissue distribution.\n\n🌍 *FMGE* (General Pharmacology)\nQ: Sublingual administration is useful because it avoids?\nAns: First-pass metabolism\nWhy: Sublingual drugs (e.g., GTN) enter systemic circulation directly, avoiding hepatic first-pass metabolism.\n\n🩺 *NEET PG* (General Pharmacology)\nQ: Enterohepatic circulation prolongs the action of a drug by?\nAns: Reabsorption of drug excreted in bile\nWhy: Drugs excreted in bile can be reabsorbed from the gut, prolonging their effect (e.g., oral contraceptives).\n\n🏥 *INI-CET* (General Pharmacology)\nQ: The Hill coefficient (nH) greater than 1 indicates?\nAns: Positive cooperativity in binding\nWhy: nH > 1 suggests positive cooperativity (steeper concentration-response relationship).\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: In acute severe asthma, systemic corticosteroids are given to?\nAns: Reduce airway inflammation and prevent relapse\nWhy: Systemic steroids reduce inflammation over hours and prevent relapse; they are not immediate bronchodilators.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2010%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28General%20Pharmacology%29%0AQ%3A%20The%20volume%20of%20distribution%20%28Vd%29%20relates%20the%20amount%20of%20drug%20in%20the%20body%20to%20its%20concentration%20in%3F%0AAns%3A%20Plasma%0AWhy%3A%20Vd%20%3D%20amount%20in%20body%20/%20plasma%20concentration.%20Large%20Vd%20implies%20extensive%20tissue%20distribution.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28General%20Pharmacology%29%0AQ%3A%20Sublingual%20administration%20is%20useful%20because%20it%20avoids%3F%0AAns%3A%20First-pass%20metabolism%0AWhy%3A%20Sublingual%20drugs%20%28e.g.%2C%20GTN%29%20enter%20systemic%20circulation%20directly%2C%20avoiding%20hepatic%20first-pass%20metabolism.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28General%20Pharmacology%29%0AQ%3A%20Enterohepatic%20circulation%20prolongs%20the%20action%20of%20a%20drug%20by%3F%0AAns%3A%20Reabsorption%20of%20drug%20excreted%20in%20bile%0AWhy%3A%20Drugs%20excreted%20in%20bile%20can%20be%20reabsorbed%20from%20the%20gut%2C%20prolonging%20their%20effect%20%28e.g.%2C%20oral%20contraceptives%29.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28General%20Pharmacology%29%0AQ%3A%20The%20Hill%20coefficient%20%28nH%29%20greater%20than%201%20indicates%3F%0AAns%3A%20Positive%20cooperativity%20in%20binding%0AWhy%3A%20nH%20%3E%201%20suggests%20positive%20cooperativity%20%28steeper%20concentration-response%20relationship%29.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20In%20acute%20severe%20asthma%2C%20systemic%20corticosteroids%20are%20given%20to%3F%0AAns%3A%20Reduce%20airway%20inflammation%20and%20prevent%20relapse%0AWhy%3A%20Systemic%20steroids%20reduce%20inflammation%20over%20hours%20and%20prevent%20relapse%3B%20they%20are%20not%20immediate%20bronchodilators.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

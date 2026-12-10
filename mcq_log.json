@@ -2309,6 +2309,61 @@
      "stem": "Double-blinding in a trial controls mainly for?"
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "bank",
+   "topic_index": 0,
+   "md_paper_index": 2,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "cebe209e8d5c",
+     "stem": "The volume of distribution (Vd) relates the amount of drug in the body to its concentration in?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "840d8779316d",
+     "stem": "Sublingual administration is useful because it avoids?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "f4723c8e076b",
+     "stem": "Enterohepatic circulation prolongs the action of a drug by?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "70908b714e84",
+     "stem": "The Hill coefficient (nH) greater than 1 indicates?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "c3d394e4e70f",
+     "stem": "In acute severe asthma, systemic corticosteroids are given to?"
+    }
+   ]
   }
  ]
 }
