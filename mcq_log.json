@@ -2364,6 +2364,61 @@
      "stem": "In acute severe asthma, systemic corticosteroids are given to?"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "bank",
+   "topic_index": 1,
+   "md_paper_index": 3,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "5c19dc9fd59e",
+     "stem": "Propranolol is a non-selective blocker of which receptor?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "f6cbc2a381d5",
+     "stem": "Prazosin lowers blood pressure by blocking?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "ca348b975ed7",
+     "stem": "Atropine is the antidote for bradycardia because it blocks vagal action at?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "790503f5cac0",
+     "stem": "Cholinergic crisis vs myasthenic crisis can be distinguished using?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "672c47c2e615",
+     "stem": "Sotrovimab and similar agents for COVID-19 are?"
+    }
+   ]
   }
  ]
 }

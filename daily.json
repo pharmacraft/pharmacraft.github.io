@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "General Pharmacology",
-      "question": "The volume of distribution (Vd) relates the amount of drug in the body to its concentration in?",
+      "topic": "ANS",
+      "question": "Propranolol is a non-selective blocker of which receptor?",
       "options": [
-        "Bile",
-        "Plasma",
-        "CSF",
-        "Urine"
+        "Alpha",
+        "Dopamine",
+        "Muscarinic",
+        "Beta"
       ],
-      "correct": 1,
-      "explanation": "Vd = amount in body / plasma concentration. Large Vd implies extensive tissue distribution."
+      "correct": 3,
+      "explanation": "Propranolol blocks beta-1 and beta-2 receptors; lowers heart rate and BP but can cause bronchospasm."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "General Pharmacology",
-      "question": "Sublingual administration is useful because it avoids?",
+      "topic": "ANS",
+      "question": "Prazosin lowers blood pressure by blocking?",
       "options": [
-        "Distribution",
-        "Renal excretion",
-        "Protein binding",
-        "First-pass metabolism"
+        "Beta-2",
+        "Muscarinic",
+        "Beta-1",
+        "Alpha-1"
       ],
       "correct": 3,
-      "explanation": "Sublingual drugs (e.g., GTN) enter systemic circulation directly, avoiding hepatic first-pass metabolism."
+      "explanation": "Prazosin is a selective alpha-1 blocker causing vasodilation; can cause first-dose hypotension."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "General Pharmacology",
-      "question": "Enterohepatic circulation prolongs the action of a drug by?",
+      "topic": "ANS",
+      "question": "Atropine is the antidote for bradycardia because it blocks vagal action at?",
       "options": [
-        "Increasing renal clearance",
-        "Increasing metabolism",
-        "Reabsorption of drug excreted in bile",
-        "Reducing absorption"
+        "M2 muscarinic receptors",
+        "Beta-1 receptors",
+        "Nicotinic receptors",
+        "Alpha receptors"
       ],
-      "correct": 2,
-      "explanation": "Drugs excreted in bile can be reabsorbed from the gut, prolonging their effect (e.g., oral contraceptives)."
+      "correct": 0,
+      "explanation": "Atropine blocks cardiac M2 receptors, removing vagal slowing and increasing heart rate."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "General Pharmacology",
-      "question": "The Hill coefficient (nH) greater than 1 indicates?",
+      "topic": "ANS",
+      "question": "Cholinergic crisis vs myasthenic crisis can be distinguished using?",
       "options": [
-        "Irreversible binding",
-        "No cooperativity",
-        "Positive cooperativity in binding",
-        "Negative cooperativity"
+        "Neostigmine challenge",
+        "Atropine",
+        "Pralidoxime",
+        "Edrophonium (Tensilon) test"
       ],
-      "correct": 2,
-      "explanation": "nH > 1 suggests positive cooperativity (steeper concentration-response relationship)."
+      "correct": 3,
+      "explanation": "The short-acting edrophonium test improves myasthenic weakness but worsens cholinergic crisis."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "In acute severe asthma, systemic corticosteroids are given to?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Sotrovimab and similar agents for COVID-19 are?",
       "options": [
-        "Replace oxygen",
-        "Provide immediate bronchodilation",
-        "Reduce airway inflammation and prevent relapse",
-        "Act as a reliever"
+        "Antivirals",
+        "Monoclonal antibodies against the spike protein",
+        "Vaccines",
+        "Steroids"
       ],
-      "correct": 2,
-      "explanation": "Systemic steroids reduce inflammation over hours and prevent relapse; they are not immediate bronchodilators."
+      "correct": 1,
+      "explanation": "Neutralising monoclonal antibodies target the SARS-CoV-2 spike protein (efficacy varies with variants)."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 10 Dec 2026*\n\n🎓 *MBBS* (General Pharmacology)\nQ: The volume of distribution (Vd) relates the amount of drug in the body to its concentration in?\nAns: Plasma\nWhy: Vd = amount in body / plasma concentration. Large Vd implies extensive tissue distribution.\n\n🌍 *FMGE* (General Pharmacology)\nQ: Sublingual administration is useful because it avoids?\nAns: First-pass metabolism\nWhy: Sublingual drugs (e.g., GTN) enter systemic circulation directly, avoiding hepatic first-pass metabolism.\n\n🩺 *NEET PG* (General Pharmacology)\nQ: Enterohepatic circulation prolongs the action of a drug by?\nAns: Reabsorption of drug excreted in bile\nWhy: Drugs excreted in bile can be reabsorbed from the gut, prolonging their effect (e.g., oral contraceptives).\n\n🏥 *INI-CET* (General Pharmacology)\nQ: The Hill coefficient (nH) greater than 1 indicates?\nAns: Positive cooperativity in binding\nWhy: nH > 1 suggests positive cooperativity (steeper concentration-response relationship).\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: In acute severe asthma, systemic corticosteroids are given to?\nAns: Reduce airway inflammation and prevent relapse\nWhy: Systemic steroids reduce inflammation over hours and prevent relapse; they are not immediate bronchodilators.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2010%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28General%20Pharmacology%29%0AQ%3A%20The%20volume%20of%20distribution%20%28Vd%29%20relates%20the%20amount%20of%20drug%20in%20the%20body%20to%20its%20concentration%20in%3F%0AAns%3A%20Plasma%0AWhy%3A%20Vd%20%3D%20amount%20in%20body%20/%20plasma%20concentration.%20Large%20Vd%20implies%20extensive%20tissue%20distribution.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28General%20Pharmacology%29%0AQ%3A%20Sublingual%20administration%20is%20useful%20because%20it%20avoids%3F%0AAns%3A%20First-pass%20metabolism%0AWhy%3A%20Sublingual%20drugs%20%28e.g.%2C%20GTN%29%20enter%20systemic%20circulation%20directly%2C%20avoiding%20hepatic%20first-pass%20metabolism.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28General%20Pharmacology%29%0AQ%3A%20Enterohepatic%20circulation%20prolongs%20the%20action%20of%20a%20drug%20by%3F%0AAns%3A%20Reabsorption%20of%20drug%20excreted%20in%20bile%0AWhy%3A%20Drugs%20excreted%20in%20bile%20can%20be%20reabsorbed%20from%20the%20gut%2C%20prolonging%20their%20effect%20%28e.g.%2C%20oral%20contraceptives%29.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28General%20Pharmacology%29%0AQ%3A%20The%20Hill%20coefficient%20%28nH%29%20greater%20than%201%20indicates%3F%0AAns%3A%20Positive%20cooperativity%20in%20binding%0AWhy%3A%20nH%20%3E%201%20suggests%20positive%20cooperativity%20%28steeper%20concentration-response%20relationship%29.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20In%20acute%20severe%20asthma%2C%20systemic%20corticosteroids%20are%20given%20to%3F%0AAns%3A%20Reduce%20airway%20inflammation%20and%20prevent%20relapse%0AWhy%3A%20Systemic%20steroids%20reduce%20inflammation%20over%20hours%20and%20prevent%20relapse%3B%20they%20are%20not%20immediate%20bronchodilators.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 11 Dec 2026*\n\n🎓 *MBBS* (ANS)\nQ: Propranolol is a non-selective blocker of which receptor?\nAns: Beta\nWhy: Propranolol blocks beta-1 and beta-2 receptors; lowers heart rate and BP but can cause bronchospasm.\n\n🌍 *FMGE* (ANS)\nQ: Prazosin lowers blood pressure by blocking?\nAns: Alpha-1\nWhy: Prazosin is a selective alpha-1 blocker causing vasodilation; can cause first-dose hypotension.\n\n🩺 *NEET PG* (ANS)\nQ: Atropine is the antidote for bradycardia because it blocks vagal action at?\nAns: M2 muscarinic receptors\nWhy: Atropine blocks cardiac M2 receptors, removing vagal slowing and increasing heart rate.\n\n🏥 *INI-CET* (ANS)\nQ: Cholinergic crisis vs myasthenic crisis can be distinguished using?\nAns: Edrophonium (Tensilon) test\nWhy: The short-acting edrophonium test improves myasthenic weakness but worsens cholinergic crisis.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Sotrovimab and similar agents for COVID-19 are?\nAns: Monoclonal antibodies against the spike protein\nWhy: Neutralising monoclonal antibodies target the SARS-CoV-2 spike protein (efficacy varies with variants).\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2011%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28ANS%29%0AQ%3A%20Propranolol%20is%20a%20non-selective%20blocker%20of%20which%20receptor%3F%0AAns%3A%20Beta%0AWhy%3A%20Propranolol%20blocks%20beta-1%20and%20beta-2%20receptors%3B%20lowers%20heart%20rate%20and%20BP%20but%20can%20cause%20bronchospasm.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28ANS%29%0AQ%3A%20Prazosin%20lowers%20blood%20pressure%20by%20blocking%3F%0AAns%3A%20Alpha-1%0AWhy%3A%20Prazosin%20is%20a%20selective%20alpha-1%20blocker%20causing%20vasodilation%3B%20can%20cause%20first-dose%20hypotension.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28ANS%29%0AQ%3A%20Atropine%20is%20the%20antidote%20for%20bradycardia%20because%20it%20blocks%20vagal%20action%20at%3F%0AAns%3A%20M2%20muscarinic%20receptors%0AWhy%3A%20Atropine%20blocks%20cardiac%20M2%20receptors%2C%20removing%20vagal%20slowing%20and%20increasing%20heart%20rate.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28ANS%29%0AQ%3A%20Cholinergic%20crisis%20vs%20myasthenic%20crisis%20can%20be%20distinguished%20using%3F%0AAns%3A%20Edrophonium%20%28Tensilon%29%20test%0AWhy%3A%20The%20short-acting%20edrophonium%20test%20improves%20myasthenic%20weakness%20but%20worsens%20cholinergic%20crisis.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Sotrovimab%20and%20similar%20agents%20for%20COVID-19%20are%3F%0AAns%3A%20Monoclonal%20antibodies%20against%20the%20spike%20protein%0AWhy%3A%20Neutralising%20monoclonal%20antibodies%20target%20the%20SARS-CoV-2%20spike%20protein%20%28efficacy%20varies%20with%20variants%29.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
