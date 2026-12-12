@@ -2419,6 +2419,61 @@
      "stem": "Sotrovimab and similar agents for COVID-19 are?"
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "source": "bank",
+   "topic_index": 2,
+   "md_paper_index": 0,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "a55b005cff71",
+     "stem": "Glyceryl trinitrate relieves angina mainly by?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "fa182d997761",
+     "stem": "A reflex tachycardia is commonly caused by which antihypertensive?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "eec94554718a",
+     "stem": "Dihydropyridine CCBs (amlodipine) differ from verapamil in that they mainly affect?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "f6417217dddd",
+     "stem": "Short-acting dihydropyridines (immediate nifedipine) are avoided in hypertension because they cause?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "3aa4e4b10145",
+     "stem": "Radioligand binding studies are used to determine a receptor's?"
+    }
+   ]
   }
  ]
 }

@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "ANS",
-      "question": "Propranolol is a non-selective blocker of which receptor?",
+      "topic": "CVS",
+      "question": "Glyceryl trinitrate relieves angina mainly by?",
       "options": [
-        "Alpha",
-        "Dopamine",
-        "Muscarinic",
-        "Beta"
+        "Increasing heart rate",
+        "Venodilation reducing preload",
+        "Vasoconstriction",
+        "Blocking calcium"
       ],
-      "correct": 3,
-      "explanation": "Propranolol blocks beta-1 and beta-2 receptors; lowers heart rate and BP but can cause bronchospasm."
+      "correct": 1,
+      "explanation": "Nitrates release NO causing venodilation, reducing preload and myocardial oxygen demand."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "ANS",
-      "question": "Prazosin lowers blood pressure by blocking?",
+      "topic": "CVS",
+      "question": "A reflex tachycardia is commonly caused by which antihypertensive?",
       "options": [
-        "Beta-2",
-        "Muscarinic",
-        "Beta-1",
-        "Alpha-1"
+        "Verapamil",
+        "Atenolol",
+        "Hydralazine",
+        "Clonidine"
       ],
-      "correct": 3,
-      "explanation": "Prazosin is a selective alpha-1 blocker causing vasodilation; can cause first-dose hypotension."
+      "correct": 2,
+      "explanation": "Direct vasodilators like hydralazine lower BP and trigger reflex tachycardia; often combined with a beta-blocker."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "ANS",
-      "question": "Atropine is the antidote for bradycardia because it blocks vagal action at?",
+      "topic": "CVS",
+      "question": "Dihydropyridine CCBs (amlodipine) differ from verapamil in that they mainly affect?",
       "options": [
-        "M2 muscarinic receptors",
-        "Beta-1 receptors",
-        "Nicotinic receptors",
-        "Alpha receptors"
+        "His bundle",
+        "AV node",
+        "SA node",
+        "Vascular smooth muscle"
       ],
-      "correct": 0,
-      "explanation": "Atropine blocks cardiac M2 receptors, removing vagal slowing and increasing heart rate."
+      "correct": 3,
+      "explanation": "Dihydropyridines act mainly on vascular smooth muscle (vasodilation); verapamil/diltiazem affect the heart."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "ANS",
-      "question": "Cholinergic crisis vs myasthenic crisis can be distinguished using?",
+      "topic": "CVS",
+      "question": "Short-acting dihydropyridines (immediate nifedipine) are avoided in hypertension because they cause?",
       "options": [
-        "Neostigmine challenge",
-        "Atropine",
-        "Pralidoxime",
-        "Edrophonium (Tensilon) test"
+        "Bradycardia",
+        "Reflex sympathetic activation and increased cardiac events",
+        "Hyperkalaemia",
+        "Cough"
       ],
-      "correct": 3,
-      "explanation": "The short-acting edrophonium test improves myasthenic weakness but worsens cholinergic crisis."
+      "correct": 1,
+      "explanation": "Rapid vasodilation triggers reflex tachycardia/sympathetic surge, increasing cardiovascular risk."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Sotrovimab and similar agents for COVID-19 are?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Radioligand binding studies are used to determine a receptor's?",
       "options": [
-        "Antivirals",
-        "Monoclonal antibodies against the spike protein",
-        "Vaccines",
-        "Steroids"
+        "Second messenger",
+        "Gene sequence",
+        "Efficacy",
+        "Affinity (Kd) and density (Bmax)"
       ],
-      "correct": 1,
-      "explanation": "Neutralising monoclonal antibodies target the SARS-CoV-2 spike protein (efficacy varies with variants)."
+      "correct": 3,
+      "explanation": "Saturation binding yields Kd (affinity) and Bmax (receptor density)."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 11 Dec 2026*\n\n🎓 *MBBS* (ANS)\nQ: Propranolol is a non-selective blocker of which receptor?\nAns: Beta\nWhy: Propranolol blocks beta-1 and beta-2 receptors; lowers heart rate and BP but can cause bronchospasm.\n\n🌍 *FMGE* (ANS)\nQ: Prazosin lowers blood pressure by blocking?\nAns: Alpha-1\nWhy: Prazosin is a selective alpha-1 blocker causing vasodilation; can cause first-dose hypotension.\n\n🩺 *NEET PG* (ANS)\nQ: Atropine is the antidote for bradycardia because it blocks vagal action at?\nAns: M2 muscarinic receptors\nWhy: Atropine blocks cardiac M2 receptors, removing vagal slowing and increasing heart rate.\n\n🏥 *INI-CET* (ANS)\nQ: Cholinergic crisis vs myasthenic crisis can be distinguished using?\nAns: Edrophonium (Tensilon) test\nWhy: The short-acting edrophonium test improves myasthenic weakness but worsens cholinergic crisis.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Sotrovimab and similar agents for COVID-19 are?\nAns: Monoclonal antibodies against the spike protein\nWhy: Neutralising monoclonal antibodies target the SARS-CoV-2 spike protein (efficacy varies with variants).\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2011%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28ANS%29%0AQ%3A%20Propranolol%20is%20a%20non-selective%20blocker%20of%20which%20receptor%3F%0AAns%3A%20Beta%0AWhy%3A%20Propranolol%20blocks%20beta-1%20and%20beta-2%20receptors%3B%20lowers%20heart%20rate%20and%20BP%20but%20can%20cause%20bronchospasm.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28ANS%29%0AQ%3A%20Prazosin%20lowers%20blood%20pressure%20by%20blocking%3F%0AAns%3A%20Alpha-1%0AWhy%3A%20Prazosin%20is%20a%20selective%20alpha-1%20blocker%20causing%20vasodilation%3B%20can%20cause%20first-dose%20hypotension.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28ANS%29%0AQ%3A%20Atropine%20is%20the%20antidote%20for%20bradycardia%20because%20it%20blocks%20vagal%20action%20at%3F%0AAns%3A%20M2%20muscarinic%20receptors%0AWhy%3A%20Atropine%20blocks%20cardiac%20M2%20receptors%2C%20removing%20vagal%20slowing%20and%20increasing%20heart%20rate.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28ANS%29%0AQ%3A%20Cholinergic%20crisis%20vs%20myasthenic%20crisis%20can%20be%20distinguished%20using%3F%0AAns%3A%20Edrophonium%20%28Tensilon%29%20test%0AWhy%3A%20The%20short-acting%20edrophonium%20test%20improves%20myasthenic%20weakness%20but%20worsens%20cholinergic%20crisis.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Sotrovimab%20and%20similar%20agents%20for%20COVID-19%20are%3F%0AAns%3A%20Monoclonal%20antibodies%20against%20the%20spike%20protein%0AWhy%3A%20Neutralising%20monoclonal%20antibodies%20target%20the%20SARS-CoV-2%20spike%20protein%20%28efficacy%20varies%20with%20variants%29.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 12 Dec 2026*\n\n🎓 *MBBS* (CVS)\nQ: Glyceryl trinitrate relieves angina mainly by?\nAns: Venodilation reducing preload\nWhy: Nitrates release NO causing venodilation, reducing preload and myocardial oxygen demand.\n\n🌍 *FMGE* (CVS)\nQ: A reflex tachycardia is commonly caused by which antihypertensive?\nAns: Hydralazine\nWhy: Direct vasodilators like hydralazine lower BP and trigger reflex tachycardia; often combined with a beta-blocker.\n\n🩺 *NEET PG* (CVS)\nQ: Dihydropyridine CCBs (amlodipine) differ from verapamil in that they mainly affect?\nAns: Vascular smooth muscle\nWhy: Dihydropyridines act mainly on vascular smooth muscle (vasodilation); verapamil/diltiazem affect the heart.\n\n🏥 *INI-CET* (CVS)\nQ: Short-acting dihydropyridines (immediate nifedipine) are avoided in hypertension because they cause?\nAns: Reflex sympathetic activation and increased cardiac events\nWhy: Rapid vasodilation triggers reflex tachycardia/sympathetic surge, increasing cardiovascular risk.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Radioligand binding studies are used to determine a receptor's?\nAns: Affinity (Kd) and density (Bmax)\nWhy: Saturation binding yields Kd (affinity) and Bmax (receptor density).\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2012%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CVS%29%0AQ%3A%20Glyceryl%20trinitrate%20relieves%20angina%20mainly%20by%3F%0AAns%3A%20Venodilation%20reducing%20preload%0AWhy%3A%20Nitrates%20release%20NO%20causing%20venodilation%2C%20reducing%20preload%20and%20myocardial%20oxygen%20demand.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CVS%29%0AQ%3A%20A%20reflex%20tachycardia%20is%20commonly%20caused%20by%20which%20antihypertensive%3F%0AAns%3A%20Hydralazine%0AWhy%3A%20Direct%20vasodilators%20like%20hydralazine%20lower%20BP%20and%20trigger%20reflex%20tachycardia%3B%20often%20combined%20with%20a%20beta-blocker.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CVS%29%0AQ%3A%20Dihydropyridine%20CCBs%20%28amlodipine%29%20differ%20from%20verapamil%20in%20that%20they%20mainly%20affect%3F%0AAns%3A%20Vascular%20smooth%20muscle%0AWhy%3A%20Dihydropyridines%20act%20mainly%20on%20vascular%20smooth%20muscle%20%28vasodilation%29%3B%20verapamil/diltiazem%20affect%20the%20heart.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CVS%29%0AQ%3A%20Short-acting%20dihydropyridines%20%28immediate%20nifedipine%29%20are%20avoided%20in%20hypertension%20because%20they%20cause%3F%0AAns%3A%20Reflex%20sympathetic%20activation%20and%20increased%20cardiac%20events%0AWhy%3A%20Rapid%20vasodilation%20triggers%20reflex%20tachycardia/sympathetic%20surge%2C%20increasing%20cardiovascular%20risk.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Radioligand%20binding%20studies%20are%20used%20to%20determine%20a%20receptor%27s%3F%0AAns%3A%20Affinity%20%28Kd%29%20and%20density%20%28Bmax%29%0AWhy%3A%20Saturation%20binding%20yields%20Kd%20%28affinity%29%20and%20Bmax%20%28receptor%20density%29.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
