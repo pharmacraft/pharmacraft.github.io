@@ -2529,6 +2529,61 @@
      "stem": "Intention-to-treat analysis means patients are analysed?"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "bank",
+   "topic_index": 4,
+   "md_paper_index": 2,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "450f3ffd7825",
+     "stem": "The antidote for paracetamol overdose is?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "fb4826408987",
+     "stem": "Second-generation antihistamines like loratadine are preferred because they are?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "c0e1a490f24c",
+     "stem": "Ketorolac is limited to short-term use because prolonged use risks?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "cfa9bb097308",
+     "stem": "Febuxostat should be used cautiously because trials suggested increased?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "fe6f3ee46174",
+     "stem": "Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?"
+    }
+   ]
   }
  ]
 }

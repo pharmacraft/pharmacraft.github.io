@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "CNS",
-      "question": "Morphine mainly acts on which receptor?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "The antidote for paracetamol overdose is?",
       "options": [
-        "5-HT3",
-        "GABA",
-        "NMDA",
-        "Mu opioid"
+        "Flumazenil",
+        "N-acetylcysteine",
+        "Atropine",
+        "Naloxone"
       ],
-      "correct": 3,
-      "explanation": "Morphine is a mu-opioid receptor agonist; causes analgesia, respiratory depression, miosis, constipation."
+      "correct": 1,
+      "explanation": "N-acetylcysteine replenishes glutathione, detoxifying the hepatotoxic metabolite NAPQI."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "CNS",
-      "question": "A major risk of combining SSRIs with MAO inhibitors is?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Second-generation antihistamines like loratadine are preferred because they are?",
       "options": [
-        "Hypothyroidism",
-        "Hypoglycaemia",
-        "Neutropenia",
-        "Serotonin syndrome"
+        "Non-sedating",
+        "More sedating",
+        "Shorter acting",
+        "Stronger antiemetics"
       ],
-      "correct": 3,
-      "explanation": "Combining serotonergic drugs can cause serotonin syndrome (hyperthermia, rigidity, autonomic instability)."
+      "correct": 0,
+      "explanation": "Second-generation H1 blockers poorly cross the blood-brain barrier, so they are non-sedating."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "CNS",
-      "question": "Which antidepressant is useful for neuropathic pain and is a TCA?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Ketorolac is limited to short-term use because prolonged use risks?",
       "options": [
-        "Amitriptyline",
-        "Sertraline",
-        "Bupropion",
-        "Fluoxetine"
+        "GI bleeding and renal injury",
+        "Hypertension only",
+        "Photosensitivity",
+        "Sedation"
       ],
       "correct": 0,
-      "explanation": "Amitriptyline (a TCA) is used for neuropathic pain and migraine prophylaxis via monoamine reuptake inhibition."
+      "explanation": "Ketorolac is a potent NSAID with high GI and renal toxicity; limited to <5 days."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "CNS",
-      "question": "Serotonin syndrome is distinguished from neuroleptic malignant syndrome by?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Febuxostat should be used cautiously because trials suggested increased?",
       "options": [
-        "Bradyreflexia",
-        "Lead-pipe rigidity",
-        "Slow onset over days",
-        "Hyperreflexia, clonus and rapid onset"
+        "GI bleeding",
+        "Rash",
+        "Nephrotoxicity",
+        "Cardiovascular mortality (vs allopurinol)"
       ],
       "correct": 3,
-      "explanation": "Serotonin syndrome features hyperreflexia/clonus and rapid onset; NMS has lead-pipe rigidity and slow onset."
+      "explanation": "Some data suggested higher CV mortality with febuxostat versus allopurinol; use cautiously in CVD."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper II: Clinical Pharmacology",
-      "question": "Intention-to-treat analysis means patients are analysed?",
+      "topic": "Paper III: Systemic",
+      "question": "Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?",
       "options": [
-        "According to their original randomised group",
-        "After excluding dropouts",
-        "Only if they completed treatment",
-        "By actual treatment received"
+        "Antacid",
+        "Sucralfate",
+        "Proton pump inhibitor",
+        "H2 blocker"
       ],
-      "correct": 0,
-      "explanation": "ITT analyses patients in their randomised groups regardless of adherence, preserving randomisation and reducing bias."
+      "correct": 2,
+      "explanation": "A PPI raises gastric pH, improving antibiotic efficacy in H. pylori triple/quadruple therapy."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 13 Dec 2026*\n\n🎓 *MBBS* (CNS)\nQ: Morphine mainly acts on which receptor?\nAns: Mu opioid\nWhy: Morphine is a mu-opioid receptor agonist; causes analgesia, respiratory depression, miosis, constipation.\n\n🌍 *FMGE* (CNS)\nQ: A major risk of combining SSRIs with MAO inhibitors is?\nAns: Serotonin syndrome\nWhy: Combining serotonergic drugs can cause serotonin syndrome (hyperthermia, rigidity, autonomic instability).\n\n🩺 *NEET PG* (CNS)\nQ: Which antidepressant is useful for neuropathic pain and is a TCA?\nAns: Amitriptyline\nWhy: Amitriptyline (a TCA) is used for neuropathic pain and migraine prophylaxis via monoamine reuptake inhibition.\n\n🏥 *INI-CET* (CNS)\nQ: Serotonin syndrome is distinguished from neuroleptic malignant syndrome by?\nAns: Hyperreflexia, clonus and rapid onset\nWhy: Serotonin syndrome features hyperreflexia/clonus and rapid onset; NMS has lead-pipe rigidity and slow onset.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Intention-to-treat analysis means patients are analysed?\nAns: According to their original randomised group\nWhy: ITT analyses patients in their randomised groups regardless of adherence, preserving randomisation and reducing bias.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2013%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CNS%29%0AQ%3A%20Morphine%20mainly%20acts%20on%20which%20receptor%3F%0AAns%3A%20Mu%20opioid%0AWhy%3A%20Morphine%20is%20a%20mu-opioid%20receptor%20agonist%3B%20causes%20analgesia%2C%20respiratory%20depression%2C%20miosis%2C%20constipation.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CNS%29%0AQ%3A%20A%20major%20risk%20of%20combining%20SSRIs%20with%20MAO%20inhibitors%20is%3F%0AAns%3A%20Serotonin%20syndrome%0AWhy%3A%20Combining%20serotonergic%20drugs%20can%20cause%20serotonin%20syndrome%20%28hyperthermia%2C%20rigidity%2C%20autonomic%20instability%29.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CNS%29%0AQ%3A%20Which%20antidepressant%20is%20useful%20for%20neuropathic%20pain%20and%20is%20a%20TCA%3F%0AAns%3A%20Amitriptyline%0AWhy%3A%20Amitriptyline%20%28a%20TCA%29%20is%20used%20for%20neuropathic%20pain%20and%20migraine%20prophylaxis%20via%20monoamine%20reuptake%20inhibition.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CNS%29%0AQ%3A%20Serotonin%20syndrome%20is%20distinguished%20from%20neuroleptic%20malignant%20syndrome%20by%3F%0AAns%3A%20Hyperreflexia%2C%20clonus%20and%20rapid%20onset%0AWhy%3A%20Serotonin%20syndrome%20features%20hyperreflexia/clonus%20and%20rapid%20onset%3B%20NMS%20has%20lead-pipe%20rigidity%20and%20slow%20onset.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Intention-to-treat%20analysis%20means%20patients%20are%20analysed%3F%0AAns%3A%20According%20to%20their%20original%20randomised%20group%0AWhy%3A%20ITT%20analyses%20patients%20in%20their%20randomised%20groups%20regardless%20of%20adherence%2C%20preserving%20randomisation%20and%20reducing%20bias.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 14 Dec 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: The antidote for paracetamol overdose is?\nAns: N-acetylcysteine\nWhy: N-acetylcysteine replenishes glutathione, detoxifying the hepatotoxic metabolite NAPQI.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Second-generation antihistamines like loratadine are preferred because they are?\nAns: Non-sedating\nWhy: Second-generation H1 blockers poorly cross the blood-brain barrier, so they are non-sedating.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Ketorolac is limited to short-term use because prolonged use risks?\nAns: GI bleeding and renal injury\nWhy: Ketorolac is a potent NSAID with high GI and renal toxicity; limited to <5 days.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Febuxostat should be used cautiously because trials suggested increased?\nAns: Cardiovascular mortality (vs allopurinol)\nWhy: Some data suggested higher CV mortality with febuxostat versus allopurinol; use cautiously in CVD.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?\nAns: Proton pump inhibitor\nWhy: A PPI raises gastric pH, improving antibiotic efficacy in H. pylori triple/quadruple therapy.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2014%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20The%20antidote%20for%20paracetamol%20overdose%20is%3F%0AAns%3A%20N-acetylcysteine%0AWhy%3A%20N-acetylcysteine%20replenishes%20glutathione%2C%20detoxifying%20the%20hepatotoxic%20metabolite%20NAPQI.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Second-generation%20antihistamines%20like%20loratadine%20are%20preferred%20because%20they%20are%3F%0AAns%3A%20Non-sedating%0AWhy%3A%20Second-generation%20H1%20blockers%20poorly%20cross%20the%20blood-brain%20barrier%2C%20so%20they%20are%20non-sedating.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Ketorolac%20is%20limited%20to%20short-term%20use%20because%20prolonged%20use%20risks%3F%0AAns%3A%20GI%20bleeding%20and%20renal%20injury%0AWhy%3A%20Ketorolac%20is%20a%20potent%20NSAID%20with%20high%20GI%20and%20renal%20toxicity%3B%20limited%20to%20%3C5%20days.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Febuxostat%20should%20be%20used%20cautiously%20because%20trials%20suggested%20increased%3F%0AAns%3A%20Cardiovascular%20mortality%20%28vs%20allopurinol%29%0AWhy%3A%20Some%20data%20suggested%20higher%20CV%20mortality%20with%20febuxostat%20versus%20allopurinol%3B%20use%20cautiously%20in%20CVD.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20drug%20is%20first-line%20for%20Helicobacter%20pylori%20eradication%20alongside%20two%20antibiotics%3F%0AAns%3A%20Proton%20pump%20inhibitor%0AWhy%3A%20A%20PPI%20raises%20gastric%20pH%2C%20improving%20antibiotic%20efficacy%20in%20H.%20pylori%20triple/quadruple%20therapy.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
