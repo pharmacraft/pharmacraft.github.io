@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Autacoids & NSAIDs",
-      "question": "The antidote for paracetamol overdose is?",
+      "topic": "Respiratory",
+      "question": "Ipratropium is a bronchodilator acting as a?",
       "options": [
-        "Flumazenil",
-        "N-acetylcysteine",
-        "Atropine",
-        "Naloxone"
+        "Steroid",
+        "Beta-2 agonist",
+        "Muscarinic antagonist",
+        "Methylxanthine"
       ],
-      "correct": 1,
-      "explanation": "N-acetylcysteine replenishes glutathione, detoxifying the hepatotoxic metabolite NAPQI."
+      "correct": 2,
+      "explanation": "Ipratropium is an inhaled antimuscarinic bronchodilator, useful in COPD."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Second-generation antihistamines like loratadine are preferred because they are?",
+      "topic": "Respiratory",
+      "question": "Tiotropium is a long-acting ______ used in COPD.",
       "options": [
-        "Non-sedating",
-        "More sedating",
-        "Shorter acting",
-        "Stronger antiemetics"
+        "steroid",
+        "leukotriene blocker",
+        "beta agonist",
+        "antimuscarinic"
       ],
-      "correct": 0,
-      "explanation": "Second-generation H1 blockers poorly cross the blood-brain barrier, so they are non-sedating."
+      "correct": 3,
+      "explanation": "Tiotropium is a long-acting muscarinic antagonist (LAMA) for COPD maintenance."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Ketorolac is limited to short-term use because prolonged use risks?",
+      "topic": "Respiratory",
+      "question": "Which drug reduces mucus viscosity in cystic fibrosis by cleaving DNA?",
       "options": [
-        "GI bleeding and renal injury",
-        "Hypertension only",
-        "Photosensitivity",
-        "Sedation"
+        "Dornase alfa",
+        "Ambroxol",
+        "Guaifenesin",
+        "N-acetylcysteine"
       ],
       "correct": 0,
-      "explanation": "Ketorolac is a potent NSAID with high GI and renal toxicity; limited to <5 days."
+      "explanation": "Dornase alfa (recombinant DNase) cleaves extracellular DNA in purulent CF secretions, reducing viscosity."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Febuxostat should be used cautiously because trials suggested increased?",
+      "topic": "Respiratory",
+      "question": "Why is a spacer recommended with inhaled corticosteroids via MDI?",
       "options": [
-        "GI bleeding",
-        "Rash",
-        "Nephrotoxicity",
-        "Cardiovascular mortality (vs allopurinol)"
+        "Speeds onset",
+        "Reduces dose needed by half always",
+        "Increases systemic absorption",
+        "Improves lung deposition and reduces oral candidiasis"
       ],
       "correct": 3,
-      "explanation": "Some data suggested higher CV mortality with febuxostat versus allopurinol; use cautiously in CVD."
+      "explanation": "Spacers improve coordination and lung deposition while reducing oropharyngeal deposition (candidiasis/dysphonia)."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Esketamine nasal spray is approved for?",
       "options": [
-        "Antacid",
-        "Sucralfate",
-        "Proton pump inhibitor",
-        "H2 blocker"
+        "Generalised anxiety",
+        "Treatment-resistant depression",
+        "Schizophrenia",
+        "Epilepsy"
       ],
-      "correct": 2,
-      "explanation": "A PPI raises gastric pH, improving antibiotic efficacy in H. pylori triple/quadruple therapy."
+      "correct": 1,
+      "explanation": "Esketamine, an NMDA antagonist, is used for treatment-resistant depression under supervision."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 14 Dec 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: The antidote for paracetamol overdose is?\nAns: N-acetylcysteine\nWhy: N-acetylcysteine replenishes glutathione, detoxifying the hepatotoxic metabolite NAPQI.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Second-generation antihistamines like loratadine are preferred because they are?\nAns: Non-sedating\nWhy: Second-generation H1 blockers poorly cross the blood-brain barrier, so they are non-sedating.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Ketorolac is limited to short-term use because prolonged use risks?\nAns: GI bleeding and renal injury\nWhy: Ketorolac is a potent NSAID with high GI and renal toxicity; limited to <5 days.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Febuxostat should be used cautiously because trials suggested increased?\nAns: Cardiovascular mortality (vs allopurinol)\nWhy: Some data suggested higher CV mortality with febuxostat versus allopurinol; use cautiously in CVD.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?\nAns: Proton pump inhibitor\nWhy: A PPI raises gastric pH, improving antibiotic efficacy in H. pylori triple/quadruple therapy.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2014%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20The%20antidote%20for%20paracetamol%20overdose%20is%3F%0AAns%3A%20N-acetylcysteine%0AWhy%3A%20N-acetylcysteine%20replenishes%20glutathione%2C%20detoxifying%20the%20hepatotoxic%20metabolite%20NAPQI.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Second-generation%20antihistamines%20like%20loratadine%20are%20preferred%20because%20they%20are%3F%0AAns%3A%20Non-sedating%0AWhy%3A%20Second-generation%20H1%20blockers%20poorly%20cross%20the%20blood-brain%20barrier%2C%20so%20they%20are%20non-sedating.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Ketorolac%20is%20limited%20to%20short-term%20use%20because%20prolonged%20use%20risks%3F%0AAns%3A%20GI%20bleeding%20and%20renal%20injury%0AWhy%3A%20Ketorolac%20is%20a%20potent%20NSAID%20with%20high%20GI%20and%20renal%20toxicity%3B%20limited%20to%20%3C5%20days.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Febuxostat%20should%20be%20used%20cautiously%20because%20trials%20suggested%20increased%3F%0AAns%3A%20Cardiovascular%20mortality%20%28vs%20allopurinol%29%0AWhy%3A%20Some%20data%20suggested%20higher%20CV%20mortality%20with%20febuxostat%20versus%20allopurinol%3B%20use%20cautiously%20in%20CVD.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20drug%20is%20first-line%20for%20Helicobacter%20pylori%20eradication%20alongside%20two%20antibiotics%3F%0AAns%3A%20Proton%20pump%20inhibitor%0AWhy%3A%20A%20PPI%20raises%20gastric%20pH%2C%20improving%20antibiotic%20efficacy%20in%20H.%20pylori%20triple/quadruple%20therapy.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 15 Dec 2026*\n\n🎓 *MBBS* (Respiratory)\nQ: Ipratropium is a bronchodilator acting as a?\nAns: Muscarinic antagonist\nWhy: Ipratropium is an inhaled antimuscarinic bronchodilator, useful in COPD.\n\n🌍 *FMGE* (Respiratory)\nQ: Tiotropium is a long-acting ______ used in COPD.\nAns: antimuscarinic\nWhy: Tiotropium is a long-acting muscarinic antagonist (LAMA) for COPD maintenance.\n\n🩺 *NEET PG* (Respiratory)\nQ: Which drug reduces mucus viscosity in cystic fibrosis by cleaving DNA?\nAns: Dornase alfa\nWhy: Dornase alfa (recombinant DNase) cleaves extracellular DNA in purulent CF secretions, reducing viscosity.\n\n🏥 *INI-CET* (Respiratory)\nQ: Why is a spacer recommended with inhaled corticosteroids via MDI?\nAns: Improves lung deposition and reduces oral candidiasis\nWhy: Spacers improve coordination and lung deposition while reducing oropharyngeal deposition (candidiasis/dysphonia).\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Esketamine nasal spray is approved for?\nAns: Treatment-resistant depression\nWhy: Esketamine, an NMDA antagonist, is used for treatment-resistant depression under supervision.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2015%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Respiratory%29%0AQ%3A%20Ipratropium%20is%20a%20bronchodilator%20acting%20as%20a%3F%0AAns%3A%20Muscarinic%20antagonist%0AWhy%3A%20Ipratropium%20is%20an%20inhaled%20antimuscarinic%20bronchodilator%2C%20useful%20in%20COPD.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Respiratory%29%0AQ%3A%20Tiotropium%20is%20a%20long-acting%20______%20used%20in%20COPD.%0AAns%3A%20antimuscarinic%0AWhy%3A%20Tiotropium%20is%20a%20long-acting%20muscarinic%20antagonist%20%28LAMA%29%20for%20COPD%20maintenance.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Respiratory%29%0AQ%3A%20Which%20drug%20reduces%20mucus%20viscosity%20in%20cystic%20fibrosis%20by%20cleaving%20DNA%3F%0AAns%3A%20Dornase%20alfa%0AWhy%3A%20Dornase%20alfa%20%28recombinant%20DNase%29%20cleaves%20extracellular%20DNA%20in%20purulent%20CF%20secretions%2C%20reducing%20viscosity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Respiratory%29%0AQ%3A%20Why%20is%20a%20spacer%20recommended%20with%20inhaled%20corticosteroids%20via%20MDI%3F%0AAns%3A%20Improves%20lung%20deposition%20and%20reduces%20oral%20candidiasis%0AWhy%3A%20Spacers%20improve%20coordination%20and%20lung%20deposition%20while%20reducing%20oropharyngeal%20deposition%20%28candidiasis/dysphonia%29.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Esketamine%20nasal%20spray%20is%20approved%20for%3F%0AAns%3A%20Treatment-resistant%20depression%0AWhy%3A%20Esketamine%2C%20an%20NMDA%20antagonist%2C%20is%20used%20for%20treatment-resistant%20depression%20under%20supervision.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

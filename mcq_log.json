@@ -2584,6 +2584,61 @@
      "stem": "Which drug is first-line for Helicobacter pylori eradication alongside two antibiotics?"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "source": "bank",
+   "topic_index": 5,
+   "md_paper_index": 3,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "9fefd1c9cca7",
+     "stem": "Ipratropium is a bronchodilator acting as a?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "0f981f661f74",
+     "stem": "Tiotropium is a long-acting ______ used in COPD."
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "25f4841e1b9b",
+     "stem": "Which drug reduces mucus viscosity in cystic fibrosis by cleaving DNA?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "7c2daa83d391",
+     "stem": "Why is a spacer recommended with inhaled corticosteroids via MDI?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "1fad8559cbe0",
+     "stem": "Esketamine nasal spray is approved for?"
+    }
+   ]
   }
  ]
 }
