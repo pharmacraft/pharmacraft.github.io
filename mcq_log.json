@@ -2639,6 +2639,61 @@
      "stem": "Esketamine nasal spray is approved for?"
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "bank",
+   "topic_index": 6,
+   "md_paper_index": 0,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "524ef51a8f45",
+     "stem": "Which drug is an osmotic laxative?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "59e78f5b5eff",
+     "stem": "Bisacodyl is which type of laxative?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "307c2680aaa5",
+     "stem": "Infliximab used in Crohn's disease is a monoclonal antibody against?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "6083289acf3c",
+     "stem": "Why is ondansetron preferred over metoclopramide in young patients?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "2ae3b4abbb97",
+     "stem": "Pharmacogenomic testing of HLA-B*57:01 is advised before using?"
+    }
+   ]
   }
  ]
 }

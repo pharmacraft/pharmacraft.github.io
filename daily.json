@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Respiratory",
-      "question": "Ipratropium is a bronchodilator acting as a?",
+      "topic": "GIT",
+      "question": "Which drug is an osmotic laxative?",
       "options": [
-        "Steroid",
-        "Beta-2 agonist",
-        "Muscarinic antagonist",
-        "Methylxanthine"
+        "Lactulose",
+        "Loperamide",
+        "Senna",
+        "Bisacodyl"
       ],
-      "correct": 2,
-      "explanation": "Ipratropium is an inhaled antimuscarinic bronchodilator, useful in COPD."
+      "correct": 0,
+      "explanation": "Lactulose is an osmotic laxative that draws water into the bowel; also used in hepatic encephalopathy."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Respiratory",
-      "question": "Tiotropium is a long-acting ______ used in COPD.",
+      "topic": "GIT",
+      "question": "Bisacodyl is which type of laxative?",
       "options": [
-        "steroid",
-        "leukotriene blocker",
-        "beta agonist",
-        "antimuscarinic"
+        "Osmotic",
+        "Bulk-forming",
+        "Stimulant",
+        "Lubricant"
       ],
-      "correct": 3,
-      "explanation": "Tiotropium is a long-acting muscarinic antagonist (LAMA) for COPD maintenance."
+      "correct": 2,
+      "explanation": "Bisacodyl is a stimulant laxative that increases intestinal motility."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Respiratory",
-      "question": "Which drug reduces mucus viscosity in cystic fibrosis by cleaving DNA?",
+      "topic": "GIT",
+      "question": "Infliximab used in Crohn's disease is a monoclonal antibody against?",
       "options": [
-        "Dornase alfa",
-        "Ambroxol",
-        "Guaifenesin",
-        "N-acetylcysteine"
+        "IL-5",
+        "Integrin",
+        "TNF-alpha",
+        "IL-6"
       ],
-      "correct": 0,
-      "explanation": "Dornase alfa (recombinant DNase) cleaves extracellular DNA in purulent CF secretions, reducing viscosity."
+      "correct": 2,
+      "explanation": "Infliximab/adalimumab are anti-TNF-alpha agents used in moderate-severe inflammatory bowel disease."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Respiratory",
-      "question": "Why is a spacer recommended with inhaled corticosteroids via MDI?",
+      "topic": "GIT",
+      "question": "Why is ondansetron preferred over metoclopramide in young patients?",
       "options": [
-        "Speeds onset",
-        "Reduces dose needed by half always",
-        "Increases systemic absorption",
-        "Improves lung deposition and reduces oral candidiasis"
+        "Longer acting",
+        "Stronger effect",
+        "Cheaper",
+        "Avoids extrapyramidal/dystonic reactions"
       ],
       "correct": 3,
-      "explanation": "Spacers improve coordination and lung deposition while reducing oropharyngeal deposition (candidiasis/dysphonia)."
+      "explanation": "Metoclopramide (D2 blocker) can cause acute dystonia, especially in the young; ondansetron does not."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Esketamine nasal spray is approved for?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Pharmacogenomic testing of HLA-B*57:01 is advised before using?",
       "options": [
-        "Generalised anxiety",
-        "Treatment-resistant depression",
-        "Schizophrenia",
-        "Epilepsy"
+        "Abacavir",
+        "Carbamazepine",
+        "Warfarin",
+        "Allopurinol"
       ],
-      "correct": 1,
-      "explanation": "Esketamine, an NMDA antagonist, is used for treatment-resistant depression under supervision."
+      "correct": 0,
+      "explanation": "HLA-B*57:01 predicts abacavir hypersensitivity; testing is standard before prescribing."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 15 Dec 2026*\n\n🎓 *MBBS* (Respiratory)\nQ: Ipratropium is a bronchodilator acting as a?\nAns: Muscarinic antagonist\nWhy: Ipratropium is an inhaled antimuscarinic bronchodilator, useful in COPD.\n\n🌍 *FMGE* (Respiratory)\nQ: Tiotropium is a long-acting ______ used in COPD.\nAns: antimuscarinic\nWhy: Tiotropium is a long-acting muscarinic antagonist (LAMA) for COPD maintenance.\n\n🩺 *NEET PG* (Respiratory)\nQ: Which drug reduces mucus viscosity in cystic fibrosis by cleaving DNA?\nAns: Dornase alfa\nWhy: Dornase alfa (recombinant DNase) cleaves extracellular DNA in purulent CF secretions, reducing viscosity.\n\n🏥 *INI-CET* (Respiratory)\nQ: Why is a spacer recommended with inhaled corticosteroids via MDI?\nAns: Improves lung deposition and reduces oral candidiasis\nWhy: Spacers improve coordination and lung deposition while reducing oropharyngeal deposition (candidiasis/dysphonia).\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Esketamine nasal spray is approved for?\nAns: Treatment-resistant depression\nWhy: Esketamine, an NMDA antagonist, is used for treatment-resistant depression under supervision.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2015%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Respiratory%29%0AQ%3A%20Ipratropium%20is%20a%20bronchodilator%20acting%20as%20a%3F%0AAns%3A%20Muscarinic%20antagonist%0AWhy%3A%20Ipratropium%20is%20an%20inhaled%20antimuscarinic%20bronchodilator%2C%20useful%20in%20COPD.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Respiratory%29%0AQ%3A%20Tiotropium%20is%20a%20long-acting%20______%20used%20in%20COPD.%0AAns%3A%20antimuscarinic%0AWhy%3A%20Tiotropium%20is%20a%20long-acting%20muscarinic%20antagonist%20%28LAMA%29%20for%20COPD%20maintenance.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Respiratory%29%0AQ%3A%20Which%20drug%20reduces%20mucus%20viscosity%20in%20cystic%20fibrosis%20by%20cleaving%20DNA%3F%0AAns%3A%20Dornase%20alfa%0AWhy%3A%20Dornase%20alfa%20%28recombinant%20DNase%29%20cleaves%20extracellular%20DNA%20in%20purulent%20CF%20secretions%2C%20reducing%20viscosity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Respiratory%29%0AQ%3A%20Why%20is%20a%20spacer%20recommended%20with%20inhaled%20corticosteroids%20via%20MDI%3F%0AAns%3A%20Improves%20lung%20deposition%20and%20reduces%20oral%20candidiasis%0AWhy%3A%20Spacers%20improve%20coordination%20and%20lung%20deposition%20while%20reducing%20oropharyngeal%20deposition%20%28candidiasis/dysphonia%29.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Esketamine%20nasal%20spray%20is%20approved%20for%3F%0AAns%3A%20Treatment-resistant%20depression%0AWhy%3A%20Esketamine%2C%20an%20NMDA%20antagonist%2C%20is%20used%20for%20treatment-resistant%20depression%20under%20supervision.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 16 Dec 2026*\n\n🎓 *MBBS* (GIT)\nQ: Which drug is an osmotic laxative?\nAns: Lactulose\nWhy: Lactulose is an osmotic laxative that draws water into the bowel; also used in hepatic encephalopathy.\n\n🌍 *FMGE* (GIT)\nQ: Bisacodyl is which type of laxative?\nAns: Stimulant\nWhy: Bisacodyl is a stimulant laxative that increases intestinal motility.\n\n🩺 *NEET PG* (GIT)\nQ: Infliximab used in Crohn's disease is a monoclonal antibody against?\nAns: TNF-alpha\nWhy: Infliximab/adalimumab are anti-TNF-alpha agents used in moderate-severe inflammatory bowel disease.\n\n🏥 *INI-CET* (GIT)\nQ: Why is ondansetron preferred over metoclopramide in young patients?\nAns: Avoids extrapyramidal/dystonic reactions\nWhy: Metoclopramide (D2 blocker) can cause acute dystonia, especially in the young; ondansetron does not.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Pharmacogenomic testing of HLA-B*57:01 is advised before using?\nAns: Abacavir\nWhy: HLA-B*57:01 predicts abacavir hypersensitivity; testing is standard before prescribing.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2016%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28GIT%29%0AQ%3A%20Which%20drug%20is%20an%20osmotic%20laxative%3F%0AAns%3A%20Lactulose%0AWhy%3A%20Lactulose%20is%20an%20osmotic%20laxative%20that%20draws%20water%20into%20the%20bowel%3B%20also%20used%20in%20hepatic%20encephalopathy.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28GIT%29%0AQ%3A%20Bisacodyl%20is%20which%20type%20of%20laxative%3F%0AAns%3A%20Stimulant%0AWhy%3A%20Bisacodyl%20is%20a%20stimulant%20laxative%20that%20increases%20intestinal%20motility.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28GIT%29%0AQ%3A%20Infliximab%20used%20in%20Crohn%27s%20disease%20is%20a%20monoclonal%20antibody%20against%3F%0AAns%3A%20TNF-alpha%0AWhy%3A%20Infliximab/adalimumab%20are%20anti-TNF-alpha%20agents%20used%20in%20moderate-severe%20inflammatory%20bowel%20disease.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28GIT%29%0AQ%3A%20Why%20is%20ondansetron%20preferred%20over%20metoclopramide%20in%20young%20patients%3F%0AAns%3A%20Avoids%20extrapyramidal/dystonic%20reactions%0AWhy%3A%20Metoclopramide%20%28D2%20blocker%29%20can%20cause%20acute%20dystonia%2C%20especially%20in%20the%20young%3B%20ondansetron%20does%20not.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Pharmacogenomic%20testing%20of%20HLA-B%2A57%3A01%20is%20advised%20before%20using%3F%0AAns%3A%20Abacavir%0AWhy%3A%20HLA-B%2A57%3A01%20predicts%20abacavir%20hypersensitivity%3B%20testing%20is%20standard%20before%20prescribing.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
