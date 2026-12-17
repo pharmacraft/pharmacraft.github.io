@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "GIT",
-      "question": "Which drug is an osmotic laxative?",
+      "topic": "Endocrine",
+      "question": "Carbimazole treats hyperthyroidism by inhibiting?",
       "options": [
-        "Lactulose",
-        "Loperamide",
-        "Senna",
-        "Bisacodyl"
+        "T4 to T3 conversion",
+        "TSH release",
+        "Thyroid peroxidase",
+        "Iodine uptake"
       ],
-      "correct": 0,
-      "explanation": "Lactulose is an osmotic laxative that draws water into the bowel; also used in hepatic encephalopathy."
+      "correct": 2,
+      "explanation": "Carbimazole/methimazole inhibits thyroid peroxidase, reducing thyroid hormone synthesis."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "GIT",
-      "question": "Bisacodyl is which type of laxative?",
+      "topic": "Endocrine",
+      "question": "Which drug is used to treat hyperthyroidism in pregnancy (first trimester)?",
       "options": [
-        "Osmotic",
-        "Bulk-forming",
-        "Stimulant",
-        "Lubricant"
+        "Carbimazole",
+        "Levothyroxine",
+        "Radioiodine",
+        "Propylthiouracil"
       ],
-      "correct": 2,
-      "explanation": "Bisacodyl is a stimulant laxative that increases intestinal motility."
+      "correct": 3,
+      "explanation": "Propylthiouracil is preferred in the first trimester as carbimazole is more teratogenic early."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "GIT",
-      "question": "Infliximab used in Crohn's disease is a monoclonal antibody against?",
+      "topic": "Endocrine",
+      "question": "Carbimazole can cause which rare but serious adverse effect requiring urgent review?",
       "options": [
-        "IL-5",
-        "Integrin",
-        "TNF-alpha",
-        "IL-6"
+        "Agranulocytosis",
+        "Nephrotoxicity",
+        "Cardiotoxicity",
+        "Hypoglycaemia"
       ],
-      "correct": 2,
-      "explanation": "Infliximab/adalimumab are anti-TNF-alpha agents used in moderate-severe inflammatory bowel disease."
+      "correct": 0,
+      "explanation": "Antithyroid drugs can cause agranulocytosis; a sore throat/fever needs an urgent white cell count."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "GIT",
-      "question": "Why is ondansetron preferred over metoclopramide in young patients?",
+      "topic": "Endocrine",
+      "question": "The 'escape' from the Wolff-Chaikoff effect explains why high iodine can cause?",
       "options": [
-        "Longer acting",
-        "Stronger effect",
-        "Cheaper",
-        "Avoids extrapyramidal/dystonic reactions"
+        "Iodine-induced hyperthyroidism (Jod-Basedow)",
+        "Goitre only",
+        "Permanent hypothyroidism",
+        "No effect"
       ],
-      "correct": 3,
-      "explanation": "Metoclopramide (D2 blocker) can cause acute dystonia, especially in the young; ondansetron does not."
+      "correct": 0,
+      "explanation": "After initial inhibition, the thyroid escapes and excess iodine can trigger hyperthyroidism (Jod-Basedow)."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "Pharmacogenomic testing of HLA-B*57:01 is advised before using?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "The New Drugs and Clinical Trials Rules, 2019 in India are administered by?",
       "options": [
-        "Abacavir",
-        "Carbamazepine",
-        "Warfarin",
-        "Allopurinol"
+        "ICMR",
+        "NPPA",
+        "WHO",
+        "CDSCO (DCGI)"
       ],
-      "correct": 0,
-      "explanation": "HLA-B*57:01 predicts abacavir hypersensitivity; testing is standard before prescribing."
+      "correct": 3,
+      "explanation": "The Central Drugs Standard Control Organisation (DCGI) administers India's New Drugs and Clinical Trials Rules, 2019."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 16 Dec 2026*\n\n🎓 *MBBS* (GIT)\nQ: Which drug is an osmotic laxative?\nAns: Lactulose\nWhy: Lactulose is an osmotic laxative that draws water into the bowel; also used in hepatic encephalopathy.\n\n🌍 *FMGE* (GIT)\nQ: Bisacodyl is which type of laxative?\nAns: Stimulant\nWhy: Bisacodyl is a stimulant laxative that increases intestinal motility.\n\n🩺 *NEET PG* (GIT)\nQ: Infliximab used in Crohn's disease is a monoclonal antibody against?\nAns: TNF-alpha\nWhy: Infliximab/adalimumab are anti-TNF-alpha agents used in moderate-severe inflammatory bowel disease.\n\n🏥 *INI-CET* (GIT)\nQ: Why is ondansetron preferred over metoclopramide in young patients?\nAns: Avoids extrapyramidal/dystonic reactions\nWhy: Metoclopramide (D2 blocker) can cause acute dystonia, especially in the young; ondansetron does not.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Pharmacogenomic testing of HLA-B*57:01 is advised before using?\nAns: Abacavir\nWhy: HLA-B*57:01 predicts abacavir hypersensitivity; testing is standard before prescribing.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2016%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28GIT%29%0AQ%3A%20Which%20drug%20is%20an%20osmotic%20laxative%3F%0AAns%3A%20Lactulose%0AWhy%3A%20Lactulose%20is%20an%20osmotic%20laxative%20that%20draws%20water%20into%20the%20bowel%3B%20also%20used%20in%20hepatic%20encephalopathy.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28GIT%29%0AQ%3A%20Bisacodyl%20is%20which%20type%20of%20laxative%3F%0AAns%3A%20Stimulant%0AWhy%3A%20Bisacodyl%20is%20a%20stimulant%20laxative%20that%20increases%20intestinal%20motility.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28GIT%29%0AQ%3A%20Infliximab%20used%20in%20Crohn%27s%20disease%20is%20a%20monoclonal%20antibody%20against%3F%0AAns%3A%20TNF-alpha%0AWhy%3A%20Infliximab/adalimumab%20are%20anti-TNF-alpha%20agents%20used%20in%20moderate-severe%20inflammatory%20bowel%20disease.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28GIT%29%0AQ%3A%20Why%20is%20ondansetron%20preferred%20over%20metoclopramide%20in%20young%20patients%3F%0AAns%3A%20Avoids%20extrapyramidal/dystonic%20reactions%0AWhy%3A%20Metoclopramide%20%28D2%20blocker%29%20can%20cause%20acute%20dystonia%2C%20especially%20in%20the%20young%3B%20ondansetron%20does%20not.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Pharmacogenomic%20testing%20of%20HLA-B%2A57%3A01%20is%20advised%20before%20using%3F%0AAns%3A%20Abacavir%0AWhy%3A%20HLA-B%2A57%3A01%20predicts%20abacavir%20hypersensitivity%3B%20testing%20is%20standard%20before%20prescribing.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 17 Dec 2026*\n\n🎓 *MBBS* (Endocrine)\nQ: Carbimazole treats hyperthyroidism by inhibiting?\nAns: Thyroid peroxidase\nWhy: Carbimazole/methimazole inhibits thyroid peroxidase, reducing thyroid hormone synthesis.\n\n🌍 *FMGE* (Endocrine)\nQ: Which drug is used to treat hyperthyroidism in pregnancy (first trimester)?\nAns: Propylthiouracil\nWhy: Propylthiouracil is preferred in the first trimester as carbimazole is more teratogenic early.\n\n🩺 *NEET PG* (Endocrine)\nQ: Carbimazole can cause which rare but serious adverse effect requiring urgent review?\nAns: Agranulocytosis\nWhy: Antithyroid drugs can cause agranulocytosis; a sore throat/fever needs an urgent white cell count.\n\n🏥 *INI-CET* (Endocrine)\nQ: The 'escape' from the Wolff-Chaikoff effect explains why high iodine can cause?\nAns: Iodine-induced hyperthyroidism (Jod-Basedow)\nWhy: After initial inhibition, the thyroid escapes and excess iodine can trigger hyperthyroidism (Jod-Basedow).\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: The New Drugs and Clinical Trials Rules, 2019 in India are administered by?\nAns: CDSCO (DCGI)\nWhy: The Central Drugs Standard Control Organisation (DCGI) administers India's New Drugs and Clinical Trials Rules, 2019.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2017%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Endocrine%29%0AQ%3A%20Carbimazole%20treats%20hyperthyroidism%20by%20inhibiting%3F%0AAns%3A%20Thyroid%20peroxidase%0AWhy%3A%20Carbimazole/methimazole%20inhibits%20thyroid%20peroxidase%2C%20reducing%20thyroid%20hormone%20synthesis.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Endocrine%29%0AQ%3A%20Which%20drug%20is%20used%20to%20treat%20hyperthyroidism%20in%20pregnancy%20%28first%20trimester%29%3F%0AAns%3A%20Propylthiouracil%0AWhy%3A%20Propylthiouracil%20is%20preferred%20in%20the%20first%20trimester%20as%20carbimazole%20is%20more%20teratogenic%20early.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Endocrine%29%0AQ%3A%20Carbimazole%20can%20cause%20which%20rare%20but%20serious%20adverse%20effect%20requiring%20urgent%20review%3F%0AAns%3A%20Agranulocytosis%0AWhy%3A%20Antithyroid%20drugs%20can%20cause%20agranulocytosis%3B%20a%20sore%20throat/fever%20needs%20an%20urgent%20white%20cell%20count.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Endocrine%29%0AQ%3A%20The%20%27escape%27%20from%20the%20Wolff-Chaikoff%20effect%20explains%20why%20high%20iodine%20can%20cause%3F%0AAns%3A%20Iodine-induced%20hyperthyroidism%20%28Jod-Basedow%29%0AWhy%3A%20After%20initial%20inhibition%2C%20the%20thyroid%20escapes%20and%20excess%20iodine%20can%20trigger%20hyperthyroidism%20%28Jod-Basedow%29.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20The%20New%20Drugs%20and%20Clinical%20Trials%20Rules%2C%202019%20in%20India%20are%20administered%20by%3F%0AAns%3A%20CDSCO%20%28DCGI%29%0AWhy%3A%20The%20Central%20Drugs%20Standard%20Control%20Organisation%20%28DCGI%29%20administers%20India%27s%20New%20Drugs%20and%20Clinical%20Trials%20Rules%2C%202019.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

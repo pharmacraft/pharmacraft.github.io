@@ -2694,6 +2694,61 @@
      "stem": "Pharmacogenomic testing of HLA-B*57:01 is advised before using?"
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "source": "bank",
+   "topic_index": 7,
+   "md_paper_index": 1,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "9e34c906efb9",
+     "stem": "Carbimazole treats hyperthyroidism by inhibiting?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "61c128196716",
+     "stem": "Which drug is used to treat hyperthyroidism in pregnancy (first trimester)?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "fa42f9614354",
+     "stem": "Carbimazole can cause which rare but serious adverse effect requiring urgent review?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "b00e6cc0347e",
+     "stem": "The 'escape' from the Wolff-Chaikoff effect explains why high iodine can cause?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "6903744c80f5",
+     "stem": "The New Drugs and Clinical Trials Rules, 2019 in India are administered by?"
+    }
+   ]
   }
  ]
 }
