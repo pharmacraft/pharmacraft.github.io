@@ -2749,6 +2749,61 @@
      "stem": "The New Drugs and Clinical Trials Rules, 2019 in India are administered by?"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "bank",
+   "topic_index": 8,
+   "md_paper_index": 2,
+   "case_slot": 0,
+   "ra_slot": 2,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "67af4b17b684",
+     "stem": "A serious dose-related toxicity of aminoglycosides is?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "2a08e13255b3",
+     "stem": "A patient allergic to penicillin may also react to cephalosporins due to?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "57f5e04f8c6c",
+     "stem": "Which macrolide has the greatest risk of drug interactions via CYP3A4 inhibition?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "1ede4e7e1349",
+     "stem": "Why does probenecid increase penicillin levels?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "8a056dbac319",
+     "stem": "The preferred initial drug for status epilepticus after benzodiazepines is?"
+    }
+   ]
   }
  ]
 }
