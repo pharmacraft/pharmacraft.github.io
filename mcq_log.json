@@ -2804,6 +2804,61 @@
      "stem": "The preferred initial drug for status epilepticus after benzodiazepines is?"
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "bank",
+   "topic_index": 9,
+   "md_paper_index": 3,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "a5f755b26d29",
+     "stem": "Metronidazole is effective against?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "6b5581a5031e",
+     "stem": "Terbinafine is the drug of choice for?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "5a7c8eb2876d",
+     "stem": "Caspofungin (an echinocandin) acts by inhibiting synthesis of?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "b0b6bc059862",
+     "stem": "Why can efavirenz cause false-positive urine cannabinoid tests and CNS effects?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "8a61c224b650",
+     "stem": "Which gene therapy approach treats spinal muscular atrophy?"
+    }
+   ]
   }
  ]
 }
