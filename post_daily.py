@@ -44,7 +44,7 @@ CHANNEL = os.environ.get("CHANNEL", "").strip()
 API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "").strip() == "1"   # local testing: no Telegram calls
 MODELS = [m for m in [os.environ.get("CLAUDE_MODEL", "").strip(),
-                      "claude-opus-5-5", "claude-sonnet-4-5"] if m]
+                      "claude-haiku-5-5", "claude-sonnet-4-5"] if m]
 
 # Daily order of the 5 slots (Q1..Q5) and their depth
 SLOTS = [
@@ -211,8 +211,8 @@ def call_claude(prompt):
     for model in MODELS:
         body = {
             "model": model,
-            "max_tokens": 6000,
-            "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 4}],
+            "max_tokens": 3000,
+            "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 1}],
             "messages": [{"role": "user", "content": prompt}],
         }
         req = urllib.request.Request(
