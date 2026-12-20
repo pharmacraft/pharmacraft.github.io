@@ -2859,6 +2859,61 @@
      "stem": "Which gene therapy approach treats spinal muscular atrophy?"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "source": "bank",
+   "topic_index": 10,
+   "md_paper_index": 0,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "cd5174f61cf4",
+     "stem": "A common general side effect of most cytotoxic anticancer drugs is?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "1e2d183ade98",
+     "stem": "Bleomycin characteristically causes which toxicity?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "0bfb19218c41",
+     "stem": "Which drug prevents anthracycline cardiotoxicity?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Anticancer & Immuno",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Anticancer & Immuno",
+     "stem_hash": "d3d2a1c05c17",
+     "stem": "Which enzyme deficiency increases 6-mercaptopurine/azathioprine toxicity?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "739ec772e80b",
+     "stem": "First-order absorption with a flip-flop model shows terminal slope equal to the?"
+    }
+   ]
   }
  ]
 }
