@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Anticancer & Immuno",
-      "question": "A common general side effect of most cytotoxic anticancer drugs is?",
+      "topic": "Hematology",
+      "question": "Ferrous sulfate is used to treat?",
       "options": [
-        "Hypertension",
-        "Hyperglycaemia",
-        "Bone marrow suppression",
-        "Weight gain"
+        "Haemolytic anaemia",
+        "Megaloblastic anaemia",
+        "Aplastic anaemia",
+        "Iron deficiency anaemia"
       ],
-      "correct": 2,
-      "explanation": "Most cytotoxics damage rapidly dividing cells, causing myelosuppression, mucositis and alopecia."
+      "correct": 3,
+      "explanation": "Oral ferrous sulfate replaces iron in iron-deficiency anaemia; causes GI upset and black stools."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Anticancer & Immuno",
-      "question": "Bleomycin characteristically causes which toxicity?",
+      "topic": "Hematology",
+      "question": "Tranexamic acid reduces bleeding by inhibiting?",
       "options": [
-        "Pulmonary fibrosis",
-        "Nephrotoxicity",
-        "Cardiotoxicity",
-        "Neuropathy"
+        "Fibrinolysis (plasminogen activation)",
+        "Platelets",
+        "Vitamin K",
+        "Thrombin"
       ],
       "correct": 0,
-      "explanation": "Bleomycin causes dose-related pulmonary fibrosis; lung function should be monitored."
+      "explanation": "Tranexamic acid blocks plasminogen activation, stabilising clots and reducing bleeding."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Anticancer & Immuno",
-      "question": "Which drug prevents anthracycline cardiotoxicity?",
+      "topic": "Hematology",
+      "question": "Fondaparinux is a synthetic pentasaccharide that selectively inhibits?",
       "options": [
-        "Mesna",
-        "Amifostine",
-        "Leucovorin",
-        "Dexrazoxane"
+        "Thrombin",
+        "Plasmin",
+        "Factor Xa (via antithrombin)",
+        "Factor VIIa"
       ],
-      "correct": 3,
-      "explanation": "Dexrazoxane, an iron chelator, reduces doxorubicin-induced cardiotoxicity."
+      "correct": 2,
+      "explanation": "Fondaparinux binds antithrombin to selectively inhibit factor Xa; low HIT risk."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Anticancer & Immuno",
-      "question": "Which enzyme deficiency increases 6-mercaptopurine/azathioprine toxicity?",
+      "topic": "Hematology",
+      "question": "Caplacizumab is used in thrombotic thrombocytopenic purpura by blocking?",
       "options": [
-        "G6PD",
-        "CYP2D6",
-        "DPD",
-        "TPMT (thiopurine methyltransferase)"
+        "Thrombin",
+        "Fibrin",
+        "Factor Xa",
+        "von Willebrand factor-platelet interaction"
       ],
       "correct": 3,
-      "explanation": "Low TPMT activity causes thiopurine accumulation and severe myelosuppression; test before dosing."
+      "explanation": "Caplacizumab inhibits vWF binding to platelets, reducing microthrombi in acquired TTP."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "First-order absorption with a flip-flop model shows terminal slope equal to the?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "Informed consent in clinical trials must be?",
       "options": [
-        "Distribution rate",
-        "Absorption rate constant",
-        "Secretion rate",
-        "Elimination rate"
+        "Verbal only",
+        "Optional in Phase IV",
+        "Voluntary, informed and documented",
+        "Given by the sponsor"
       ],
-      "correct": 1,
-      "explanation": "In flip-flop kinetics the slower absorption rate constant governs the terminal elimination phase."
+      "correct": 2,
+      "explanation": "Valid informed consent is voluntary, adequately informed, and documented (often audio-visually in India for vulnerable subjects)."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 20 Dec 2026*\n\n🎓 *MBBS* (Anticancer & Immuno)\nQ: A common general side effect of most cytotoxic anticancer drugs is?\nAns: Bone marrow suppression\nWhy: Most cytotoxics damage rapidly dividing cells, causing myelosuppression, mucositis and alopecia.\n\n🌍 *FMGE* (Anticancer & Immuno)\nQ: Bleomycin characteristically causes which toxicity?\nAns: Pulmonary fibrosis\nWhy: Bleomycin causes dose-related pulmonary fibrosis; lung function should be monitored.\n\n🩺 *NEET PG* (Anticancer & Immuno)\nQ: Which drug prevents anthracycline cardiotoxicity?\nAns: Dexrazoxane\nWhy: Dexrazoxane, an iron chelator, reduces doxorubicin-induced cardiotoxicity.\n\n🏥 *INI-CET* (Anticancer & Immuno)\nQ: Which enzyme deficiency increases 6-mercaptopurine/azathioprine toxicity?\nAns: TPMT (thiopurine methyltransferase)\nWhy: Low TPMT activity causes thiopurine accumulation and severe myelosuppression; test before dosing.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: First-order absorption with a flip-flop model shows terminal slope equal to the?\nAns: Absorption rate constant\nWhy: In flip-flop kinetics the slower absorption rate constant governs the terminal elimination phase.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2020%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20A%20common%20general%20side%20effect%20of%20most%20cytotoxic%20anticancer%20drugs%20is%3F%0AAns%3A%20Bone%20marrow%20suppression%0AWhy%3A%20Most%20cytotoxics%20damage%20rapidly%20dividing%20cells%2C%20causing%20myelosuppression%2C%20mucositis%20and%20alopecia.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Bleomycin%20characteristically%20causes%20which%20toxicity%3F%0AAns%3A%20Pulmonary%20fibrosis%0AWhy%3A%20Bleomycin%20causes%20dose-related%20pulmonary%20fibrosis%3B%20lung%20function%20should%20be%20monitored.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Which%20drug%20prevents%20anthracycline%20cardiotoxicity%3F%0AAns%3A%20Dexrazoxane%0AWhy%3A%20Dexrazoxane%2C%20an%20iron%20chelator%2C%20reduces%20doxorubicin-induced%20cardiotoxicity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Anticancer%20%26%20Immuno%29%0AQ%3A%20Which%20enzyme%20deficiency%20increases%206-mercaptopurine/azathioprine%20toxicity%3F%0AAns%3A%20TPMT%20%28thiopurine%20methyltransferase%29%0AWhy%3A%20Low%20TPMT%20activity%20causes%20thiopurine%20accumulation%20and%20severe%20myelosuppression%3B%20test%20before%20dosing.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20First-order%20absorption%20with%20a%20flip-flop%20model%20shows%20terminal%20slope%20equal%20to%20the%3F%0AAns%3A%20Absorption%20rate%20constant%0AWhy%3A%20In%20flip-flop%20kinetics%20the%20slower%20absorption%20rate%20constant%20governs%20the%20terminal%20elimination%20phase.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 21 Dec 2026*\n\n🎓 *MBBS* (Hematology)\nQ: Ferrous sulfate is used to treat?\nAns: Iron deficiency anaemia\nWhy: Oral ferrous sulfate replaces iron in iron-deficiency anaemia; causes GI upset and black stools.\n\n🌍 *FMGE* (Hematology)\nQ: Tranexamic acid reduces bleeding by inhibiting?\nAns: Fibrinolysis (plasminogen activation)\nWhy: Tranexamic acid blocks plasminogen activation, stabilising clots and reducing bleeding.\n\n🩺 *NEET PG* (Hematology)\nQ: Fondaparinux is a synthetic pentasaccharide that selectively inhibits?\nAns: Factor Xa (via antithrombin)\nWhy: Fondaparinux binds antithrombin to selectively inhibit factor Xa; low HIT risk.\n\n🏥 *INI-CET* (Hematology)\nQ: Caplacizumab is used in thrombotic thrombocytopenic purpura by blocking?\nAns: von Willebrand factor-platelet interaction\nWhy: Caplacizumab inhibits vWF binding to platelets, reducing microthrombi in acquired TTP.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Informed consent in clinical trials must be?\nAns: Voluntary, informed and documented\nWhy: Valid informed consent is voluntary, adequately informed, and documented (often audio-visually in India for vulnerable subjects).\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2021%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Hematology%29%0AQ%3A%20Ferrous%20sulfate%20is%20used%20to%20treat%3F%0AAns%3A%20Iron%20deficiency%20anaemia%0AWhy%3A%20Oral%20ferrous%20sulfate%20replaces%20iron%20in%20iron-deficiency%20anaemia%3B%20causes%20GI%20upset%20and%20black%20stools.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Hematology%29%0AQ%3A%20Tranexamic%20acid%20reduces%20bleeding%20by%20inhibiting%3F%0AAns%3A%20Fibrinolysis%20%28plasminogen%20activation%29%0AWhy%3A%20Tranexamic%20acid%20blocks%20plasminogen%20activation%2C%20stabilising%20clots%20and%20reducing%20bleeding.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Hematology%29%0AQ%3A%20Fondaparinux%20is%20a%20synthetic%20pentasaccharide%20that%20selectively%20inhibits%3F%0AAns%3A%20Factor%20Xa%20%28via%20antithrombin%29%0AWhy%3A%20Fondaparinux%20binds%20antithrombin%20to%20selectively%20inhibit%20factor%20Xa%3B%20low%20HIT%20risk.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Hematology%29%0AQ%3A%20Caplacizumab%20is%20used%20in%20thrombotic%20thrombocytopenic%20purpura%20by%20blocking%3F%0AAns%3A%20von%20Willebrand%20factor-platelet%20interaction%0AWhy%3A%20Caplacizumab%20inhibits%20vWF%20binding%20to%20platelets%2C%20reducing%20microthrombi%20in%20acquired%20TTP.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Informed%20consent%20in%20clinical%20trials%20must%20be%3F%0AAns%3A%20Voluntary%2C%20informed%20and%20documented%0AWhy%3A%20Valid%20informed%20consent%20is%20voluntary%2C%20adequately%20informed%2C%20and%20documented%20%28often%20audio-visually%20in%20India%20for%20vulnerable%20subjects%29.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

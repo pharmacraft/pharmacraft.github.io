@@ -2914,6 +2914,61 @@
      "stem": "First-order absorption with a flip-flop model shows terminal slope equal to the?"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "bank",
+   "topic_index": 11,
+   "md_paper_index": 1,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "4d00f23c498c",
+     "stem": "Ferrous sulfate is used to treat?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "775eccd23ed2",
+     "stem": "Tranexamic acid reduces bleeding by inhibiting?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "ab58b1855086",
+     "stem": "Fondaparinux is a synthetic pentasaccharide that selectively inhibits?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Hematology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Hematology",
+     "stem_hash": "045c1caf5a08",
+     "stem": "Caplacizumab is used in thrombotic thrombocytopenic purpura by blocking?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "1da0cfed43e5",
+     "stem": "Informed consent in clinical trials must be?"
+    }
+   ]
   }
  ]
 }
