@@ -2969,6 +2969,61 @@
      "stem": "Informed consent in clinical trials must be?"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "source": "bank",
+   "topic_index": 12,
+   "md_paper_index": 2,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "e7dbe2f92df6",
+     "stem": "A common electrolyte disturbance caused by loop and thiazide diuretics is?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "286a68eba70b",
+     "stem": "Thiazides are useful in recurrent calcium kidney stones because they?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "35239ad7405b",
+     "stem": "Sodium polystyrene sulfonate is used to treat?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Renal & Diuretics",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Renal & Diuretics",
+     "stem_hash": "407232cc19c2",
+     "stem": "Acetazolamide-induced metabolic acidosis is used therapeutically to treat?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "2ccfded13559",
+     "stem": "Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?"
+    }
+   ]
   }
  ]
 }

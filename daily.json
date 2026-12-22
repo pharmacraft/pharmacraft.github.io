@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Hematology",
-      "question": "Ferrous sulfate is used to treat?",
+      "topic": "Renal & Diuretics",
+      "question": "A common electrolyte disturbance caused by loop and thiazide diuretics is?",
       "options": [
-        "Haemolytic anaemia",
-        "Megaloblastic anaemia",
-        "Aplastic anaemia",
-        "Iron deficiency anaemia"
+        "Hyperkalaemia",
+        "Hypercalcaemia",
+        "Hypokalaemia",
+        "Hypernatraemia"
       ],
-      "correct": 3,
-      "explanation": "Oral ferrous sulfate replaces iron in iron-deficiency anaemia; causes GI upset and black stools."
+      "correct": 2,
+      "explanation": "Loop and thiazide diuretics increase distal Na+ delivery and K+ loss, causing hypokalaemia."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Hematology",
-      "question": "Tranexamic acid reduces bleeding by inhibiting?",
+      "topic": "Renal & Diuretics",
+      "question": "Thiazides are useful in recurrent calcium kidney stones because they?",
       "options": [
-        "Fibrinolysis (plasminogen activation)",
-        "Platelets",
-        "Vitamin K",
-        "Thrombin"
+        "Increase calcium excretion",
+        "Alkalinise urine",
+        "Increase uric acid",
+        "Decrease urinary calcium"
       ],
-      "correct": 0,
-      "explanation": "Tranexamic acid blocks plasminogen activation, stabilising clots and reducing bleeding."
+      "correct": 3,
+      "explanation": "Thiazides reduce urinary calcium excretion, helping prevent calcium stones."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Hematology",
-      "question": "Fondaparinux is a synthetic pentasaccharide that selectively inhibits?",
+      "topic": "Renal & Diuretics",
+      "question": "Sodium polystyrene sulfonate is used to treat?",
       "options": [
-        "Thrombin",
-        "Plasmin",
-        "Factor Xa (via antithrombin)",
-        "Factor VIIa"
+        "Hyperkalaemia",
+        "Hyponatraemia",
+        "Metabolic alkalosis",
+        "Hypocalcaemia"
       ],
-      "correct": 2,
-      "explanation": "Fondaparinux binds antithrombin to selectively inhibit factor Xa; low HIT risk."
+      "correct": 0,
+      "explanation": "Sodium polystyrene sulfonate (and patiromer) bind potassium in the gut, lowering serum potassium."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Hematology",
-      "question": "Caplacizumab is used in thrombotic thrombocytopenic purpura by blocking?",
+      "topic": "Renal & Diuretics",
+      "question": "Acetazolamide-induced metabolic acidosis is used therapeutically to treat?",
       "options": [
-        "Thrombin",
-        "Fibrin",
-        "Factor Xa",
-        "von Willebrand factor-platelet interaction"
+        "Hyperkalaemia",
+        "Diabetic ketoacidosis",
+        "Renal failure",
+        "Acute mountain sickness and metabolic alkalosis"
       ],
       "correct": 3,
-      "explanation": "Caplacizumab inhibits vWF binding to platelets, reducing microthrombi in acquired TTP."
+      "explanation": "Acetazolamide causes a mild metabolic acidosis that stimulates ventilation, aiding acclimatisation at altitude."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper II: Clinical Pharmacology",
-      "question": "Informed consent in clinical trials must be?",
+      "topic": "Paper III: Systemic",
+      "question": "Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?",
       "options": [
-        "Verbal only",
-        "Optional in Phase IV",
-        "Voluntary, informed and documented",
-        "Given by the sponsor"
+        "Thiazide diuretics or dihydropyridine CCBs",
+        "Central agonists",
+        "Beta-blockers",
+        "Alpha-blockers"
       ],
-      "correct": 2,
-      "explanation": "Valid informed consent is voluntary, adequately informed, and documented (often audio-visually in India for vulnerable subjects)."
+      "correct": 0,
+      "explanation": "Thiazides and long-acting dihydropyridine CCBs are preferred for isolated systolic hypertension in older adults."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 21 Dec 2026*\n\n🎓 *MBBS* (Hematology)\nQ: Ferrous sulfate is used to treat?\nAns: Iron deficiency anaemia\nWhy: Oral ferrous sulfate replaces iron in iron-deficiency anaemia; causes GI upset and black stools.\n\n🌍 *FMGE* (Hematology)\nQ: Tranexamic acid reduces bleeding by inhibiting?\nAns: Fibrinolysis (plasminogen activation)\nWhy: Tranexamic acid blocks plasminogen activation, stabilising clots and reducing bleeding.\n\n🩺 *NEET PG* (Hematology)\nQ: Fondaparinux is a synthetic pentasaccharide that selectively inhibits?\nAns: Factor Xa (via antithrombin)\nWhy: Fondaparinux binds antithrombin to selectively inhibit factor Xa; low HIT risk.\n\n🏥 *INI-CET* (Hematology)\nQ: Caplacizumab is used in thrombotic thrombocytopenic purpura by blocking?\nAns: von Willebrand factor-platelet interaction\nWhy: Caplacizumab inhibits vWF binding to platelets, reducing microthrombi in acquired TTP.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Informed consent in clinical trials must be?\nAns: Voluntary, informed and documented\nWhy: Valid informed consent is voluntary, adequately informed, and documented (often audio-visually in India for vulnerable subjects).\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2021%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Hematology%29%0AQ%3A%20Ferrous%20sulfate%20is%20used%20to%20treat%3F%0AAns%3A%20Iron%20deficiency%20anaemia%0AWhy%3A%20Oral%20ferrous%20sulfate%20replaces%20iron%20in%20iron-deficiency%20anaemia%3B%20causes%20GI%20upset%20and%20black%20stools.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Hematology%29%0AQ%3A%20Tranexamic%20acid%20reduces%20bleeding%20by%20inhibiting%3F%0AAns%3A%20Fibrinolysis%20%28plasminogen%20activation%29%0AWhy%3A%20Tranexamic%20acid%20blocks%20plasminogen%20activation%2C%20stabilising%20clots%20and%20reducing%20bleeding.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Hematology%29%0AQ%3A%20Fondaparinux%20is%20a%20synthetic%20pentasaccharide%20that%20selectively%20inhibits%3F%0AAns%3A%20Factor%20Xa%20%28via%20antithrombin%29%0AWhy%3A%20Fondaparinux%20binds%20antithrombin%20to%20selectively%20inhibit%20factor%20Xa%3B%20low%20HIT%20risk.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Hematology%29%0AQ%3A%20Caplacizumab%20is%20used%20in%20thrombotic%20thrombocytopenic%20purpura%20by%20blocking%3F%0AAns%3A%20von%20Willebrand%20factor-platelet%20interaction%0AWhy%3A%20Caplacizumab%20inhibits%20vWF%20binding%20to%20platelets%2C%20reducing%20microthrombi%20in%20acquired%20TTP.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Informed%20consent%20in%20clinical%20trials%20must%20be%3F%0AAns%3A%20Voluntary%2C%20informed%20and%20documented%0AWhy%3A%20Valid%20informed%20consent%20is%20voluntary%2C%20adequately%20informed%2C%20and%20documented%20%28often%20audio-visually%20in%20India%20for%20vulnerable%20subjects%29.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 22 Dec 2026*\n\n🎓 *MBBS* (Renal & Diuretics)\nQ: A common electrolyte disturbance caused by loop and thiazide diuretics is?\nAns: Hypokalaemia\nWhy: Loop and thiazide diuretics increase distal Na+ delivery and K+ loss, causing hypokalaemia.\n\n🌍 *FMGE* (Renal & Diuretics)\nQ: Thiazides are useful in recurrent calcium kidney stones because they?\nAns: Decrease urinary calcium\nWhy: Thiazides reduce urinary calcium excretion, helping prevent calcium stones.\n\n🩺 *NEET PG* (Renal & Diuretics)\nQ: Sodium polystyrene sulfonate is used to treat?\nAns: Hyperkalaemia\nWhy: Sodium polystyrene sulfonate (and patiromer) bind potassium in the gut, lowering serum potassium.\n\n🏥 *INI-CET* (Renal & Diuretics)\nQ: Acetazolamide-induced metabolic acidosis is used therapeutically to treat?\nAns: Acute mountain sickness and metabolic alkalosis\nWhy: Acetazolamide causes a mild metabolic acidosis that stimulates ventilation, aiding acclimatisation at altitude.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?\nAns: Thiazide diuretics or dihydropyridine CCBs\nWhy: Thiazides and long-acting dihydropyridine CCBs are preferred for isolated systolic hypertension in older adults.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2022%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20A%20common%20electrolyte%20disturbance%20caused%20by%20loop%20and%20thiazide%20diuretics%20is%3F%0AAns%3A%20Hypokalaemia%0AWhy%3A%20Loop%20and%20thiazide%20diuretics%20increase%20distal%20Na%2B%20delivery%20and%20K%2B%20loss%2C%20causing%20hypokalaemia.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Thiazides%20are%20useful%20in%20recurrent%20calcium%20kidney%20stones%20because%20they%3F%0AAns%3A%20Decrease%20urinary%20calcium%0AWhy%3A%20Thiazides%20reduce%20urinary%20calcium%20excretion%2C%20helping%20prevent%20calcium%20stones.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Sodium%20polystyrene%20sulfonate%20is%20used%20to%20treat%3F%0AAns%3A%20Hyperkalaemia%0AWhy%3A%20Sodium%20polystyrene%20sulfonate%20%28and%20patiromer%29%20bind%20potassium%20in%20the%20gut%2C%20lowering%20serum%20potassium.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Acetazolamide-induced%20metabolic%20acidosis%20is%20used%20therapeutically%20to%20treat%3F%0AAns%3A%20Acute%20mountain%20sickness%20and%20metabolic%20alkalosis%0AWhy%3A%20Acetazolamide%20causes%20a%20mild%20metabolic%20acidosis%20that%20stimulates%20ventilation%2C%20aiding%20acclimatisation%20at%20altitude.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20antihypertensive%20class%20is%20first-line%20in%20isolated%20systolic%20hypertension%20in%20the%20elderly%3F%0AAns%3A%20Thiazide%20diuretics%20or%20dihydropyridine%20CCBs%0AWhy%3A%20Thiazides%20and%20long-acting%20dihydropyridine%20CCBs%20are%20preferred%20for%20isolated%20systolic%20hypertension%20in%20older%20adults.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
