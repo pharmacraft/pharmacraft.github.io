@@ -3024,6 +3024,61 @@
      "stem": "Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "source": "bank",
+   "topic_index": 13,
+   "md_paper_index": 3,
+   "case_slot": 0,
+   "ra_slot": 2,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "8547c1eb1bdb",
+     "stem": "Lead poisoning is treated with chelators such as?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "24a166ceee5b",
+     "stem": "Digoxin toxicity with life-threatening arrhythmia is treated with?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "6a5213149567",
+     "stem": "Lipid emulsion therapy is used for severe toxicity from?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Toxicology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Toxicology",
+     "stem_hash": "a65952b8846b",
+     "stem": "Which poisoning is treated with high-dose insulin-dextrose (hyperinsulinaemia-euglycaemia)?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "a639b768fb29",
+     "stem": "Nusinersen, used in SMA, is an?"
+    }
+   ]
   }
  ]
 }

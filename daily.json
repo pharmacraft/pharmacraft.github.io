@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Renal & Diuretics",
-      "question": "A common electrolyte disturbance caused by loop and thiazide diuretics is?",
+      "topic": "Toxicology",
+      "question": "Lead poisoning is treated with chelators such as?",
       "options": [
-        "Hyperkalaemia",
-        "Hypercalcaemia",
-        "Hypokalaemia",
-        "Hypernatraemia"
+        "Naloxone",
+        "Calcium disodium EDTA / DMSA",
+        "Deferoxamine",
+        "Atropine"
       ],
-      "correct": 2,
-      "explanation": "Loop and thiazide diuretics increase distal Na+ delivery and K+ loss, causing hypokalaemia."
+      "correct": 1,
+      "explanation": "Calcium disodium EDTA, DMSA (succimer) and dimercaprol chelate lead for excretion."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Renal & Diuretics",
-      "question": "Thiazides are useful in recurrent calcium kidney stones because they?",
+      "topic": "Toxicology",
+      "question": "Digoxin toxicity with life-threatening arrhythmia is treated with?",
       "options": [
-        "Increase calcium excretion",
-        "Alkalinise urine",
-        "Increase uric acid",
-        "Decrease urinary calcium"
+        "Digoxin-specific antibody (Fab) fragments",
+        "Atropine only",
+        "Naloxone",
+        "Calcium"
       ],
-      "correct": 3,
-      "explanation": "Thiazides reduce urinary calcium excretion, helping prevent calcium stones."
+      "correct": 0,
+      "explanation": "Digoxin-specific Fab fragments bind and neutralise digoxin in severe toxicity."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Renal & Diuretics",
-      "question": "Sodium polystyrene sulfonate is used to treat?",
+      "topic": "Toxicology",
+      "question": "Lipid emulsion therapy is used for severe toxicity from?",
       "options": [
-        "Hyperkalaemia",
-        "Hyponatraemia",
-        "Metabolic alkalosis",
-        "Hypocalcaemia"
+        "Local anaesthetics/lipophilic drugs",
+        "Cyanide",
+        "Iron",
+        "Carbon monoxide"
       ],
       "correct": 0,
-      "explanation": "Sodium polystyrene sulfonate (and patiromer) bind potassium in the gut, lowering serum potassium."
+      "explanation": "Intravenous lipid emulsion acts as a 'lipid sink' for local anaesthetic and other lipophilic drug toxicity."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Renal & Diuretics",
-      "question": "Acetazolamide-induced metabolic acidosis is used therapeutically to treat?",
+      "topic": "Toxicology",
+      "question": "Which poisoning is treated with high-dose insulin-dextrose (hyperinsulinaemia-euglycaemia)?",
       "options": [
-        "Hyperkalaemia",
-        "Diabetic ketoacidosis",
-        "Renal failure",
-        "Acute mountain sickness and metabolic alkalosis"
+        "Calcium channel blocker/beta-blocker overdose",
+        "Methanol",
+        "Opioid",
+        "Iron"
       ],
-      "correct": 3,
-      "explanation": "Acetazolamide causes a mild metabolic acidosis that stimulates ventilation, aiding acclimatisation at altitude."
+      "correct": 0,
+      "explanation": "High-dose insulin improves myocardial glucose use and contractility in severe CCB/beta-blocker toxicity."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Nusinersen, used in SMA, is an?",
       "options": [
-        "Thiazide diuretics or dihydropyridine CCBs",
-        "Central agonists",
-        "Beta-blockers",
-        "Alpha-blockers"
+        "Monoclonal antibody",
+        "Gene therapy vector",
+        "Enzyme replacement",
+        "Antisense oligonucleotide modifying SMN2 splicing"
       ],
-      "correct": 0,
-      "explanation": "Thiazides and long-acting dihydropyridine CCBs are preferred for isolated systolic hypertension in older adults."
+      "correct": 3,
+      "explanation": "Nusinersen is an intrathecal antisense oligonucleotide that promotes SMN2 exon 7 inclusion."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 22 Dec 2026*\n\n🎓 *MBBS* (Renal & Diuretics)\nQ: A common electrolyte disturbance caused by loop and thiazide diuretics is?\nAns: Hypokalaemia\nWhy: Loop and thiazide diuretics increase distal Na+ delivery and K+ loss, causing hypokalaemia.\n\n🌍 *FMGE* (Renal & Diuretics)\nQ: Thiazides are useful in recurrent calcium kidney stones because they?\nAns: Decrease urinary calcium\nWhy: Thiazides reduce urinary calcium excretion, helping prevent calcium stones.\n\n🩺 *NEET PG* (Renal & Diuretics)\nQ: Sodium polystyrene sulfonate is used to treat?\nAns: Hyperkalaemia\nWhy: Sodium polystyrene sulfonate (and patiromer) bind potassium in the gut, lowering serum potassium.\n\n🏥 *INI-CET* (Renal & Diuretics)\nQ: Acetazolamide-induced metabolic acidosis is used therapeutically to treat?\nAns: Acute mountain sickness and metabolic alkalosis\nWhy: Acetazolamide causes a mild metabolic acidosis that stimulates ventilation, aiding acclimatisation at altitude.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Which antihypertensive class is first-line in isolated systolic hypertension in the elderly?\nAns: Thiazide diuretics or dihydropyridine CCBs\nWhy: Thiazides and long-acting dihydropyridine CCBs are preferred for isolated systolic hypertension in older adults.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2022%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20A%20common%20electrolyte%20disturbance%20caused%20by%20loop%20and%20thiazide%20diuretics%20is%3F%0AAns%3A%20Hypokalaemia%0AWhy%3A%20Loop%20and%20thiazide%20diuretics%20increase%20distal%20Na%2B%20delivery%20and%20K%2B%20loss%2C%20causing%20hypokalaemia.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Thiazides%20are%20useful%20in%20recurrent%20calcium%20kidney%20stones%20because%20they%3F%0AAns%3A%20Decrease%20urinary%20calcium%0AWhy%3A%20Thiazides%20reduce%20urinary%20calcium%20excretion%2C%20helping%20prevent%20calcium%20stones.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Sodium%20polystyrene%20sulfonate%20is%20used%20to%20treat%3F%0AAns%3A%20Hyperkalaemia%0AWhy%3A%20Sodium%20polystyrene%20sulfonate%20%28and%20patiromer%29%20bind%20potassium%20in%20the%20gut%2C%20lowering%20serum%20potassium.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Renal%20%26%20Diuretics%29%0AQ%3A%20Acetazolamide-induced%20metabolic%20acidosis%20is%20used%20therapeutically%20to%20treat%3F%0AAns%3A%20Acute%20mountain%20sickness%20and%20metabolic%20alkalosis%0AWhy%3A%20Acetazolamide%20causes%20a%20mild%20metabolic%20acidosis%20that%20stimulates%20ventilation%2C%20aiding%20acclimatisation%20at%20altitude.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Which%20antihypertensive%20class%20is%20first-line%20in%20isolated%20systolic%20hypertension%20in%20the%20elderly%3F%0AAns%3A%20Thiazide%20diuretics%20or%20dihydropyridine%20CCBs%0AWhy%3A%20Thiazides%20and%20long-acting%20dihydropyridine%20CCBs%20are%20preferred%20for%20isolated%20systolic%20hypertension%20in%20older%20adults.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 23 Dec 2026*\n\n🎓 *MBBS* (Toxicology)\nQ: Lead poisoning is treated with chelators such as?\nAns: Calcium disodium EDTA / DMSA\nWhy: Calcium disodium EDTA, DMSA (succimer) and dimercaprol chelate lead for excretion.\n\n🌍 *FMGE* (Toxicology)\nQ: Digoxin toxicity with life-threatening arrhythmia is treated with?\nAns: Digoxin-specific antibody (Fab) fragments\nWhy: Digoxin-specific Fab fragments bind and neutralise digoxin in severe toxicity.\n\n🩺 *NEET PG* (Toxicology)\nQ: Lipid emulsion therapy is used for severe toxicity from?\nAns: Local anaesthetics/lipophilic drugs\nWhy: Intravenous lipid emulsion acts as a 'lipid sink' for local anaesthetic and other lipophilic drug toxicity.\n\n🏥 *INI-CET* (Toxicology)\nQ: Which poisoning is treated with high-dose insulin-dextrose (hyperinsulinaemia-euglycaemia)?\nAns: Calcium channel blocker/beta-blocker overdose\nWhy: High-dose insulin improves myocardial glucose use and contractility in severe CCB/beta-blocker toxicity.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Nusinersen, used in SMA, is an?\nAns: Antisense oligonucleotide modifying SMN2 splicing\nWhy: Nusinersen is an intrathecal antisense oligonucleotide that promotes SMN2 exon 7 inclusion.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2023%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Toxicology%29%0AQ%3A%20Lead%20poisoning%20is%20treated%20with%20chelators%20such%20as%3F%0AAns%3A%20Calcium%20disodium%20EDTA%20/%20DMSA%0AWhy%3A%20Calcium%20disodium%20EDTA%2C%20DMSA%20%28succimer%29%20and%20dimercaprol%20chelate%20lead%20for%20excretion.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Toxicology%29%0AQ%3A%20Digoxin%20toxicity%20with%20life-threatening%20arrhythmia%20is%20treated%20with%3F%0AAns%3A%20Digoxin-specific%20antibody%20%28Fab%29%20fragments%0AWhy%3A%20Digoxin-specific%20Fab%20fragments%20bind%20and%20neutralise%20digoxin%20in%20severe%20toxicity.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Toxicology%29%0AQ%3A%20Lipid%20emulsion%20therapy%20is%20used%20for%20severe%20toxicity%20from%3F%0AAns%3A%20Local%20anaesthetics/lipophilic%20drugs%0AWhy%3A%20Intravenous%20lipid%20emulsion%20acts%20as%20a%20%27lipid%20sink%27%20for%20local%20anaesthetic%20and%20other%20lipophilic%20drug%20toxicity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Toxicology%29%0AQ%3A%20Which%20poisoning%20is%20treated%20with%20high-dose%20insulin-dextrose%20%28hyperinsulinaemia-euglycaemia%29%3F%0AAns%3A%20Calcium%20channel%20blocker/beta-blocker%20overdose%0AWhy%3A%20High-dose%20insulin%20improves%20myocardial%20glucose%20use%20and%20contractility%20in%20severe%20CCB/beta-blocker%20toxicity.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Nusinersen%2C%20used%20in%20SMA%2C%20is%20an%3F%0AAns%3A%20Antisense%20oligonucleotide%20modifying%20SMN2%20splicing%0AWhy%3A%20Nusinersen%20is%20an%20intrathecal%20antisense%20oligonucleotide%20that%20promotes%20SMN2%20exon%207%20inclusion.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
