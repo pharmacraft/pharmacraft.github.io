@@ -3079,6 +3079,61 @@
      "stem": "Nusinersen, used in SMA, is an?"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "source": "bank",
+   "topic_index": 0,
+   "md_paper_index": 0,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "9717f1d133cd",
+     "stem": "A drug that produces a response by binding and activating a receptor is a(n)?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "5479f3e8b49a",
+     "stem": "A competitive antagonist shifts the agonist dose-response curve?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "152eda3111a6",
+     "stem": "A drug that binds the receptor with high affinity but low intrinsic activity is a?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "General Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "General Pharmacology",
+     "stem_hash": "97607d0ea27a",
+     "stem": "Hepatic extraction ratio near 1 means drug clearance is mainly dependent on?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "aa0541e2e42c",
+     "stem": "Which second messenger is increased by Gs-coupled receptor activation?"
+    }
+   ]
   }
  ]
 }

@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Toxicology",
-      "question": "Lead poisoning is treated with chelators such as?",
+      "topic": "General Pharmacology",
+      "question": "A drug that produces a response by binding and activating a receptor is a(n)?",
       "options": [
-        "Naloxone",
-        "Calcium disodium EDTA / DMSA",
-        "Deferoxamine",
-        "Atropine"
+        "Antagonist",
+        "Agonist",
+        "Inverse agonist",
+        "Partial antagonist"
       ],
       "correct": 1,
-      "explanation": "Calcium disodium EDTA, DMSA (succimer) and dimercaprol chelate lead for excretion."
+      "explanation": "An agonist binds and activates the receptor; an antagonist binds but blocks activation."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Toxicology",
-      "question": "Digoxin toxicity with life-threatening arrhythmia is treated with?",
+      "topic": "General Pharmacology",
+      "question": "A competitive antagonist shifts the agonist dose-response curve?",
       "options": [
-        "Digoxin-specific antibody (Fab) fragments",
-        "Atropine only",
-        "Naloxone",
-        "Calcium"
+        "Right, same maximum",
+        "Left, no change in max",
+        "Down, lower max",
+        "Up"
       ],
       "correct": 0,
-      "explanation": "Digoxin-specific Fab fragments bind and neutralise digoxin in severe toxicity."
+      "explanation": "A competitive antagonist shifts the curve rightward; maximal response is preserved with higher agonist dose."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Toxicology",
-      "question": "Lipid emulsion therapy is used for severe toxicity from?",
+      "topic": "General Pharmacology",
+      "question": "A drug that binds the receptor with high affinity but low intrinsic activity is a?",
       "options": [
-        "Local anaesthetics/lipophilic drugs",
-        "Cyanide",
-        "Iron",
-        "Carbon monoxide"
+        "Partial agonist",
+        "Full agonist",
+        "Antagonist",
+        "Inverse agonist"
       ],
       "correct": 0,
-      "explanation": "Intravenous lipid emulsion acts as a 'lipid sink' for local anaesthetic and other lipophilic drug toxicity."
+      "explanation": "A partial agonist produces a submaximal response and can antagonise a full agonist's effect."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Toxicology",
-      "question": "Which poisoning is treated with high-dose insulin-dextrose (hyperinsulinaemia-euglycaemia)?",
+      "topic": "General Pharmacology",
+      "question": "Hepatic extraction ratio near 1 means drug clearance is mainly dependent on?",
       "options": [
-        "Calcium channel blocker/beta-blocker overdose",
-        "Methanol",
-        "Opioid",
-        "Iron"
+        "Renal function",
+        "Enzyme activity",
+        "Protein binding",
+        "Hepatic blood flow"
       ],
-      "correct": 0,
-      "explanation": "High-dose insulin improves myocardial glucose use and contractility in severe CCB/beta-blocker toxicity."
+      "correct": 3,
+      "explanation": "High-extraction drugs (propranolol, lignocaine) are flow-limited; clearance depends on hepatic blood flow."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Nusinersen, used in SMA, is an?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Which second messenger is increased by Gs-coupled receptor activation?",
       "options": [
-        "Monoclonal antibody",
-        "Gene therapy vector",
-        "Enzyme replacement",
-        "Antisense oligonucleotide modifying SMN2 splicing"
+        "cGMP",
+        "Calcium only",
+        "IP3",
+        "cAMP"
       ],
       "correct": 3,
-      "explanation": "Nusinersen is an intrathecal antisense oligonucleotide that promotes SMN2 exon 7 inclusion."
+      "explanation": "Gs stimulates adenylyl cyclase, raising cAMP; Gi lowers it; Gq raises IP3/DAG."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 23 Dec 2026*\n\n🎓 *MBBS* (Toxicology)\nQ: Lead poisoning is treated with chelators such as?\nAns: Calcium disodium EDTA / DMSA\nWhy: Calcium disodium EDTA, DMSA (succimer) and dimercaprol chelate lead for excretion.\n\n🌍 *FMGE* (Toxicology)\nQ: Digoxin toxicity with life-threatening arrhythmia is treated with?\nAns: Digoxin-specific antibody (Fab) fragments\nWhy: Digoxin-specific Fab fragments bind and neutralise digoxin in severe toxicity.\n\n🩺 *NEET PG* (Toxicology)\nQ: Lipid emulsion therapy is used for severe toxicity from?\nAns: Local anaesthetics/lipophilic drugs\nWhy: Intravenous lipid emulsion acts as a 'lipid sink' for local anaesthetic and other lipophilic drug toxicity.\n\n🏥 *INI-CET* (Toxicology)\nQ: Which poisoning is treated with high-dose insulin-dextrose (hyperinsulinaemia-euglycaemia)?\nAns: Calcium channel blocker/beta-blocker overdose\nWhy: High-dose insulin improves myocardial glucose use and contractility in severe CCB/beta-blocker toxicity.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Nusinersen, used in SMA, is an?\nAns: Antisense oligonucleotide modifying SMN2 splicing\nWhy: Nusinersen is an intrathecal antisense oligonucleotide that promotes SMN2 exon 7 inclusion.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2023%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Toxicology%29%0AQ%3A%20Lead%20poisoning%20is%20treated%20with%20chelators%20such%20as%3F%0AAns%3A%20Calcium%20disodium%20EDTA%20/%20DMSA%0AWhy%3A%20Calcium%20disodium%20EDTA%2C%20DMSA%20%28succimer%29%20and%20dimercaprol%20chelate%20lead%20for%20excretion.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Toxicology%29%0AQ%3A%20Digoxin%20toxicity%20with%20life-threatening%20arrhythmia%20is%20treated%20with%3F%0AAns%3A%20Digoxin-specific%20antibody%20%28Fab%29%20fragments%0AWhy%3A%20Digoxin-specific%20Fab%20fragments%20bind%20and%20neutralise%20digoxin%20in%20severe%20toxicity.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Toxicology%29%0AQ%3A%20Lipid%20emulsion%20therapy%20is%20used%20for%20severe%20toxicity%20from%3F%0AAns%3A%20Local%20anaesthetics/lipophilic%20drugs%0AWhy%3A%20Intravenous%20lipid%20emulsion%20acts%20as%20a%20%27lipid%20sink%27%20for%20local%20anaesthetic%20and%20other%20lipophilic%20drug%20toxicity.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Toxicology%29%0AQ%3A%20Which%20poisoning%20is%20treated%20with%20high-dose%20insulin-dextrose%20%28hyperinsulinaemia-euglycaemia%29%3F%0AAns%3A%20Calcium%20channel%20blocker/beta-blocker%20overdose%0AWhy%3A%20High-dose%20insulin%20improves%20myocardial%20glucose%20use%20and%20contractility%20in%20severe%20CCB/beta-blocker%20toxicity.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Nusinersen%2C%20used%20in%20SMA%2C%20is%20an%3F%0AAns%3A%20Antisense%20oligonucleotide%20modifying%20SMN2%20splicing%0AWhy%3A%20Nusinersen%20is%20an%20intrathecal%20antisense%20oligonucleotide%20that%20promotes%20SMN2%20exon%207%20inclusion.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 24 Dec 2026*\n\n🎓 *MBBS* (General Pharmacology)\nQ: A drug that produces a response by binding and activating a receptor is a(n)?\nAns: Agonist\nWhy: An agonist binds and activates the receptor; an antagonist binds but blocks activation.\n\n🌍 *FMGE* (General Pharmacology)\nQ: A competitive antagonist shifts the agonist dose-response curve?\nAns: Right, same maximum\nWhy: A competitive antagonist shifts the curve rightward; maximal response is preserved with higher agonist dose.\n\n🩺 *NEET PG* (General Pharmacology)\nQ: A drug that binds the receptor with high affinity but low intrinsic activity is a?\nAns: Partial agonist\nWhy: A partial agonist produces a submaximal response and can antagonise a full agonist's effect.\n\n🏥 *INI-CET* (General Pharmacology)\nQ: Hepatic extraction ratio near 1 means drug clearance is mainly dependent on?\nAns: Hepatic blood flow\nWhy: High-extraction drugs (propranolol, lignocaine) are flow-limited; clearance depends on hepatic blood flow.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Which second messenger is increased by Gs-coupled receptor activation?\nAns: cAMP\nWhy: Gs stimulates adenylyl cyclase, raising cAMP; Gi lowers it; Gq raises IP3/DAG.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2024%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20drug%20that%20produces%20a%20response%20by%20binding%20and%20activating%20a%20receptor%20is%20a%28n%29%3F%0AAns%3A%20Agonist%0AWhy%3A%20An%20agonist%20binds%20and%20activates%20the%20receptor%3B%20an%20antagonist%20binds%20but%20blocks%20activation.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20competitive%20antagonist%20shifts%20the%20agonist%20dose-response%20curve%3F%0AAns%3A%20Right%2C%20same%20maximum%0AWhy%3A%20A%20competitive%20antagonist%20shifts%20the%20curve%20rightward%3B%20maximal%20response%20is%20preserved%20with%20higher%20agonist%20dose.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20drug%20that%20binds%20the%20receptor%20with%20high%20affinity%20but%20low%20intrinsic%20activity%20is%20a%3F%0AAns%3A%20Partial%20agonist%0AWhy%3A%20A%20partial%20agonist%20produces%20a%20submaximal%20response%20and%20can%20antagonise%20a%20full%20agonist%27s%20effect.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28General%20Pharmacology%29%0AQ%3A%20Hepatic%20extraction%20ratio%20near%201%20means%20drug%20clearance%20is%20mainly%20dependent%20on%3F%0AAns%3A%20Hepatic%20blood%20flow%0AWhy%3A%20High-extraction%20drugs%20%28propranolol%2C%20lignocaine%29%20are%20flow-limited%3B%20clearance%20depends%20on%20hepatic%20blood%20flow.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Which%20second%20messenger%20is%20increased%20by%20Gs-coupled%20receptor%20activation%3F%0AAns%3A%20cAMP%0AWhy%3A%20Gs%20stimulates%20adenylyl%20cyclase%2C%20raising%20cAMP%3B%20Gi%20lowers%20it%3B%20Gq%20raises%20IP3/DAG.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
