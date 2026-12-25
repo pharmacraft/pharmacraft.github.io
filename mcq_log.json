@@ -3134,6 +3134,61 @@
      "stem": "Which second messenger is increased by Gs-coupled receptor activation?"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "source": "bank",
+   "topic_index": 1,
+   "md_paper_index": 1,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "db8be9639a70",
+     "stem": "Neostigmine acts by inhibiting which enzyme?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "3013e489d4f0",
+     "stem": "A cardioselective beta-1 blocker is?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "8f204eb70be4",
+     "stem": "Cocaine produces sympathomimetic effects by?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "ANS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "ANS",
+     "stem_hash": "1128409a5d13",
+     "stem": "Tyramine causes hypertension in MAOI-treated patients because tyramine?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "553c77b90722",
+     "stem": "A serious adverse event (SAE) must be reported to the ethics committee and DCGI within?"
+    }
+   ]
   }
  ]
 }

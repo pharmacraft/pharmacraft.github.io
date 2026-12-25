@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "General Pharmacology",
-      "question": "A drug that produces a response by binding and activating a receptor is a(n)?",
+      "topic": "ANS",
+      "question": "Neostigmine acts by inhibiting which enzyme?",
       "options": [
-        "Antagonist",
-        "Agonist",
-        "Inverse agonist",
-        "Partial antagonist"
+        "Carbonic anhydrase",
+        "Monoamine oxidase",
+        "Acetylcholinesterase",
+        "COMT"
       ],
-      "correct": 1,
-      "explanation": "An agonist binds and activates the receptor; an antagonist binds but blocks activation."
+      "correct": 2,
+      "explanation": "Neostigmine inhibits acetylcholinesterase, increasing ACh; used in myasthenia gravis."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "General Pharmacology",
-      "question": "A competitive antagonist shifts the agonist dose-response curve?",
+      "topic": "ANS",
+      "question": "A cardioselective beta-1 blocker is?",
       "options": [
-        "Right, same maximum",
-        "Left, no change in max",
-        "Down, lower max",
-        "Up"
+        "Propranolol",
+        "Timolol",
+        "Atenolol",
+        "Nadolol"
       ],
-      "correct": 0,
-      "explanation": "A competitive antagonist shifts the curve rightward; maximal response is preserved with higher agonist dose."
+      "correct": 2,
+      "explanation": "Atenolol and metoprolol are cardioselective (beta-1) blockers, safer in mild airway disease."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "General Pharmacology",
-      "question": "A drug that binds the receptor with high affinity but low intrinsic activity is a?",
+      "topic": "ANS",
+      "question": "Cocaine produces sympathomimetic effects by?",
       "options": [
-        "Partial agonist",
-        "Full agonist",
-        "Antagonist",
-        "Inverse agonist"
+        "Releasing ACh",
+        "Blocking noradrenaline reuptake",
+        "Blocking MAO",
+        "Stimulating alpha-2"
       ],
-      "correct": 0,
-      "explanation": "A partial agonist produces a submaximal response and can antagonise a full agonist's effect."
+      "correct": 1,
+      "explanation": "Cocaine blocks reuptake of noradrenaline/dopamine, prolonging their action (also a local anaesthetic)."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "General Pharmacology",
-      "question": "Hepatic extraction ratio near 1 means drug clearance is mainly dependent on?",
+      "topic": "ANS",
+      "question": "Tyramine causes hypertension in MAOI-treated patients because tyramine?",
       "options": [
-        "Renal function",
-        "Enzyme activity",
-        "Protein binding",
-        "Hepatic blood flow"
+        "Inhibits COMT",
+        "Blocks reuptake",
+        "Displaces and releases stored noradrenaline that is not degraded",
+        "Stimulates alpha directly"
       ],
-      "correct": 3,
-      "explanation": "High-extraction drugs (propranolol, lignocaine) are flow-limited; clearance depends on hepatic blood flow."
+      "correct": 2,
+      "explanation": "MAOIs prevent tyramine breakdown; absorbed tyramine releases noradrenaline, causing a hypertensive crisis."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "Which second messenger is increased by Gs-coupled receptor activation?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "A serious adverse event (SAE) must be reported to the ethics committee and DCGI within?",
       "options": [
-        "cGMP",
-        "Calcium only",
-        "IP3",
-        "cAMP"
+        "24 hours (initial), with a defined timeline for full report",
+        "1 year",
+        "6 months",
+        "30 days"
       ],
-      "correct": 3,
-      "explanation": "Gs stimulates adenylyl cyclase, raising cAMP; Gi lowers it; Gq raises IP3/DAG."
+      "correct": 0,
+      "explanation": "Per Indian rules, SAEs are reported to the EC and DCGI within 24 hours, with a detailed report within 14 days."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 24 Dec 2026*\n\n🎓 *MBBS* (General Pharmacology)\nQ: A drug that produces a response by binding and activating a receptor is a(n)?\nAns: Agonist\nWhy: An agonist binds and activates the receptor; an antagonist binds but blocks activation.\n\n🌍 *FMGE* (General Pharmacology)\nQ: A competitive antagonist shifts the agonist dose-response curve?\nAns: Right, same maximum\nWhy: A competitive antagonist shifts the curve rightward; maximal response is preserved with higher agonist dose.\n\n🩺 *NEET PG* (General Pharmacology)\nQ: A drug that binds the receptor with high affinity but low intrinsic activity is a?\nAns: Partial agonist\nWhy: A partial agonist produces a submaximal response and can antagonise a full agonist's effect.\n\n🏥 *INI-CET* (General Pharmacology)\nQ: Hepatic extraction ratio near 1 means drug clearance is mainly dependent on?\nAns: Hepatic blood flow\nWhy: High-extraction drugs (propranolol, lignocaine) are flow-limited; clearance depends on hepatic blood flow.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Which second messenger is increased by Gs-coupled receptor activation?\nAns: cAMP\nWhy: Gs stimulates adenylyl cyclase, raising cAMP; Gi lowers it; Gq raises IP3/DAG.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2024%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20drug%20that%20produces%20a%20response%20by%20binding%20and%20activating%20a%20receptor%20is%20a%28n%29%3F%0AAns%3A%20Agonist%0AWhy%3A%20An%20agonist%20binds%20and%20activates%20the%20receptor%3B%20an%20antagonist%20binds%20but%20blocks%20activation.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20competitive%20antagonist%20shifts%20the%20agonist%20dose-response%20curve%3F%0AAns%3A%20Right%2C%20same%20maximum%0AWhy%3A%20A%20competitive%20antagonist%20shifts%20the%20curve%20rightward%3B%20maximal%20response%20is%20preserved%20with%20higher%20agonist%20dose.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28General%20Pharmacology%29%0AQ%3A%20A%20drug%20that%20binds%20the%20receptor%20with%20high%20affinity%20but%20low%20intrinsic%20activity%20is%20a%3F%0AAns%3A%20Partial%20agonist%0AWhy%3A%20A%20partial%20agonist%20produces%20a%20submaximal%20response%20and%20can%20antagonise%20a%20full%20agonist%27s%20effect.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28General%20Pharmacology%29%0AQ%3A%20Hepatic%20extraction%20ratio%20near%201%20means%20drug%20clearance%20is%20mainly%20dependent%20on%3F%0AAns%3A%20Hepatic%20blood%20flow%0AWhy%3A%20High-extraction%20drugs%20%28propranolol%2C%20lignocaine%29%20are%20flow-limited%3B%20clearance%20depends%20on%20hepatic%20blood%20flow.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Which%20second%20messenger%20is%20increased%20by%20Gs-coupled%20receptor%20activation%3F%0AAns%3A%20cAMP%0AWhy%3A%20Gs%20stimulates%20adenylyl%20cyclase%2C%20raising%20cAMP%3B%20Gi%20lowers%20it%3B%20Gq%20raises%20IP3/DAG.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 25 Dec 2026*\n\n🎓 *MBBS* (ANS)\nQ: Neostigmine acts by inhibiting which enzyme?\nAns: Acetylcholinesterase\nWhy: Neostigmine inhibits acetylcholinesterase, increasing ACh; used in myasthenia gravis.\n\n🌍 *FMGE* (ANS)\nQ: A cardioselective beta-1 blocker is?\nAns: Atenolol\nWhy: Atenolol and metoprolol are cardioselective (beta-1) blockers, safer in mild airway disease.\n\n🩺 *NEET PG* (ANS)\nQ: Cocaine produces sympathomimetic effects by?\nAns: Blocking noradrenaline reuptake\nWhy: Cocaine blocks reuptake of noradrenaline/dopamine, prolonging their action (also a local anaesthetic).\n\n🏥 *INI-CET* (ANS)\nQ: Tyramine causes hypertension in MAOI-treated patients because tyramine?\nAns: Displaces and releases stored noradrenaline that is not degraded\nWhy: MAOIs prevent tyramine breakdown; absorbed tyramine releases noradrenaline, causing a hypertensive crisis.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: A serious adverse event (SAE) must be reported to the ethics committee and DCGI within?\nAns: 24 hours (initial), with a defined timeline for full report\nWhy: Per Indian rules, SAEs are reported to the EC and DCGI within 24 hours, with a detailed report within 14 days.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2025%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28ANS%29%0AQ%3A%20Neostigmine%20acts%20by%20inhibiting%20which%20enzyme%3F%0AAns%3A%20Acetylcholinesterase%0AWhy%3A%20Neostigmine%20inhibits%20acetylcholinesterase%2C%20increasing%20ACh%3B%20used%20in%20myasthenia%20gravis.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28ANS%29%0AQ%3A%20A%20cardioselective%20beta-1%20blocker%20is%3F%0AAns%3A%20Atenolol%0AWhy%3A%20Atenolol%20and%20metoprolol%20are%20cardioselective%20%28beta-1%29%20blockers%2C%20safer%20in%20mild%20airway%20disease.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28ANS%29%0AQ%3A%20Cocaine%20produces%20sympathomimetic%20effects%20by%3F%0AAns%3A%20Blocking%20noradrenaline%20reuptake%0AWhy%3A%20Cocaine%20blocks%20reuptake%20of%20noradrenaline/dopamine%2C%20prolonging%20their%20action%20%28also%20a%20local%20anaesthetic%29.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28ANS%29%0AQ%3A%20Tyramine%20causes%20hypertension%20in%20MAOI-treated%20patients%20because%20tyramine%3F%0AAns%3A%20Displaces%20and%20releases%20stored%20noradrenaline%20that%20is%20not%20degraded%0AWhy%3A%20MAOIs%20prevent%20tyramine%20breakdown%3B%20absorbed%20tyramine%20releases%20noradrenaline%2C%20causing%20a%20hypertensive%20crisis.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20A%20serious%20adverse%20event%20%28SAE%29%20must%20be%20reported%20to%20the%20ethics%20committee%20and%20DCGI%20within%3F%0AAns%3A%2024%20hours%20%28initial%29%2C%20with%20a%20defined%20timeline%20for%20full%20report%0AWhy%3A%20Per%20Indian%20rules%2C%20SAEs%20are%20reported%20to%20the%20EC%20and%20DCGI%20within%2024%20hours%2C%20with%20a%20detailed%20report%20within%2014%20days.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
