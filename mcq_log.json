@@ -3189,6 +3189,61 @@
      "stem": "A serious adverse event (SAE) must be reported to the ethics committee and DCGI within?"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "source": "bank",
+   "topic_index": 2,
+   "md_paper_index": 2,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "0c5119ed8a51",
+     "stem": "Amlodipine belongs to which class?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "66241ca74f54",
+     "stem": "Statins are best taken at night because cholesterol synthesis is highest?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "35c5f53eb1b3",
+     "stem": "Nitrate tolerance is prevented by?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "CVS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CVS",
+     "stem_hash": "f20a2d861bca",
+     "stem": "The beneficial effect of beta-blockers in chronic heart failure is due to?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "9fc47fe270a8",
+     "stem": "Levodopa is given with a peripheral decarboxylase inhibitor to?"
+    }
+   ]
   }
  ]
 }
