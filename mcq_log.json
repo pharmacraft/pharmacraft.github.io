@@ -3244,6 +3244,61 @@
      "stem": "Levodopa is given with a peripheral decarboxylase inhibitor to?"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "source": "bank",
+   "topic_index": 3,
+   "md_paper_index": 3,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "00e0c3e374f2",
+     "stem": "Naloxone is used to reverse?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "8f85a859b75d",
+     "stem": "Diazepam is preferred for alcohol withdrawal because it?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "f2c3769c385c",
+     "stem": "Triptans are contraindicated in patients with?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "CNS",
+     "angle": "",
+     "type": "Bank",
+     "topic": "CNS",
+     "stem_hash": "42dc4aea0b26",
+     "stem": "Why does chronic levodopa cause 'on-off' motor fluctuations?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "9e275b729656",
+     "stem": "Patisiran, for hereditary transthyretin amyloidosis, works via?"
+    }
+   ]
   }
  ]
 }

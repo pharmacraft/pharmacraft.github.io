@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "CVS",
-      "question": "Amlodipine belongs to which class?",
+      "topic": "CNS",
+      "question": "Naloxone is used to reverse?",
       "options": [
-        "Calcium channel blocker",
-        "Beta-blocker",
-        "ACE inhibitor",
-        "Diuretic"
+        "Opioid overdose",
+        "Paracetamol overdose",
+        "Warfarin overdose",
+        "Benzodiazepine overdose"
       ],
       "correct": 0,
-      "explanation": "Amlodipine is a dihydropyridine calcium channel blocker; causes vasodilation and ankle oedema."
+      "explanation": "Naloxone is a pure opioid antagonist; reverses opioid-induced respiratory depression."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "CVS",
-      "question": "Statins are best taken at night because cholesterol synthesis is highest?",
+      "topic": "CNS",
+      "question": "Diazepam is preferred for alcohol withdrawal because it?",
       "options": [
-        "After meals",
-        "During exercise",
-        "In the morning",
-        "At night"
+        "Is an opioid",
+        "Blocks dopamine",
+        "Causes sedation and prevents seizures",
+        "Raises BP"
       ],
-      "correct": 3,
-      "explanation": "Hepatic cholesterol synthesis peaks at night, so short-acting statins are taken in the evening."
+      "correct": 2,
+      "explanation": "Long-acting benzodiazepines like diazepam control agitation and prevent withdrawal seizures."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "CVS",
-      "question": "Nitrate tolerance is prevented by?",
+      "topic": "CNS",
+      "question": "Triptans are contraindicated in patients with?",
       "options": [
-        "Combining with sildenafil",
-        "Increasing the dose",
-        "Continuous dosing",
-        "A nitrate-free interval"
+        "Depression",
+        "Coronary artery disease",
+        "Tension headache",
+        "Migraine"
       ],
-      "correct": 3,
-      "explanation": "A daily nitrate-free interval (8-12 h) prevents tolerance to organic nitrates."
+      "correct": 1,
+      "explanation": "Triptans cause vasoconstriction and are contraindicated in ischaemic heart disease and Prinzmetal angina."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "CVS",
-      "question": "The beneficial effect of beta-blockers in chronic heart failure is due to?",
+      "topic": "CNS",
+      "question": "Why does chronic levodopa cause 'on-off' motor fluctuations?",
       "options": [
-        "Long-term reduction of harmful sympathetic remodelling",
-        "Vasodilation",
-        "Immediate inotropy",
-        "Diuresis"
+        "Enzyme induction",
+        "Tolerance",
+        "Receptor upregulation",
+        "Progressive neuron loss and narrow therapeutic window"
       ],
-      "correct": 0,
-      "explanation": "Beta-blockers (carvedilol, bisoprolol) reduce chronic adrenergic toxicity, improving remodelling and survival."
+      "correct": 3,
+      "explanation": "As dopaminergic neurons are lost, the therapeutic window narrows, causing on-off fluctuations and dyskinesias."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "Levodopa is given with a peripheral decarboxylase inhibitor to?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Patisiran, for hereditary transthyretin amyloidosis, works via?",
       "options": [
-        "Reduce peripheral side effects and increase CNS availability",
-        "Prolong half-life only",
-        "Reduce dyskinesia",
-        "Increase peripheral conversion"
+        "Chelation",
+        "RNA interference (siRNA) silencing TTR",
+        "Monoclonal antibody",
+        "Enzyme replacement"
       ],
-      "correct": 0,
-      "explanation": "Carbidopa/benserazide inhibit peripheral decarboxylase, reducing nausea and allowing more levodopa into the CNS."
+      "correct": 1,
+      "explanation": "Patisiran is a lipid-nanoparticle siRNA that silences hepatic transthyretin production."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 26 Dec 2026*\n\n🎓 *MBBS* (CVS)\nQ: Amlodipine belongs to which class?\nAns: Calcium channel blocker\nWhy: Amlodipine is a dihydropyridine calcium channel blocker; causes vasodilation and ankle oedema.\n\n🌍 *FMGE* (CVS)\nQ: Statins are best taken at night because cholesterol synthesis is highest?\nAns: At night\nWhy: Hepatic cholesterol synthesis peaks at night, so short-acting statins are taken in the evening.\n\n🩺 *NEET PG* (CVS)\nQ: Nitrate tolerance is prevented by?\nAns: A nitrate-free interval\nWhy: A daily nitrate-free interval (8-12 h) prevents tolerance to organic nitrates.\n\n🏥 *INI-CET* (CVS)\nQ: The beneficial effect of beta-blockers in chronic heart failure is due to?\nAns: Long-term reduction of harmful sympathetic remodelling\nWhy: Beta-blockers (carvedilol, bisoprolol) reduce chronic adrenergic toxicity, improving remodelling and survival.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: Levodopa is given with a peripheral decarboxylase inhibitor to?\nAns: Reduce peripheral side effects and increase CNS availability\nWhy: Carbidopa/benserazide inhibit peripheral decarboxylase, reducing nausea and allowing more levodopa into the CNS.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2026%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CVS%29%0AQ%3A%20Amlodipine%20belongs%20to%20which%20class%3F%0AAns%3A%20Calcium%20channel%20blocker%0AWhy%3A%20Amlodipine%20is%20a%20dihydropyridine%20calcium%20channel%20blocker%3B%20causes%20vasodilation%20and%20ankle%20oedema.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CVS%29%0AQ%3A%20Statins%20are%20best%20taken%20at%20night%20because%20cholesterol%20synthesis%20is%20highest%3F%0AAns%3A%20At%20night%0AWhy%3A%20Hepatic%20cholesterol%20synthesis%20peaks%20at%20night%2C%20so%20short-acting%20statins%20are%20taken%20in%20the%20evening.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CVS%29%0AQ%3A%20Nitrate%20tolerance%20is%20prevented%20by%3F%0AAns%3A%20A%20nitrate-free%20interval%0AWhy%3A%20A%20daily%20nitrate-free%20interval%20%288-12%20h%29%20prevents%20tolerance%20to%20organic%20nitrates.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CVS%29%0AQ%3A%20The%20beneficial%20effect%20of%20beta-blockers%20in%20chronic%20heart%20failure%20is%20due%20to%3F%0AAns%3A%20Long-term%20reduction%20of%20harmful%20sympathetic%20remodelling%0AWhy%3A%20Beta-blockers%20%28carvedilol%2C%20bisoprolol%29%20reduce%20chronic%20adrenergic%20toxicity%2C%20improving%20remodelling%20and%20survival.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20Levodopa%20is%20given%20with%20a%20peripheral%20decarboxylase%20inhibitor%20to%3F%0AAns%3A%20Reduce%20peripheral%20side%20effects%20and%20increase%20CNS%20availability%0AWhy%3A%20Carbidopa/benserazide%20inhibit%20peripheral%20decarboxylase%2C%20reducing%20nausea%20and%20allowing%20more%20levodopa%20into%20the%20CNS.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 27 Dec 2026*\n\n🎓 *MBBS* (CNS)\nQ: Naloxone is used to reverse?\nAns: Opioid overdose\nWhy: Naloxone is a pure opioid antagonist; reverses opioid-induced respiratory depression.\n\n🌍 *FMGE* (CNS)\nQ: Diazepam is preferred for alcohol withdrawal because it?\nAns: Causes sedation and prevents seizures\nWhy: Long-acting benzodiazepines like diazepam control agitation and prevent withdrawal seizures.\n\n🩺 *NEET PG* (CNS)\nQ: Triptans are contraindicated in patients with?\nAns: Coronary artery disease\nWhy: Triptans cause vasoconstriction and are contraindicated in ischaemic heart disease and Prinzmetal angina.\n\n🏥 *INI-CET* (CNS)\nQ: Why does chronic levodopa cause 'on-off' motor fluctuations?\nAns: Progressive neuron loss and narrow therapeutic window\nWhy: As dopaminergic neurons are lost, the therapeutic window narrows, causing on-off fluctuations and dyskinesias.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Patisiran, for hereditary transthyretin amyloidosis, works via?\nAns: RNA interference (siRNA) silencing TTR\nWhy: Patisiran is a lipid-nanoparticle siRNA that silences hepatic transthyretin production.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2027%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CNS%29%0AQ%3A%20Naloxone%20is%20used%20to%20reverse%3F%0AAns%3A%20Opioid%20overdose%0AWhy%3A%20Naloxone%20is%20a%20pure%20opioid%20antagonist%3B%20reverses%20opioid-induced%20respiratory%20depression.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CNS%29%0AQ%3A%20Diazepam%20is%20preferred%20for%20alcohol%20withdrawal%20because%20it%3F%0AAns%3A%20Causes%20sedation%20and%20prevents%20seizures%0AWhy%3A%20Long-acting%20benzodiazepines%20like%20diazepam%20control%20agitation%20and%20prevent%20withdrawal%20seizures.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CNS%29%0AQ%3A%20Triptans%20are%20contraindicated%20in%20patients%20with%3F%0AAns%3A%20Coronary%20artery%20disease%0AWhy%3A%20Triptans%20cause%20vasoconstriction%20and%20are%20contraindicated%20in%20ischaemic%20heart%20disease%20and%20Prinzmetal%20angina.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CNS%29%0AQ%3A%20Why%20does%20chronic%20levodopa%20cause%20%27on-off%27%20motor%20fluctuations%3F%0AAns%3A%20Progressive%20neuron%20loss%20and%20narrow%20therapeutic%20window%0AWhy%3A%20As%20dopaminergic%20neurons%20are%20lost%2C%20the%20therapeutic%20window%20narrows%2C%20causing%20on-off%20fluctuations%20and%20dyskinesias.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Patisiran%2C%20for%20hereditary%20transthyretin%20amyloidosis%2C%20works%20via%3F%0AAns%3A%20RNA%20interference%20%28siRNA%29%20silencing%20TTR%0AWhy%3A%20Patisiran%20is%20a%20lipid-nanoparticle%20siRNA%20that%20silences%20hepatic%20transthyretin%20production.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
