@@ -3299,6 +3299,61 @@
      "stem": "Patisiran, for hereditary transthyretin amyloidosis, works via?"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "source": "bank",
+   "topic_index": 4,
+   "md_paper_index": 0,
+   "case_slot": 0,
+   "ra_slot": 2,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "8b11a9a6bd76",
+     "stem": "Which NSAID is a selective COX-2 inhibitor?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "569d45ff1ffc",
+     "stem": "Sumatriptan treats acute migraine by acting on which receptor?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "ba6fbea974a7",
+     "stem": "Ondansetron and granisetron act on 5-HT3 receptors; which autacoid do they block the action of?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Autacoids & NSAIDs",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Autacoids & NSAIDs",
+     "stem_hash": "41c0a96b2a05",
+     "stem": "Leukotriene receptor antagonists are most useful in which asthma phenotype?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "82f89b927828",
+     "stem": "Allometric scaling is used to?"
+    }
+   ]
   }
  ]
 }

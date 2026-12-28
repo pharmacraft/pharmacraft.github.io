@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "CNS",
-      "question": "Naloxone is used to reverse?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Which NSAID is a selective COX-2 inhibitor?",
       "options": [
-        "Opioid overdose",
-        "Paracetamol overdose",
-        "Warfarin overdose",
-        "Benzodiazepine overdose"
+        "Naproxen",
+        "Diclofenac",
+        "Ibuprofen",
+        "Celecoxib"
       ],
-      "correct": 0,
-      "explanation": "Naloxone is a pure opioid antagonist; reverses opioid-induced respiratory depression."
+      "correct": 3,
+      "explanation": "Celecoxib selectively inhibits COX-2, causing less GI ulceration but possible cardiovascular risk."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "CNS",
-      "question": "Diazepam is preferred for alcohol withdrawal because it?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Sumatriptan treats acute migraine by acting on which receptor?",
       "options": [
-        "Is an opioid",
-        "Blocks dopamine",
-        "Causes sedation and prevents seizures",
-        "Raises BP"
+        "5-HT1B/1D",
+        "Histamine",
+        "5-HT3",
+        "Dopamine"
       ],
-      "correct": 2,
-      "explanation": "Long-acting benzodiazepines like diazepam control agitation and prevent withdrawal seizures."
+      "correct": 0,
+      "explanation": "Sumatriptan is a 5-HT1B/1D agonist causing cranial vasoconstriction; abortive therapy for migraine."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "CNS",
-      "question": "Triptans are contraindicated in patients with?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Ondansetron and granisetron act on 5-HT3 receptors; which autacoid do they block the action of?",
       "options": [
-        "Depression",
-        "Coronary artery disease",
-        "Tension headache",
-        "Migraine"
+        "Bradykinin",
+        "Histamine",
+        "Serotonin",
+        "Prostaglandin"
       ],
-      "correct": 1,
-      "explanation": "Triptans cause vasoconstriction and are contraindicated in ischaemic heart disease and Prinzmetal angina."
+      "correct": 2,
+      "explanation": "5-HT3 antagonists block serotonin at vagal afferents and the CTZ, preventing emesis."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "CNS",
-      "question": "Why does chronic levodopa cause 'on-off' motor fluctuations?",
+      "topic": "Autacoids & NSAIDs",
+      "question": "Leukotriene receptor antagonists are most useful in which asthma phenotype?",
       "options": [
-        "Enzyme induction",
-        "Tolerance",
-        "Receptor upregulation",
-        "Progressive neuron loss and narrow therapeutic window"
+        "Neutrophilic",
+        "Occupational only",
+        "Aspirin-sensitive and exercise-induced",
+        "Infective"
       ],
-      "correct": 3,
-      "explanation": "As dopaminergic neurons are lost, the therapeutic window narrows, causing on-off fluctuations and dyskinesias."
+      "correct": 2,
+      "explanation": "Montelukast is particularly useful in aspirin-exacerbated and exercise-induced asthma."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Patisiran, for hereditary transthyretin amyloidosis, works via?",
+      "topic": "Paper I: General/Experimental",
+      "question": "Allometric scaling is used to?",
       "options": [
-        "Chelation",
-        "RNA interference (siRNA) silencing TTR",
-        "Monoclonal antibody",
-        "Enzyme replacement"
+        "Predict human dose from animal data",
+        "Assess toxicity class",
+        "Measure purity",
+        "Determine half-life in vitro"
       ],
-      "correct": 1,
-      "explanation": "Patisiran is a lipid-nanoparticle siRNA that silences hepatic transthyretin production."
+      "correct": 0,
+      "explanation": "Allometric scaling extrapolates doses across species based on body surface area/weight for first-in-human studies."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 27 Dec 2026*\n\n🎓 *MBBS* (CNS)\nQ: Naloxone is used to reverse?\nAns: Opioid overdose\nWhy: Naloxone is a pure opioid antagonist; reverses opioid-induced respiratory depression.\n\n🌍 *FMGE* (CNS)\nQ: Diazepam is preferred for alcohol withdrawal because it?\nAns: Causes sedation and prevents seizures\nWhy: Long-acting benzodiazepines like diazepam control agitation and prevent withdrawal seizures.\n\n🩺 *NEET PG* (CNS)\nQ: Triptans are contraindicated in patients with?\nAns: Coronary artery disease\nWhy: Triptans cause vasoconstriction and are contraindicated in ischaemic heart disease and Prinzmetal angina.\n\n🏥 *INI-CET* (CNS)\nQ: Why does chronic levodopa cause 'on-off' motor fluctuations?\nAns: Progressive neuron loss and narrow therapeutic window\nWhy: As dopaminergic neurons are lost, the therapeutic window narrows, causing on-off fluctuations and dyskinesias.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Patisiran, for hereditary transthyretin amyloidosis, works via?\nAns: RNA interference (siRNA) silencing TTR\nWhy: Patisiran is a lipid-nanoparticle siRNA that silences hepatic transthyretin production.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2027%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28CNS%29%0AQ%3A%20Naloxone%20is%20used%20to%20reverse%3F%0AAns%3A%20Opioid%20overdose%0AWhy%3A%20Naloxone%20is%20a%20pure%20opioid%20antagonist%3B%20reverses%20opioid-induced%20respiratory%20depression.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28CNS%29%0AQ%3A%20Diazepam%20is%20preferred%20for%20alcohol%20withdrawal%20because%20it%3F%0AAns%3A%20Causes%20sedation%20and%20prevents%20seizures%0AWhy%3A%20Long-acting%20benzodiazepines%20like%20diazepam%20control%20agitation%20and%20prevent%20withdrawal%20seizures.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28CNS%29%0AQ%3A%20Triptans%20are%20contraindicated%20in%20patients%20with%3F%0AAns%3A%20Coronary%20artery%20disease%0AWhy%3A%20Triptans%20cause%20vasoconstriction%20and%20are%20contraindicated%20in%20ischaemic%20heart%20disease%20and%20Prinzmetal%20angina.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28CNS%29%0AQ%3A%20Why%20does%20chronic%20levodopa%20cause%20%27on-off%27%20motor%20fluctuations%3F%0AAns%3A%20Progressive%20neuron%20loss%20and%20narrow%20therapeutic%20window%0AWhy%3A%20As%20dopaminergic%20neurons%20are%20lost%2C%20the%20therapeutic%20window%20narrows%2C%20causing%20on-off%20fluctuations%20and%20dyskinesias.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Patisiran%2C%20for%20hereditary%20transthyretin%20amyloidosis%2C%20works%20via%3F%0AAns%3A%20RNA%20interference%20%28siRNA%29%20silencing%20TTR%0AWhy%3A%20Patisiran%20is%20a%20lipid-nanoparticle%20siRNA%20that%20silences%20hepatic%20transthyretin%20production.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 28 Dec 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: Which NSAID is a selective COX-2 inhibitor?\nAns: Celecoxib\nWhy: Celecoxib selectively inhibits COX-2, causing less GI ulceration but possible cardiovascular risk.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Sumatriptan treats acute migraine by acting on which receptor?\nAns: 5-HT1B/1D\nWhy: Sumatriptan is a 5-HT1B/1D agonist causing cranial vasoconstriction; abortive therapy for migraine.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Ondansetron and granisetron act on 5-HT3 receptors; which autacoid do they block the action of?\nAns: Serotonin\nWhy: 5-HT3 antagonists block serotonin at vagal afferents and the CTZ, preventing emesis.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Leukotriene receptor antagonists are most useful in which asthma phenotype?\nAns: Aspirin-sensitive and exercise-induced\nWhy: Montelukast is particularly useful in aspirin-exacerbated and exercise-induced asthma.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Allometric scaling is used to?\nAns: Predict human dose from animal data\nWhy: Allometric scaling extrapolates doses across species based on body surface area/weight for first-in-human studies.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2028%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Which%20NSAID%20is%20a%20selective%20COX-2%20inhibitor%3F%0AAns%3A%20Celecoxib%0AWhy%3A%20Celecoxib%20selectively%20inhibits%20COX-2%2C%20causing%20less%20GI%20ulceration%20but%20possible%20cardiovascular%20risk.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Sumatriptan%20treats%20acute%20migraine%20by%20acting%20on%20which%20receptor%3F%0AAns%3A%205-HT1B/1D%0AWhy%3A%20Sumatriptan%20is%20a%205-HT1B/1D%20agonist%20causing%20cranial%20vasoconstriction%3B%20abortive%20therapy%20for%20migraine.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Ondansetron%20and%20granisetron%20act%20on%205-HT3%20receptors%3B%20which%20autacoid%20do%20they%20block%20the%20action%20of%3F%0AAns%3A%20Serotonin%0AWhy%3A%205-HT3%20antagonists%20block%20serotonin%20at%20vagal%20afferents%20and%20the%20CTZ%2C%20preventing%20emesis.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Leukotriene%20receptor%20antagonists%20are%20most%20useful%20in%20which%20asthma%20phenotype%3F%0AAns%3A%20Aspirin-sensitive%20and%20exercise-induced%0AWhy%3A%20Montelukast%20is%20particularly%20useful%20in%20aspirin-exacerbated%20and%20exercise-induced%20asthma.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Allometric%20scaling%20is%20used%20to%3F%0AAns%3A%20Predict%20human%20dose%20from%20animal%20data%0AWhy%3A%20Allometric%20scaling%20extrapolates%20doses%20across%20species%20based%20on%20body%20surface%20area/weight%20for%20first-in-human%20studies.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
