@@ -3354,6 +3354,61 @@
      "stem": "Allometric scaling is used to?"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "source": "bank",
+   "topic_index": 5,
+   "md_paper_index": 1,
+   "case_slot": 1,
+   "ra_slot": 3,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "0b22f2ac0610",
+     "stem": "Theophylline belongs to which class?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "ae42b44328f7",
+     "stem": "Which is an expectorant that increases bronchial secretions?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "388e611648f3",
+     "stem": "Theophylline levels increase with concurrent use of?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Respiratory",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Respiratory",
+     "stem_hash": "ba6c62c4c2ff",
+     "stem": "Pirfenidone and nintedanib are used to treat?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "68d496c11221",
+     "stem": "Pharmacoeconomic cost-effectiveness analysis expresses outcomes in?"
+    }
+   ]
   }
  ]
 }

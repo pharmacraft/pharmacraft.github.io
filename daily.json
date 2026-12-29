@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Which NSAID is a selective COX-2 inhibitor?",
+      "topic": "Respiratory",
+      "question": "Theophylline belongs to which class?",
       "options": [
-        "Naproxen",
-        "Diclofenac",
-        "Ibuprofen",
-        "Celecoxib"
+        "Beta agonist",
+        "Leukotriene antagonist",
+        "Methylxanthine",
+        "Steroid"
       ],
-      "correct": 3,
-      "explanation": "Celecoxib selectively inhibits COX-2, causing less GI ulceration but possible cardiovascular risk."
+      "correct": 2,
+      "explanation": "Theophylline is a methylxanthine bronchodilator with a narrow therapeutic index."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Sumatriptan treats acute migraine by acting on which receptor?",
+      "topic": "Respiratory",
+      "question": "Which is an expectorant that increases bronchial secretions?",
       "options": [
-        "5-HT1B/1D",
-        "Histamine",
-        "5-HT3",
-        "Dopamine"
+        "Salbutamol",
+        "Guaifenesin",
+        "Dextromethorphan",
+        "Codeine"
       ],
-      "correct": 0,
-      "explanation": "Sumatriptan is a 5-HT1B/1D agonist causing cranial vasoconstriction; abortive therapy for migraine."
+      "correct": 1,
+      "explanation": "Guaifenesin is an expectorant that loosens secretions to ease a productive cough."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Ondansetron and granisetron act on 5-HT3 receptors; which autacoid do they block the action of?",
+      "topic": "Respiratory",
+      "question": "Theophylline levels increase with concurrent use of?",
       "options": [
-        "Bradykinin",
-        "Histamine",
-        "Serotonin",
-        "Prostaglandin"
+        "Smoking",
+        "Ciprofloxacin",
+        "Rifampicin",
+        "Phenytoin"
       ],
-      "correct": 2,
-      "explanation": "5-HT3 antagonists block serotonin at vagal afferents and the CTZ, preventing emesis."
+      "correct": 1,
+      "explanation": "Ciprofloxacin inhibits CYP1A2, raising theophylline levels; inducers (rifampicin, smoking) lower them."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Autacoids & NSAIDs",
-      "question": "Leukotriene receptor antagonists are most useful in which asthma phenotype?",
+      "topic": "Respiratory",
+      "question": "Pirfenidone and nintedanib are used to treat?",
       "options": [
-        "Neutrophilic",
-        "Occupational only",
-        "Aspirin-sensitive and exercise-induced",
-        "Infective"
+        "Idiopathic pulmonary fibrosis",
+        "Asthma",
+        "COPD",
+        "Pneumonia"
       ],
-      "correct": 2,
-      "explanation": "Montelukast is particularly useful in aspirin-exacerbated and exercise-induced asthma."
+      "correct": 0,
+      "explanation": "Pirfenidone (antifibrotic) and nintedanib (tyrosine kinase inhibitor) slow decline in IPF."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper I: General/Experimental",
-      "question": "Allometric scaling is used to?",
+      "topic": "Paper II: Clinical Pharmacology",
+      "question": "Pharmacoeconomic cost-effectiveness analysis expresses outcomes in?",
       "options": [
-        "Predict human dose from animal data",
-        "Assess toxicity class",
-        "Measure purity",
-        "Determine half-life in vitro"
+        "QALYs only",
+        "Monetary units only",
+        "Utilities only",
+        "Natural units (e.g., life-years gained)"
       ],
-      "correct": 0,
-      "explanation": "Allometric scaling extrapolates doses across species based on body surface area/weight for first-in-human studies."
+      "correct": 3,
+      "explanation": "Cost-effectiveness analysis measures outcomes in natural clinical units like life-years or mmHg reduction."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 28 Dec 2026*\n\n🎓 *MBBS* (Autacoids & NSAIDs)\nQ: Which NSAID is a selective COX-2 inhibitor?\nAns: Celecoxib\nWhy: Celecoxib selectively inhibits COX-2, causing less GI ulceration but possible cardiovascular risk.\n\n🌍 *FMGE* (Autacoids & NSAIDs)\nQ: Sumatriptan treats acute migraine by acting on which receptor?\nAns: 5-HT1B/1D\nWhy: Sumatriptan is a 5-HT1B/1D agonist causing cranial vasoconstriction; abortive therapy for migraine.\n\n🩺 *NEET PG* (Autacoids & NSAIDs)\nQ: Ondansetron and granisetron act on 5-HT3 receptors; which autacoid do they block the action of?\nAns: Serotonin\nWhy: 5-HT3 antagonists block serotonin at vagal afferents and the CTZ, preventing emesis.\n\n🏥 *INI-CET* (Autacoids & NSAIDs)\nQ: Leukotriene receptor antagonists are most useful in which asthma phenotype?\nAns: Aspirin-sensitive and exercise-induced\nWhy: Montelukast is particularly useful in aspirin-exacerbated and exercise-induced asthma.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: Allometric scaling is used to?\nAns: Predict human dose from animal data\nWhy: Allometric scaling extrapolates doses across species based on body surface area/weight for first-in-human studies.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2028%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Which%20NSAID%20is%20a%20selective%20COX-2%20inhibitor%3F%0AAns%3A%20Celecoxib%0AWhy%3A%20Celecoxib%20selectively%20inhibits%20COX-2%2C%20causing%20less%20GI%20ulceration%20but%20possible%20cardiovascular%20risk.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Sumatriptan%20treats%20acute%20migraine%20by%20acting%20on%20which%20receptor%3F%0AAns%3A%205-HT1B/1D%0AWhy%3A%20Sumatriptan%20is%20a%205-HT1B/1D%20agonist%20causing%20cranial%20vasoconstriction%3B%20abortive%20therapy%20for%20migraine.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Ondansetron%20and%20granisetron%20act%20on%205-HT3%20receptors%3B%20which%20autacoid%20do%20they%20block%20the%20action%20of%3F%0AAns%3A%20Serotonin%0AWhy%3A%205-HT3%20antagonists%20block%20serotonin%20at%20vagal%20afferents%20and%20the%20CTZ%2C%20preventing%20emesis.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Autacoids%20%26%20NSAIDs%29%0AQ%3A%20Leukotriene%20receptor%20antagonists%20are%20most%20useful%20in%20which%20asthma%20phenotype%3F%0AAns%3A%20Aspirin-sensitive%20and%20exercise-induced%0AWhy%3A%20Montelukast%20is%20particularly%20useful%20in%20aspirin-exacerbated%20and%20exercise-induced%20asthma.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20Allometric%20scaling%20is%20used%20to%3F%0AAns%3A%20Predict%20human%20dose%20from%20animal%20data%0AWhy%3A%20Allometric%20scaling%20extrapolates%20doses%20across%20species%20based%20on%20body%20surface%20area/weight%20for%20first-in-human%20studies.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 29 Dec 2026*\n\n🎓 *MBBS* (Respiratory)\nQ: Theophylline belongs to which class?\nAns: Methylxanthine\nWhy: Theophylline is a methylxanthine bronchodilator with a narrow therapeutic index.\n\n🌍 *FMGE* (Respiratory)\nQ: Which is an expectorant that increases bronchial secretions?\nAns: Guaifenesin\nWhy: Guaifenesin is an expectorant that loosens secretions to ease a productive cough.\n\n🩺 *NEET PG* (Respiratory)\nQ: Theophylline levels increase with concurrent use of?\nAns: Ciprofloxacin\nWhy: Ciprofloxacin inhibits CYP1A2, raising theophylline levels; inducers (rifampicin, smoking) lower them.\n\n🏥 *INI-CET* (Respiratory)\nQ: Pirfenidone and nintedanib are used to treat?\nAns: Idiopathic pulmonary fibrosis\nWhy: Pirfenidone (antifibrotic) and nintedanib (tyrosine kinase inhibitor) slow decline in IPF.\n\n🔬 *MD Pharmacology* (Paper II: Clinical Pharmacology)\nQ: Pharmacoeconomic cost-effectiveness analysis expresses outcomes in?\nAns: Natural units (e.g., life-years gained)\nWhy: Cost-effectiveness analysis measures outcomes in natural clinical units like life-years or mmHg reduction.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2029%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Respiratory%29%0AQ%3A%20Theophylline%20belongs%20to%20which%20class%3F%0AAns%3A%20Methylxanthine%0AWhy%3A%20Theophylline%20is%20a%20methylxanthine%20bronchodilator%20with%20a%20narrow%20therapeutic%20index.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Respiratory%29%0AQ%3A%20Which%20is%20an%20expectorant%20that%20increases%20bronchial%20secretions%3F%0AAns%3A%20Guaifenesin%0AWhy%3A%20Guaifenesin%20is%20an%20expectorant%20that%20loosens%20secretions%20to%20ease%20a%20productive%20cough.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Respiratory%29%0AQ%3A%20Theophylline%20levels%20increase%20with%20concurrent%20use%20of%3F%0AAns%3A%20Ciprofloxacin%0AWhy%3A%20Ciprofloxacin%20inhibits%20CYP1A2%2C%20raising%20theophylline%20levels%3B%20inducers%20%28rifampicin%2C%20smoking%29%20lower%20them.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Respiratory%29%0AQ%3A%20Pirfenidone%20and%20nintedanib%20are%20used%20to%20treat%3F%0AAns%3A%20Idiopathic%20pulmonary%20fibrosis%0AWhy%3A%20Pirfenidone%20%28antifibrotic%29%20and%20nintedanib%20%28tyrosine%20kinase%20inhibitor%29%20slow%20decline%20in%20IPF.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20II%3A%20Clinical%20Pharmacology%29%0AQ%3A%20Pharmacoeconomic%20cost-effectiveness%20analysis%20expresses%20outcomes%20in%3F%0AAns%3A%20Natural%20units%20%28e.g.%2C%20life-years%20gained%29%0AWhy%3A%20Cost-effectiveness%20analysis%20measures%20outcomes%20in%20natural%20clinical%20units%20like%20life-years%20or%20mmHg%20reduction.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
