@@ -3409,6 +3409,61 @@
      "stem": "Pharmacoeconomic cost-effectiveness analysis expresses outcomes in?"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "source": "bank",
+   "topic_index": 6,
+   "md_paper_index": 2,
+   "case_slot": 2,
+   "ra_slot": 4,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "a6009a523f1f",
+     "stem": "Loperamide controls diarrhoea by acting on?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "a71730de5019",
+     "stem": "Which drug is used in inflammatory bowel disease and releases 5-aminosalicylic acid?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "ab642d8885a1",
+     "stem": "Which drug is used for opioid-induced constipation as a peripheral opioid antagonist?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "GIT",
+     "angle": "",
+     "type": "Bank",
+     "topic": "GIT",
+     "stem_hash": "60b57cd2255c",
+     "stem": "Linaclotide relieves constipation-predominant IBS by activating?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper III: Systemic",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper III: Systemic",
+     "stem_hash": "1742aa9d5aa2",
+     "stem": "The anticoagulant of choice in antiphospholipid syndrome with thrombosis is?"
+    }
+   ]
   }
  ]
 }
