@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "GIT",
-      "question": "Loperamide controls diarrhoea by acting on?",
+      "topic": "Endocrine",
+      "question": "Insulin promotes glucose uptake mainly into?",
       "options": [
-        "H2 receptors",
-        "Opioid receptors in the gut",
-        "Proton pump",
-        "5-HT3 receptors"
+        "Red cells",
+        "Muscle and fat",
+        "Liver only",
+        "Brain"
       ],
       "correct": 1,
-      "explanation": "Loperamide is a peripheral opioid agonist that slows gut motility without central effects."
+      "explanation": "Insulin stimulates GLUT4-mediated glucose uptake into skeletal muscle and adipose tissue."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "GIT",
-      "question": "Which drug is used in inflammatory bowel disease and releases 5-aminosalicylic acid?",
+      "topic": "Endocrine",
+      "question": "Radioactive iodine (I-131) is used to treat?",
       "options": [
-        "Sulfasalazine",
-        "Omeprazole",
-        "Ondansetron",
-        "Loperamide"
+        "Hypothyroidism",
+        "Diabetes",
+        "Hyperthyroidism",
+        "Addison's disease"
       ],
-      "correct": 0,
-      "explanation": "Sulfasalazine delivers 5-ASA to the colon, reducing inflammation in ulcerative colitis."
+      "correct": 2,
+      "explanation": "I-131 is taken up by the thyroid and destroys overactive tissue in hyperthyroidism."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "GIT",
-      "question": "Which drug is used for opioid-induced constipation as a peripheral opioid antagonist?",
+      "topic": "Endocrine",
+      "question": "Which drug is used to lower prolactin and treat prolactinoma?",
       "options": [
-        "Lubiprostone",
-        "Loperamide",
-        "Methylnaltrexone",
-        "Naloxone IV"
+        "Cabergoline",
+        "Metyrapone",
+        "Octreotide",
+        "Spironolactone"
       ],
-      "correct": 2,
-      "explanation": "Methylnaltrexone blocks peripheral gut opioid receptors without reversing central analgesia."
+      "correct": 0,
+      "explanation": "Cabergoline/bromocriptine are dopamine agonists that suppress prolactin secretion."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "GIT",
-      "question": "Linaclotide relieves constipation-predominant IBS by activating?",
+      "topic": "Endocrine",
+      "question": "Why is hydrocortisone preferred over dexamethasone in acute adrenal crisis initially (classically)?",
       "options": [
-        "Opioid receptors",
-        "5-HT4 receptors",
-        "Guanylate cyclase-C (increasing fluid secretion)",
-        "Chloride channels directly"
+        "It has mineralocorticoid activity too",
+        "Longer action",
+        "It is oral",
+        "It is cheaper"
       ],
-      "correct": 2,
-      "explanation": "Linaclotide activates guanylate cyclase-C, increasing cGMP and intestinal fluid secretion."
+      "correct": 0,
+      "explanation": "Hydrocortisone provides both glucocorticoid and mineralocorticoid activity needed in adrenal crisis."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper III: Systemic",
-      "question": "The anticoagulant of choice in antiphospholipid syndrome with thrombosis is?",
+      "topic": "Paper IV: Recent Advances",
+      "question": "Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?",
       "options": [
-        "Aspirin alone",
-        "Warfarin",
-        "DOACs",
-        "LMWH indefinitely only"
+        "Vitamin K",
+        "Factor Xa",
+        "Thrombin only",
+        "Factor XI inhibitors"
       ],
-      "correct": 1,
-      "explanation": "Warfarin (not DOACs) is preferred in thrombotic antiphospholipid syndrome, especially triple-positive disease."
+      "correct": 3,
+      "explanation": "Factor XI inhibitors aim to prevent thrombosis while causing less bleeding than current anticoagulants."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 30 Dec 2026*\n\n🎓 *MBBS* (GIT)\nQ: Loperamide controls diarrhoea by acting on?\nAns: Opioid receptors in the gut\nWhy: Loperamide is a peripheral opioid agonist that slows gut motility without central effects.\n\n🌍 *FMGE* (GIT)\nQ: Which drug is used in inflammatory bowel disease and releases 5-aminosalicylic acid?\nAns: Sulfasalazine\nWhy: Sulfasalazine delivers 5-ASA to the colon, reducing inflammation in ulcerative colitis.\n\n🩺 *NEET PG* (GIT)\nQ: Which drug is used for opioid-induced constipation as a peripheral opioid antagonist?\nAns: Methylnaltrexone\nWhy: Methylnaltrexone blocks peripheral gut opioid receptors without reversing central analgesia.\n\n🏥 *INI-CET* (GIT)\nQ: Linaclotide relieves constipation-predominant IBS by activating?\nAns: Guanylate cyclase-C (increasing fluid secretion)\nWhy: Linaclotide activates guanylate cyclase-C, increasing cGMP and intestinal fluid secretion.\n\n🔬 *MD Pharmacology* (Paper III: Systemic)\nQ: The anticoagulant of choice in antiphospholipid syndrome with thrombosis is?\nAns: Warfarin\nWhy: Warfarin (not DOACs) is preferred in thrombotic antiphospholipid syndrome, especially triple-positive disease.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2030%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28GIT%29%0AQ%3A%20Loperamide%20controls%20diarrhoea%20by%20acting%20on%3F%0AAns%3A%20Opioid%20receptors%20in%20the%20gut%0AWhy%3A%20Loperamide%20is%20a%20peripheral%20opioid%20agonist%20that%20slows%20gut%20motility%20without%20central%20effects.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28GIT%29%0AQ%3A%20Which%20drug%20is%20used%20in%20inflammatory%20bowel%20disease%20and%20releases%205-aminosalicylic%20acid%3F%0AAns%3A%20Sulfasalazine%0AWhy%3A%20Sulfasalazine%20delivers%205-ASA%20to%20the%20colon%2C%20reducing%20inflammation%20in%20ulcerative%20colitis.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28GIT%29%0AQ%3A%20Which%20drug%20is%20used%20for%20opioid-induced%20constipation%20as%20a%20peripheral%20opioid%20antagonist%3F%0AAns%3A%20Methylnaltrexone%0AWhy%3A%20Methylnaltrexone%20blocks%20peripheral%20gut%20opioid%20receptors%20without%20reversing%20central%20analgesia.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28GIT%29%0AQ%3A%20Linaclotide%20relieves%20constipation-predominant%20IBS%20by%20activating%3F%0AAns%3A%20Guanylate%20cyclase-C%20%28increasing%20fluid%20secretion%29%0AWhy%3A%20Linaclotide%20activates%20guanylate%20cyclase-C%2C%20increasing%20cGMP%20and%20intestinal%20fluid%20secretion.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20III%3A%20Systemic%29%0AQ%3A%20The%20anticoagulant%20of%20choice%20in%20antiphospholipid%20syndrome%20with%20thrombosis%20is%3F%0AAns%3A%20Warfarin%0AWhy%3A%20Warfarin%20%28not%20DOACs%29%20is%20preferred%20in%20thrombotic%20antiphospholipid%20syndrome%2C%20especially%20triple-positive%20disease.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 31 Dec 2026*\n\n🎓 *MBBS* (Endocrine)\nQ: Insulin promotes glucose uptake mainly into?\nAns: Muscle and fat\nWhy: Insulin stimulates GLUT4-mediated glucose uptake into skeletal muscle and adipose tissue.\n\n🌍 *FMGE* (Endocrine)\nQ: Radioactive iodine (I-131) is used to treat?\nAns: Hyperthyroidism\nWhy: I-131 is taken up by the thyroid and destroys overactive tissue in hyperthyroidism.\n\n🩺 *NEET PG* (Endocrine)\nQ: Which drug is used to lower prolactin and treat prolactinoma?\nAns: Cabergoline\nWhy: Cabergoline/bromocriptine are dopamine agonists that suppress prolactin secretion.\n\n🏥 *INI-CET* (Endocrine)\nQ: Why is hydrocortisone preferred over dexamethasone in acute adrenal crisis initially (classically)?\nAns: It has mineralocorticoid activity too\nWhy: Hydrocortisone provides both glucocorticoid and mineralocorticoid activity needed in adrenal crisis.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?\nAns: Factor XI inhibitors\nWhy: Factor XI inhibitors aim to prevent thrombosis while causing less bleeding than current anticoagulants.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2031%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Endocrine%29%0AQ%3A%20Insulin%20promotes%20glucose%20uptake%20mainly%20into%3F%0AAns%3A%20Muscle%20and%20fat%0AWhy%3A%20Insulin%20stimulates%20GLUT4-mediated%20glucose%20uptake%20into%20skeletal%20muscle%20and%20adipose%20tissue.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Endocrine%29%0AQ%3A%20Radioactive%20iodine%20%28I-131%29%20is%20used%20to%20treat%3F%0AAns%3A%20Hyperthyroidism%0AWhy%3A%20I-131%20is%20taken%20up%20by%20the%20thyroid%20and%20destroys%20overactive%20tissue%20in%20hyperthyroidism.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Endocrine%29%0AQ%3A%20Which%20drug%20is%20used%20to%20lower%20prolactin%20and%20treat%20prolactinoma%3F%0AAns%3A%20Cabergoline%0AWhy%3A%20Cabergoline/bromocriptine%20are%20dopamine%20agonists%20that%20suppress%20prolactin%20secretion.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Endocrine%29%0AQ%3A%20Why%20is%20hydrocortisone%20preferred%20over%20dexamethasone%20in%20acute%20adrenal%20crisis%20initially%20%28classically%29%3F%0AAns%3A%20It%20has%20mineralocorticoid%20activity%20too%0AWhy%3A%20Hydrocortisone%20provides%20both%20glucocorticoid%20and%20mineralocorticoid%20activity%20needed%20in%20adrenal%20crisis.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Which%20newer%20anticoagulant%20target%20is%20being%20developed%20for%20thrombosis%20with%20low%20bleeding%20risk%3F%0AAns%3A%20Factor%20XI%20inhibitors%0AWhy%3A%20Factor%20XI%20inhibitors%20aim%20to%20prevent%20thrombosis%20while%20causing%20less%20bleeding%20than%20current%20anticoagulants.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }

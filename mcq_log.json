@@ -3464,6 +3464,61 @@
      "stem": "The anticoagulant of choice in antiphospholipid syndrome with thrombosis is?"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "source": "bank",
+   "topic_index": 7,
+   "md_paper_index": 3,
+   "case_slot": 3,
+   "ra_slot": 0,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "ba6ae4a71f2e",
+     "stem": "Insulin promotes glucose uptake mainly into?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "57d5c8e4f83f",
+     "stem": "Radioactive iodine (I-131) is used to treat?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "3d289caea6a5",
+     "stem": "Which drug is used to lower prolactin and treat prolactinoma?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Endocrine",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Endocrine",
+     "stem_hash": "ec4d31343391",
+     "stem": "Why is hydrocortisone preferred over dexamethasone in acute adrenal crisis initially (classically)?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper IV: Recent Advances",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper IV: Recent Advances",
+     "stem_hash": "3d9037acd384",
+     "stem": "Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?"
+    }
+   ]
   }
  ]
 }
