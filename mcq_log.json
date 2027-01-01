@@ -3519,6 +3519,61 @@
      "stem": "Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "source": "bank",
+   "topic_index": 8,
+   "md_paper_index": 0,
+   "case_slot": 4,
+   "ra_slot": 1,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "f6e0651bd8cc",
+     "stem": "Tetracyclines should be avoided in children because they cause?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "df3a86851d1d",
+     "stem": "Which drug is used for pseudomembranous colitis caused by C. difficile?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "b8986c4f70ac",
+     "stem": "Carbapenems (meropenem) are reserved for?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antibacterials",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antibacterials",
+     "stem_hash": "c0fe83f61185",
+     "stem": "Which mechanism explains MRSA resistance to beta-lactams?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper I: General/Experimental",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper I: General/Experimental",
+     "stem_hash": "fcba8ec00f22",
+     "stem": "The therapeutic index in animal studies is calculated as?"
+    }
+   ]
   }
  ]
 }

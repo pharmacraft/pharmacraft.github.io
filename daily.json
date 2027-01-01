@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "stream": "MBBS",
       "emoji": "🎓",
-      "topic": "Endocrine",
-      "question": "Insulin promotes glucose uptake mainly into?",
+      "topic": "Antibacterials",
+      "question": "Tetracyclines should be avoided in children because they cause?",
       "options": [
-        "Red cells",
-        "Muscle and fat",
-        "Liver only",
-        "Brain"
+        "Blindness",
+        "Cataract",
+        "Deafness",
+        "Tooth discolouration"
       ],
-      "correct": 1,
-      "explanation": "Insulin stimulates GLUT4-mediated glucose uptake into skeletal muscle and adipose tissue."
+      "correct": 3,
+      "explanation": "Tetracyclines chelate calcium and deposit in growing teeth/bones, causing discolouration; avoid <8 years and in pregnancy."
     },
     {
       "stream": "FMGE",
       "emoji": "🌍",
-      "topic": "Endocrine",
-      "question": "Radioactive iodine (I-131) is used to treat?",
+      "topic": "Antibacterials",
+      "question": "Which drug is used for pseudomembranous colitis caused by C. difficile?",
       "options": [
-        "Hypothyroidism",
-        "Diabetes",
-        "Hyperthyroidism",
-        "Addison's disease"
+        "Ciprofloxacin",
+        "Doxycycline",
+        "Gentamicin",
+        "Oral vancomycin or metronidazole"
       ],
-      "correct": 2,
-      "explanation": "I-131 is taken up by the thyroid and destroys overactive tissue in hyperthyroidism."
+      "correct": 3,
+      "explanation": "C. difficile colitis is treated with oral vancomycin or fidaxomicin (metronidazole in mild cases)."
     },
     {
       "stream": "NEET PG",
       "emoji": "🩺",
-      "topic": "Endocrine",
-      "question": "Which drug is used to lower prolactin and treat prolactinoma?",
+      "topic": "Antibacterials",
+      "question": "Carbapenems (meropenem) are reserved for?",
       "options": [
-        "Cabergoline",
-        "Metyrapone",
-        "Octreotide",
-        "Spironolactone"
+        "Mild infections",
+        "Fungal infections",
+        "Severe multidrug-resistant Gram-negative infections",
+        "Viral infections"
       ],
-      "correct": 0,
-      "explanation": "Cabergoline/bromocriptine are dopamine agonists that suppress prolactin secretion."
+      "correct": 2,
+      "explanation": "Carbapenems are broad-spectrum beta-lactams reserved for serious resistant Gram-negative infections."
     },
     {
       "stream": "INI-CET",
       "emoji": "🏥",
-      "topic": "Endocrine",
-      "question": "Why is hydrocortisone preferred over dexamethasone in acute adrenal crisis initially (classically)?",
+      "topic": "Antibacterials",
+      "question": "Which mechanism explains MRSA resistance to beta-lactams?",
       "options": [
-        "It has mineralocorticoid activity too",
-        "Longer action",
-        "It is oral",
-        "It is cheaper"
+        "Altered PBP2a with low affinity for beta-lactams",
+        "Porin loss",
+        "Efflux pump",
+        "Beta-lactamase only"
       ],
       "correct": 0,
-      "explanation": "Hydrocortisone provides both glucocorticoid and mineralocorticoid activity needed in adrenal crisis."
+      "explanation": "MRSA produces PBP2a (mecA gene), a penicillin-binding protein with low beta-lactam affinity."
     },
     {
       "stream": "MD Pharmacology",
       "emoji": "🔬",
-      "topic": "Paper IV: Recent Advances",
-      "question": "Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?",
+      "topic": "Paper I: General/Experimental",
+      "question": "The therapeutic index in animal studies is calculated as?",
       "options": [
-        "Vitamin K",
-        "Factor Xa",
-        "Thrombin only",
-        "Factor XI inhibitors"
+        "TD50 x ED50",
+        "LD50/ED50",
+        "Cmax/Cmin",
+        "ED50/LD50"
       ],
-      "correct": 3,
-      "explanation": "Factor XI inhibitors aim to prevent thrombosis while causing less bleeding than current anticoagulants."
+      "correct": 1,
+      "explanation": "Therapeutic index = LD50/ED50; a larger value indicates a wider safety margin."
     }
   ],
-  "whatsapp_text": "*PharmaCraft Daily - 31 Dec 2026*\n\n🎓 *MBBS* (Endocrine)\nQ: Insulin promotes glucose uptake mainly into?\nAns: Muscle and fat\nWhy: Insulin stimulates GLUT4-mediated glucose uptake into skeletal muscle and adipose tissue.\n\n🌍 *FMGE* (Endocrine)\nQ: Radioactive iodine (I-131) is used to treat?\nAns: Hyperthyroidism\nWhy: I-131 is taken up by the thyroid and destroys overactive tissue in hyperthyroidism.\n\n🩺 *NEET PG* (Endocrine)\nQ: Which drug is used to lower prolactin and treat prolactinoma?\nAns: Cabergoline\nWhy: Cabergoline/bromocriptine are dopamine agonists that suppress prolactin secretion.\n\n🏥 *INI-CET* (Endocrine)\nQ: Why is hydrocortisone preferred over dexamethasone in acute adrenal crisis initially (classically)?\nAns: It has mineralocorticoid activity too\nWhy: Hydrocortisone provides both glucocorticoid and mineralocorticoid activity needed in adrenal crisis.\n\n🔬 *MD Pharmacology* (Paper IV: Recent Advances)\nQ: Which newer anticoagulant target is being developed for thrombosis with low bleeding risk?\nAns: Factor XI inhibitors\nWhy: Factor XI inhibitors aim to prevent thrombosis while causing less bleeding than current anticoagulants.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
-  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2031%20Dec%202026%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Endocrine%29%0AQ%3A%20Insulin%20promotes%20glucose%20uptake%20mainly%20into%3F%0AAns%3A%20Muscle%20and%20fat%0AWhy%3A%20Insulin%20stimulates%20GLUT4-mediated%20glucose%20uptake%20into%20skeletal%20muscle%20and%20adipose%20tissue.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Endocrine%29%0AQ%3A%20Radioactive%20iodine%20%28I-131%29%20is%20used%20to%20treat%3F%0AAns%3A%20Hyperthyroidism%0AWhy%3A%20I-131%20is%20taken%20up%20by%20the%20thyroid%20and%20destroys%20overactive%20tissue%20in%20hyperthyroidism.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Endocrine%29%0AQ%3A%20Which%20drug%20is%20used%20to%20lower%20prolactin%20and%20treat%20prolactinoma%3F%0AAns%3A%20Cabergoline%0AWhy%3A%20Cabergoline/bromocriptine%20are%20dopamine%20agonists%20that%20suppress%20prolactin%20secretion.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Endocrine%29%0AQ%3A%20Why%20is%20hydrocortisone%20preferred%20over%20dexamethasone%20in%20acute%20adrenal%20crisis%20initially%20%28classically%29%3F%0AAns%3A%20It%20has%20mineralocorticoid%20activity%20too%0AWhy%3A%20Hydrocortisone%20provides%20both%20glucocorticoid%20and%20mineralocorticoid%20activity%20needed%20in%20adrenal%20crisis.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20IV%3A%20Recent%20Advances%29%0AQ%3A%20Which%20newer%20anticoagulant%20target%20is%20being%20developed%20for%20thrombosis%20with%20low%20bleeding%20risk%3F%0AAns%3A%20Factor%20XI%20inhibitors%0AWhy%3A%20Factor%20XI%20inhibitors%20aim%20to%20prevent%20thrombosis%20while%20causing%20less%20bleeding%20than%20current%20anticoagulants.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
+  "whatsapp_text": "*PharmaCraft Daily - 01 Jan 2027*\n\n🎓 *MBBS* (Antibacterials)\nQ: Tetracyclines should be avoided in children because they cause?\nAns: Tooth discolouration\nWhy: Tetracyclines chelate calcium and deposit in growing teeth/bones, causing discolouration; avoid <8 years and in pregnancy.\n\n🌍 *FMGE* (Antibacterials)\nQ: Which drug is used for pseudomembranous colitis caused by C. difficile?\nAns: Oral vancomycin or metronidazole\nWhy: C. difficile colitis is treated with oral vancomycin or fidaxomicin (metronidazole in mild cases).\n\n🩺 *NEET PG* (Antibacterials)\nQ: Carbapenems (meropenem) are reserved for?\nAns: Severe multidrug-resistant Gram-negative infections\nWhy: Carbapenems are broad-spectrum beta-lactams reserved for serious resistant Gram-negative infections.\n\n🏥 *INI-CET* (Antibacterials)\nQ: Which mechanism explains MRSA resistance to beta-lactams?\nAns: Altered PBP2a with low affinity for beta-lactams\nWhy: MRSA produces PBP2a (mecA gene), a penicillin-binding protein with low beta-lactam affinity.\n\n🔬 *MD Pharmacology* (Paper I: General/Experimental)\nQ: The therapeutic index in animal studies is calculated as?\nAns: LD50/ED50\nWhy: Therapeutic index = LD50/ED50; a larger value indicates a wider safety margin.\n\nJoin: https://t.me/pharmacraft_official\nMore: https://pharmacraft.in",
+  "whatsapp_url": "https://wa.me/?text=%2APharmaCraft%20Daily%20-%2001%20Jan%202027%2A%0A%0A%F0%9F%8E%93%20%2AMBBS%2A%20%28Antibacterials%29%0AQ%3A%20Tetracyclines%20should%20be%20avoided%20in%20children%20because%20they%20cause%3F%0AAns%3A%20Tooth%20discolouration%0AWhy%3A%20Tetracyclines%20chelate%20calcium%20and%20deposit%20in%20growing%20teeth/bones%2C%20causing%20discolouration%3B%20avoid%20%3C8%20years%20and%20in%20pregnancy.%0A%0A%F0%9F%8C%8D%20%2AFMGE%2A%20%28Antibacterials%29%0AQ%3A%20Which%20drug%20is%20used%20for%20pseudomembranous%20colitis%20caused%20by%20C.%20difficile%3F%0AAns%3A%20Oral%20vancomycin%20or%20metronidazole%0AWhy%3A%20C.%20difficile%20colitis%20is%20treated%20with%20oral%20vancomycin%20or%20fidaxomicin%20%28metronidazole%20in%20mild%20cases%29.%0A%0A%F0%9F%A9%BA%20%2ANEET%20PG%2A%20%28Antibacterials%29%0AQ%3A%20Carbapenems%20%28meropenem%29%20are%20reserved%20for%3F%0AAns%3A%20Severe%20multidrug-resistant%20Gram-negative%20infections%0AWhy%3A%20Carbapenems%20are%20broad-spectrum%20beta-lactams%20reserved%20for%20serious%20resistant%20Gram-negative%20infections.%0A%0A%F0%9F%8F%A5%20%2AINI-CET%2A%20%28Antibacterials%29%0AQ%3A%20Which%20mechanism%20explains%20MRSA%20resistance%20to%20beta-lactams%3F%0AAns%3A%20Altered%20PBP2a%20with%20low%20affinity%20for%20beta-lactams%0AWhy%3A%20MRSA%20produces%20PBP2a%20%28mecA%20gene%29%2C%20a%20penicillin-binding%20protein%20with%20low%20beta-lactam%20affinity.%0A%0A%F0%9F%94%AC%20%2AMD%20Pharmacology%2A%20%28Paper%20I%3A%20General/Experimental%29%0AQ%3A%20The%20therapeutic%20index%20in%20animal%20studies%20is%20calculated%20as%3F%0AAns%3A%20LD50/ED50%0AWhy%3A%20Therapeutic%20index%20%3D%20LD50/ED50%3B%20a%20larger%20value%20indicates%20a%20wider%20safety%20margin.%0A%0AJoin%3A%20https%3A//t.me/pharmacraft_official%0AMore%3A%20https%3A//pharmacraft.in"
 }
