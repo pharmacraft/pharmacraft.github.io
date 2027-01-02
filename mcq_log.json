@@ -3574,6 +3574,61 @@
      "stem": "The therapeutic index in animal studies is calculated as?"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "source": "bank",
+   "topic_index": 9,
+   "md_paper_index": 1,
+   "case_slot": 0,
+   "ra_slot": 2,
+   "items": [
+    {
+     "stream": "MBBS",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "a1993ce42cd9",
+     "stem": "Albendazole is an?"
+    },
+    {
+     "stream": "FMGE",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "1020780cefd2",
+     "stem": "Mebendazole/albendazole are used to treat?"
+    },
+    {
+     "stream": "NEET PG",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "5b8bd1cf7883",
+     "stem": "Sofosbuvir is a direct-acting antiviral used to treat?"
+    },
+    {
+     "stream": "INI-CET",
+     "concept": "Antiviral/Fungal/Protozoal/Helminth",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Antiviral/Fungal/Protozoal/Helminth",
+     "stem_hash": "e48c7a2df9af",
+     "stem": "Pre-exposure prophylaxis (PrEP) for HIV commonly uses?"
+    },
+    {
+     "stream": "MD Pharmacology",
+     "concept": "Paper II: Clinical Pharmacology",
+     "angle": "",
+     "type": "Bank",
+     "topic": "Paper II: Clinical Pharmacology",
+     "stem_hash": "968abea97ebf",
+     "stem": "Cost-utility analysis uses which outcome measure?"
+    }
+   ]
   }
  ]
 }
